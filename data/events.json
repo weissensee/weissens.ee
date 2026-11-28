@@ -1,756 +1,6 @@
 {
-  "generatedAt": "2026-11-28T14:58:20.827557739Z",
+  "generatedAt": "2026-11-28T23:16:49.496578124Z",
   "events": [
-    {
-      "id": "kinderphilharmonie-klassik-fuer-kleine-0-5b0c6326",
-      "title": "KINDERPHILHARMONIE - Klassik für Kleine (0-18 Monate)",
-      "description": "Benito Bauses Liederwelt: Das Familien-Spezial\n\nAusgestattet nur mit seiner Gitarre und seiner warmen Stimme bringt Benito Bause einen berührenden Mix aus Pop, R\u0026B und Blue-Eyed-Soul auf die Bühne der Kinderphilharmonie. In seinen deutschen und englischen Songs besingt er die Liebe zum Leben, die leise Melancholie des Daseins und die unerwarteten Glücksmomente der Gemeinsamkeit. Es ist seine besondere emotionale Durchlässigkeit, die sofort für unheimlich viel Nähe und Intimität im Saal sorgt. Das Pure in seinen Tönen gewährt dem Publikum stets einen unmittelbaren Zugang zu den Geschichten zwischen den Zeilen.\n\n🎤 Mit Benito Bause (Gesang + Gitarre)\n🎶 Für: Familien und alle, die sich von der Musik verzaubern lassen wollen\n\nGenerelle Infos: Wir bitten zu beachten, dass sich dieses Konzert an Babies (0-18 Monate) richtet. Geschwisterkinder sind natürlich erlaubt. Ihr nehmt auf Teppichen und Matten Platz, bringt gern für eure Kinder Stoppersocken mit.\n\nEinlass: 08:45 Uhr\nBeginn: 09:00 Uhr\nPräsentiert von: Kinderphilharmonie\nTickets: 14,50 Euro (inkl. VVK-Gebühr) - online über den Veranstalter erhältlich! | Kein Tageskassenverkauf\n\nTeilbestuhlt Freie Platzwahl",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-11-28",
-      "startTime": "09:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 14.5
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://stagedates.com/events/benito-bauses-liederwelt-das-familien-spezial-bildungs-und-kulturzentrum-peter-edel-20261128-crT69/",
-      "image": "https://www.peteredel.de/media/2729/kinderphilharmonie1.png",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "kinderbauernhof-knirpsenfarm-geoeffnet-48c54fe1",
-      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
-      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.",
-      "category": "Natur",
-      "categories": [
-        "Natur"
-      ],
-      "date": "2026-11-28",
-      "startTime": "09:00",
-      "endTime": "16:00",
-      "location": {
-        "name": "Kinderbauernhof Knirpsenfarm",
-        "address": "Malchower Chaussee 2, 13051 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Malchower Grashüpfer e.V.",
-      "url": "https://knirpsenfarm-berlin.de/",
-      "source": "inbox",
-      "sources": [
-        "inbox"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "kinderphilharmonie-klassik-fuer-kleine-1-94f52e1a",
-      "title": "KINDERPHILHARMONIE - Klassik für Kleine (1 - 3 Jahre)",
-      "description": "Benito Bauses Liederwelt: Das Familien-Spezial\n\nAusgestattet nur mit seiner Gitarre und seiner warmen Stimme bringt Benito Bause einen berührenden Mix aus Pop, R\u0026B und Blue-Eyed-Soul auf die Bühne der Kinderphilharmonie. In seinen deutschen und englischen Songs besingt er die Liebe zum Leben, die leise Melancholie des Daseins und die unerwarteten Glücksmomente der Gemeinsamkeit. Es ist seine besondere emotionale Durchlässigkeit, die sofort für unheimlich viel Nähe und Intimität im Saal sorgt. Das Pure in seinen Tönen gewährt dem Publikum stets einen unmittelbaren Zugang zu den Geschichten zwischen den Zeilen.\n\n🎤 Mit Benito Bause (Gesang + Gitarre)\n🎶 Für: Familien und alle, die sich von der Musik verzaubern lassen wollen\n\nGenerelle Infos: Wir bitten zu beachten, dass sich dieses Konzert an Kleinkinder (1-3 Jahre) richtet. Geschwisterkinder sind natürlich erlaubt. Ihr nehmt auf Teppichen und Matten Platz, bringt gern für eure Kinder Stoppersocken mit.\n\nEinlass: 09:45 Uhr\nBeginn: 10:00 Uhr\nPräsentiert von: Kinderphilharmonie\nTickets: 14,50 Euro (inkl. VVK-Gebühr) - online über den Veranstalter erhältlich! | Kein Tageskassenverkauf\n\nTeilbestuhlt Freie Platzwahl",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-11-28",
-      "startTime": "10:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 14.5
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://stagedates.com/events/benito-bauses-liederwelt-das-familien-spezial-bildungs-und-kulturzentrum-peter-edel-20261128-K9qOw/checkout/products?promoterId=175abf37-78ea-46d3-a74a-8a6ced671793\u0026embedded=true\u0026venue=f5388cc8-646d-425a-b018-cb776a4ac777",
-      "image": "https://www.peteredel.de/media/2730/kinderphilharmonie2.png",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "podcast-mit-paul-01cfd9ce",
-      "title": "Podcast mit Paul [ABGESAGT]",
-      "description": "h2. *Die Veranstaltung ist leider bis Ende des Jahres abgesagt*\n\nWorkshop mit Paul-Vincent Roll\n\nDu wolltest schon immer mal einen Podcast starten, weißt aber nicht genau, womit du anfangen sollst? Dann ist dieser Workshop genau das Richtige für dich: Zusammen mit Paul lernst du, wie du deine Idee in einen Podcast verwandelst. Vom ersten Konzept bis zur Aufnahme - Bühne frei für deinen Podcast!\n\nFür Jugendliche ab 15 Jahren\nKeine eigene Technik notwendig\nOhne Anmeldung\nIm Veranstaltungsraum (3. OG)\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=283378",
-      "category": "",
-      "date": "2026-11-28",
-      "startTime": "10:30",
-      "endTime": "",
-      "location": {
-        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtbibliothek Pankow",
-      "url": "https://weissens.ee/#podcast-mit-paul-01cfd9ce",
-      "source": "wolfdietrich-schnurre-bibliothek",
-      "sources": [
-        "wolfdietrich-schnurre-bibliothek"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": true
-    },
-    {
-      "id": "upcycling-workshop-mit-amina-a9c4d280",
-      "title": "Upcycling Workshop mit Amina",
-      "description": "In diesem Workshop habt ihr die Möglichkeit, individuelle Postkarten und Collagen zu gestalten. Mit einer breiten Auswahl an Zeitschriften, Kartons und alten Postkarten könnt ihr eigene Kunstwerke erschaffen und diese als Erinnerung behalten oder als Grußbotschaft versenden.\n\nOhne Anmeldung\nIn der KreativLounge (1. OG)\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=286582",
-      "category": "",
-      "date": "2026-11-28",
-      "startTime": "11:00",
-      "endTime": "",
-      "location": {
-        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtbibliothek Pankow",
-      "url": "https://weissens.ee/#upcycling-workshop-mit-amina-a9c4d280",
-      "source": "wolfdietrich-schnurre-bibliothek",
-      "sources": [
-        "wolfdietrich-schnurre-bibliothek"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "vineta-kaula-a-mapping-the-954294a5",
-      "title": "Vineta Kaulača – Mapping the View",
-      "description": "16.10. – 29.11.26 | 11 – 20 Uhr | Eröffnung: 16.10. | 19 Uhr | Im Rahmen des Jahresprogramms „Mixta Affectus“ | Vineta Kaulača ist eine Künstlerin aus Lettland.",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-11-28",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/vineta-kaulaca-mapping-the-view/2026-11-28/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/09/1.-V.Kaulaa_Shifting-Trajectories-of-Reflections.-In-Between_200-X150CM_oil-on-canvas_2026.png",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "workshop-upcycling-postkarten-collagen-760ef62f",
-      "title": "Workshop Upcycling-Postkarten. Collagen",
-      "description": "*Aktionen „Reparieren statt wegwerfen!“*\n\nIn diesem Workshop haben Besucherinnen die Möglichkeit, individuelle Postkarten und Collagen zu gestalten. Mit einer breiten Auswahl an Zeitschriften, Kartons und alten Postkarten können sie eigene Kunstwerke schaffen und diese als Erinnerung behalten oder Grußbotschaft versenden. Allen Teilnehmenden soll ein kreativer Moment gewährt werden, in dem jede und jeder kurz in sich kehren und etwas schönes ausarbeiten kann.\n\nIm KreativLounge im 1. OG\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=295397",
-      "category": "",
-      "date": "2026-11-28",
-      "startTime": "11:00",
-      "endTime": "",
-      "location": {
-        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtbibliothek Pankow",
-      "url": "https://weissens.ee/#workshop-upcycling-postkarten-collagen-760ef62f",
-      "source": "wolfdietrich-schnurre-bibliothek",
-      "sources": [
-        "wolfdietrich-schnurre-bibliothek"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "kinderphilharmonie-klassik-fuer-kleine-3-985584be",
-      "title": "KINDERPHILHARMONIE - Klassik für Kleine (3 - 7 Jahre)",
-      "description": "Benito Bauses Liederwelt: Das Familien-Spezial\n\nAusgestattet nur mit seiner Gitarre und seiner warmen Stimme bringt Benito Bause einen berührenden Mix aus Pop, R\u0026B und Blue-Eyed-Soul auf die Bühne der Kinderphilharmonie. In seinen deutschen und englischen Songs besingt er die Liebe zum Leben, die leise Melancholie des Daseins und die unerwarteten Glücksmomente der Gemeinsamkeit. Es ist seine besondere emotionale Durchlässigkeit, die sofort für unheimlich viel Nähe und Intimität im Saal sorgt. Das Pure in seinen Tönen gewährt dem Publikum stets einen unmittelbaren Zugang zu den Geschichten zwischen den Zeilen.\n\n🎤 Mit Benito Bause (Gesang + Gitarre)\n🎶 Für: Familien und alle, die sich von der Musik verzaubern lassen wollen\n\nGenerelle Infos: Wir bitten zu beachten, dass sich dieses Konzert an Kleinkinder (3-7 Jahre) richtet. Geschwisterkinder sind natürlich erlaubt. Ihr nehmt auf Teppichen und Matten Platz, bringt gern für eure Kinder Stoppersocken mit.\n\nEinlass: 10:45 Uhr\nBeginn: 11:15 Uhr\nPräsentiert von: Kinderphilharmonie\nTickets: 14,50 Euro (inkl. VVK-Gebühr) - online über den Veranstalter erhältlich! | Kein Tageskassenverkauf\n\nTeilbestuhlt Freie Platzwahl",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-11-28",
-      "startTime": "11:15",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 14.5
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://stagedates.com/events/benito-bauses-liederwelt-das-familien-spezial-bildungs-und-kulturzentrum-peter-edel-20261128-9DPfu/checkout/products?promoterId=175abf37-78ea-46d3-a74a-8a6ced671793\u0026embedded=true\u0026venue=f5388cc8-646d-425a-b018-cb776a4ac777",
-      "image": "https://www.peteredel.de/media/2731/kinderphilharmonie3.png",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "kinderphilharmonie-klassik-fuer-kleine-0-48e5deef",
-      "title": "KINDERPHILHARMONIE - Klassik für Kleine (0 - 18 Monate)",
-      "description": "Duo Nominka: Musik von Piaf bis Pipapo\n\nIm Jahr des Akkordeons laden Sophie Ammann und Peter Podjavorsek Babys und ihre Eltern zu einem besonderen Musikerlebnis ein. Mit viel Gefühl und Spielfreude erzählen ihre Lieder von Freundschaft, Zusammenhalt, Heimat und vom Mut, Neues zu entdecken. Inspiriert von Balkanklängen, Chanson, Tango, spanischen Balladen und Klezmer entsteht eine bunte musikalische Reise – mal ruhig zum Träumen, mal lebendig zum Mitsingen und Tanzen. Ein Konzert für offene Ohren, neugierige Herzen und gemeinsame Momente.\n\n🎤 Mit dem Duo Nominka\n🎶 Für: Familien und alle, die sich von der Musik verzaubern lassen wollen\n\nGenerelle Infos: Wir bitten zu beachten, dass sich dieses Konzert an Babies (0-18 Monate) richtet. Geschwisterkinder sind natürlich erlaubt. Ihr nehmt auf Teppichen und Matten Platz, bringt gern für eure Kinder Stoppersocken mit.\n\nEinlass: 12:00 Uhr\nBeginn: 12:30 Uhr\nPräsentiert von: Kinderphilharmonie\nTickets: 14,50 Euro (inkl. VVK-Gebühr) - online über den Veranstalter erhältlich! | Kein Tageskassenverkauf\n\nTeilbestuhlt Freie Platzwahl",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-11-28",
-      "startTime": "12:30",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 14.5
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://stagedates.com/events/duo-nominka-musik-von-piaf-bis-pipapo-bildungs-und-kulturzentrum-peter-edel-20261128-pZHY7/checkout/products?promoterId=175abf37-78ea-46d3-a74a-8a6ced671793\u0026embedded=true\u0026venue=f5388cc8-646d-425a-b018-cb776a4ac777",
-      "image": "https://www.peteredel.de/media/2732/kinderphilharmonie4.png",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "filzen-fuer-gross-und-klein-c5d344d8",
-      "title": "Filzen für Groß und Klein",
-      "description": "Filzen für Groß und Klein\n\nWenn es draußen kälter wird, ist die perfekte Zeit für gemütliche Handarbeitsstunden! Ob warme Pulswärmer, selbstgemachte Weihnachtsgeschenke oder andere schöne und praktische Lieblingsstücke – hier könnt ihr das Filzen ausprobieren, Neues lernen und eurer Kreativität freien Lauf lassen. Für alle ab 8 Jahren: Kinder und Erwachsene sind herzlich willkommen, ob gemeinsam oder allein. Kinder unter 10 Jahren sollten möglichst von einer älteren Person begleitet werden – das können auch ältere Geschwister sein.\n\nTermine:\n\nSa, 28.11., 13 - 18 Uhr\nFr., 4.12., 17:30 - 20:30 Uhr\nSa, 5.12., 13 - 18 Uhr\n\n3h (Fr): 33€\n5h Kurs (Sa): 45€\n\nWer Freitag und Sonnabend (4./5.12.) kommt, zahlt insgesamt nur 65€ für beide Kurse.\n\nPreise inklusive Material\n\nErmäßigung auf Anfrage\n\nKosten:\n\nAnmeldung und Infos : Franziska 0177 3265082 (Ermäßigung auf Anfrage)",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-11-28",
-      "startTime": "13:00",
-      "endTime": "18:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/2026_10_11_filzen.png",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "kinderphilharmonie-klassik-fuer-kleine-1-fc09e599",
-      "title": "KINDERPHILHARMONIE - Klassik für Kleine (1 - 3 Jahre)",
-      "description": "Duo Nominka: Musik von Piaf bis Pipapo\n\nIm Jahr des Akkordeons laden Sophie Ammann und Peter Podjavorsek Babys und ihre Eltern zu einem besonderen Musikerlebnis ein. Mit viel Gefühl und Spielfreude erzählen ihre Lieder von Freundschaft, Zusammenhalt, Heimat und vom Mut, Neues zu entdecken. Inspiriert von Balkanklängen, Chanson, Tango, spanischen Balladen und Klezmer entsteht eine bunte musikalische Reise – mal ruhig zum Träumen, mal lebendig zum Mitsingen und Tanzen. Ein Konzert für offene Ohren, neugierige Herzen und gemeinsame Momente.\n\n🎤 Mit dem Duo Nominka\n🎶 Für: Familien und alle, die sich von der Musik verzaubern lassen wollen\n\nGenerelle Infos: Wir bitten zu beachten, dass sich dieses Konzert an Babies (1-3 Jahre) richtet. Geschwisterkinder sind natürlich erlaubt. Ihr nehmt auf Teppichen und Matten Platz, bringt gern für eure Kinder Stoppersocken mit.\n\nEinlass: 13:45 Uhr\nBeginn: 14:00 Uhr\nPräsentiert von: Kinderphilharmonie\nTickets: 14,50 Euro (inkl. VVK-Gebühr) - online über den Veranstalter erhältlich! | Kein Tageskassenverkauf\n\nTeilbestuhlt Freie Platzwahl",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-11-28",
-      "startTime": "14:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 14.5
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://stagedates.com/events/duo-nominka-musik-von-piaf-bis-pipapo-bildungs-und-kulturzentrum-peter-edel-20261128-H01gy/checkout/products?promoterId=175abf37-78ea-46d3-a74a-8a6ced671793\u0026embedded=true\u0026venue=f5388cc8-646d-425a-b018-cb776a4ac777",
-      "image": "https://www.peteredel.de/media/2733/kinderphilharmonie5.png",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "upcycling-naehwerkstatt-f3215cd4",
-      "title": "Upcycling Nähwerkstatt",
-      "description": "Jeden Samstag | 14 – 18 Uhr | Upcycling Nähwerkstatt mit Stefanie Schulz. Bringt Eure Kleidungsstücke mit. Unter fachgerechter Anleitung könnt ihr Eure Kleidung ändern, upcyclen oder umgestalten.",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-11-28",
-      "startTime": "14:00",
-      "endTime": "18:00",
-      "location": {
-        "name": "ATELIER Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/upcycling-naehwerkstatt/2026-11-28/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/08/web_Upcycling.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "ach-mein-sohn-eine-spurensuche-a57c7592",
-      "title": "„Ach mein Sohn...\" – Eine Spurensuche - Vorlese-Ensemble präsentiert",
-      "description": "Was ist das, diese Sache zwischen Müttern und Söhnen? Diese ganz\nspezielle Beziehung. Diese tiefe Verbundenheit, während man sich\ngleichzeitig so fremd ist. Mütter werden dazu angehalten, ihre Söhne zu\n\"guten Männern\" zu erziehen, nicht zu Tätern. Und das bevor sie\nüberhaupt krabbeln können. Ist das nicht absurd?\nSicher ist: Es scheint in diesen Zeiten dringender zu sein als eh und je\nund bleibt so komplex, wie es vermutlich schon immer gewesen ist.\n\nWeil es auf keine der Fragen, die sich in diesem Kontext auftun,\neinfache Antworten gibt, haben die Schauspielerinnen Elisabeth Müller\nund Franziska Endres die vermeintlich erfahrenste aller Mütter zu Rate\ngezogen, die Literatur.\n\nTexte von Simone Buchholz, Joachim Meyerhoff, Emilia Roig u.a.\nPräsentiert vom Vorlese-Ensemble\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=294673",
-      "category": "",
-      "date": "2026-11-28",
-      "startTime": "14:00",
-      "endTime": "",
-      "location": {
-        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtbibliothek Pankow",
-      "url": "https://weissens.ee/#ach-mein-sohn-eine-spurensuche-a57c7592",
-      "source": "wolfdietrich-schnurre-bibliothek",
-      "sources": [
-        "wolfdietrich-schnurre-bibliothek"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "kinderphilharmonie-klassik-fuer-kleine-3-ad6889f8",
-      "title": "KINDERPHILHARMONIE - Klassik für Kleine (3 - 7 Jahre)",
-      "description": "Duo Nominka: Musik von Piaf bis Pipapo\n\nIm Jahr des Akkordeons laden Sophie Ammann und Peter Podjavorsek Babys und ihre Eltern zu einem besonderen Musikerlebnis ein. Mit viel Gefühl und Spielfreude erzählen ihre Lieder von Freundschaft, Zusammenhalt, Heimat und vom Mut, Neues zu entdecken. Inspiriert von Balkanklängen, Chanson, Tango, spanischen Balladen und Klezmer entsteht eine bunte musikalische Reise – mal ruhig zum Träumen, mal lebendig zum Mitsingen und Tanzen. Ein Konzert für offene Ohren, neugierige Herzen und gemeinsame Momente.\n\n🎤 Mit dem Duo Nominka\n🎶 Für: Familien und alle, die sich von der Musik verzaubern lassen wollen\n\nGenerelle Infos: Wir bitten zu beachten, dass sich dieses Konzert an Babies (3-7 Jahre) richtet. Geschwisterkinder sind natürlich erlaubt. Ihr nehmt auf Teppichen und Matten Platz, bringt gern für eure Kinder Stoppersocken mit.\n\nEinlass: 15:15 Uhr\nBeginn: 15:30 Uhr\nPräsentiert von: Kinderphilharmonie\nTickets: 14,50 Euro (inkl. VVK-Gebühr) - online über den Veranstalter erhältlich! | Kein Tageskassenverkauf\n\nTeilbestuhlt Freie Platzwahl",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-11-28",
-      "startTime": "15:30",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 14.5
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://stagedates.com/events/duo-nominka-musik-von-piaf-bis-pipapo-bildungs-und-kulturzentrum-peter-edel-20261128-lDXDI/checkout/products?promoterId=175abf37-78ea-46d3-a74a-8a6ced671793\u0026embedded=true\u0026venue=f5388cc8-646d-425a-b018-cb776a4ac777",
-      "image": "https://www.peteredel.de/media/2734/kinderphilharmonie6.png",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "naza-9efef799",
-      "title": "Naza",
-      "description": "UK 2026 | 80 min | Dokumentarfilm | R: Yuval Abraham \u0026 Rachel Szor | OmU | Über drei Jahre hinweg sprachen die Filmemacher Abraham und Szor mit Angehörigen des israelischen Militärs und der Geheimdienste.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-11-28",
-      "startTime": "15:30",
-      "endTime": "17:30",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/naza/2026-11-28/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/Naza_Copyright.IMMERGUTEFILME.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-4f9b0621",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-11-28",
-      "startTime": "16:45",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "helene-weigel-revolutionaerin-im-rampenl-56bb4b38",
-      "title": "Helene Weigel – Revolutionärin im Rampenlicht",
-      "description": "D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bis heute bedeutet sie die Welt für jene Bretter, die die Welt bedeuten.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-11-28",
-      "startTime": "17:00",
-      "endTime": "19:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/helene-weigel-revoltionaerin-im-rampenlicht/2026-11-28/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/Helene-Weigel_copyright.Neue-Visionen-Filmverleih-GmbH.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wild-horse-nine-653b197f",
-      "title": "Wild Horse Nine",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-11-28",
-      "startTime": "17:45",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wild-horse-nine",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "the-luxorium-grand-variete-6aecd473",
-      "title": "The Luxorium – Grand Varieté",
-      "description": "Auf der Bühne entfaltet sich ein wahres Feuerwerk der Artistik, von meisterhafter Jonglage und Kraft raubender Handstandakrobatik bis hin zu wirbelnden Diabolos und rasanten Hula Hoops. Eine Liveband sorgt für den perfekten musikalischen Herzschlag.",
-      "category": "Theater",
-      "categories": [
-        "Theater"
-      ],
-      "date": "2026-11-28",
-      "startTime": "18:00",
-      "endTime": "",
-      "location": {
-        "name": "Theater im Delphi",
-        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Theater im Delphi",
-      "url": "https://theater-im-delphi.de/programm/index.php?prod=553",
-      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/The.Luxorium.Grand.Variete.2.PhotobyFoxxedUPPhotography.jpg",
-      "source": "theater-im-delphi",
-      "sources": [
-        "theater-im-delphi"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "berlin-ben-berlin-aus-diesem-f58982b0",
-      "title": "BErliN (Ben Berlin) – Aus diesem Tralala kommst du nicht raus",
-      "description": "D 2015 | 90 min | Dokumentarfilm | R: Sobo Swobodnik | Der 85-jährige Ben Wagin ist eines der letzten Berliner Originale, der seit über sechzig Jahren die Stadt mit seiner kontroversen Art prägt.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-11-28",
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/berlin-ben-berlin-aus-diesem-tralala-kommst-du-nicht-raus/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/BErliN_copyright.Partisan-Filmverleih.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-993eda94",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-11-28",
-      "startTime": "19:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "prachtworte-spezial-707161d4",
-      "title": "PRACHTWORTE SPEZIAL",
-      "description": "Best Of Poetry Slam\n\nDer große Festsaal im PETER EDEL füllt sich langsam, während ein erlesenes Line-Up aus den Poetry Slammer:innen des Landes hinter der Bühne ungeduldig mit den Hufen scharrt. Der Vorhang fällt, Bühne frei für die sttärksten Poets des Landes! Mit selbst geschriebenen Texten treten die Poet:innen gegeneinander an, das Publikum entscheidet über den Sieg des Abends.\n\nEinlass: 19:00 Uhr\nBeginn: 20:00 Uhr\nPräsentiert von: Kiezpoeten\nTickets: 18,90 Euro (inkl. VVK-Gebühr) - online über den Veranstalter erhältlich! | Abendkasse: TBA | Es gelten die Ermäßigungsbedingungen des Veranstalters, alle Infos dazu hier\n\nBestuhlt Freie Platzwahl",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-11-28",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 18.9
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://rausgegangen.de/events/best-of-poetry-slam-229/",
-      "image": "https://www.peteredel.de/media/2735/best-of-prachtworte-poetry-slam.png",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "suche-zimmer-auch-ohne-anmeldung-4fde9eb1",
-      "title": "Suche Zimmer, auch ohne Anmeldung vom Theater Schichtwechsel",
-      "description": "Eine Geschichte über Armut, Wohnungslosigkeit und Klassismus. Armut lebt im Flur einer Berliner Wohngemeinschaft und kann nicht schlafen.",
-      "category": "Theater",
-      "categories": [
-        "Theater"
-      ],
-      "date": "2026-11-28",
-      "startTime": "20:00",
-      "endTime": "22:00",
-      "location": {
-        "name": "BÜHNE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 12
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/suche-ein-zimmer-auch-ohne-anmeldung-vom-schichtwechseltheater/2026-11-28/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/Suche-Zimmer.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wild-horse-nine-9e29bbde",
-      "title": "Wild Horse Nine",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-11-28",
-      "startTime": "20:15",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wild-horse-nine",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "schoene-seelen-0e8f63d7",
-      "title": "Schöne Seelen",
-      "description": "D/A/ES 2026 | 117 min | Spielfilm | R: Tom Schreiber | Sommer 1996. Der ewig jugendliche Tagelöhner Freddy, hangelt sich von einem Gelegenheitsjob zum nächsten.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-11-28",
-      "startTime": "21:00",
-      "endTime": "23:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/schoene-seelen/2026-11-28/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/Schoene-Seelen_copyright.Camino-Filmverleih.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
     {
       "id": "hansamarkt-troedelmarkt-weissensee-ede32795",
       "title": "HansaMarkt – Trödelmarkt Weißensee",
@@ -14119,6 +13369,36 @@
       "cancelled": false
     },
     {
+      "id": "pilates-mit-baby-68b433c2",
+      "title": "Pilates mit Baby",
+      "description": "Mit Anmeldung , es gibt noch freie Plätze! Bringe Deinen Körper in Bewegung und kräftige Deine Muskulatur, besonders die von Beckenboden, Bauch und Rücken.",
+      "category": "Sport",
+      "categories": [
+        "Sport"
+      ],
+      "date": "2026-12-29",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_timestamp=1798534835",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
       "id": "wochenmarkt-antonplatz-a105fc8f",
       "title": "Wochenmarkt Antonplatz",
       "description": "Wochenmarkt auf dem Antonplatz, dienstags und freitags. An Feiertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter bestätigt).",
@@ -14141,6 +13421,97 @@
       "source": "inbox",
       "sources": [
         "inbox"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "familienfruehstueck-57071e09",
+      "title": "Familienfrühstück",
+      "description": "Das Familienfrühstück ist ein offenes Frühstücksformat in gemütlicher Atmosphäre.",
+      "category": "Beratung",
+      "categories": [
+        "Beratung"
+      ],
+      "date": "2026-12-29",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Café, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/familienfruehstueck/?wcs_timestamp=1798538400",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "bewegungsbaustelle-4fbee64c",
+      "title": "Bewegungsbaustelle",
+      "description": "Offenes Bewegungsangebot für Kinder von 1 bis 3 Jahren mit Bezugspersonen Ohne Anmeldung Jeden Dienstag bauen wir eine kleine Bewegungsbaustelle auf, die euch zur freien Nutzung zur …",
+      "category": "Beratung",
+      "categories": [
+        "Beratung"
+      ],
+      "date": "2026-12-29",
+      "startTime": "10:30",
+      "endTime": "12:00",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/gemeinsam-malen/?wcs_timestamp=1798540200",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "soft-opening-77fcdbe7",
+      "title": "SOFT OPENING",
+      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2026-12-29",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-29/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -14174,6 +13545,98 @@
       "cancelled": false
     },
     {
+      "id": "nur-getraeumt-a0f01a02",
+      "title": "Nur geträumt",
+      "description": "F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toledano | DF | 1985, ein Vorort von Paris: Bei Familie Dayan herrscht der ganz normale Wahnsinn.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-29",
+      "startTime": "16:30",
+      "endTime": "18:30",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-29/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Nur-getrauumt_copyright.Weltkino-Filmverleih.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "hatha-yoga-2ee2a1e2",
+      "title": "Hatha Yoga",
+      "description": "Mit Anmeldung Schön, dass du da bist und Lust hast Yoga zu praktizieren. Meine Stunden legen den Fokus auf Ausrichtung, Körperbewusstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarbeit), Meditation und Mantras, um die Reise …",
+      "category": "Sport",
+      "categories": [
+        "Sport"
+      ],
+      "date": "2026-12-29",
+      "startTime": "18:30",
+      "endTime": "19:30",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timestamp=1798569000",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "folies-die-lust-mit-der-eb37229d",
+      "title": "Folies – Die Lust mit der Liebe",
+      "description": "KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Boulianne | OmU | 16 Jahre, zwei Kinder, ein perfektes Team. Und im Bett? Ist die Luft raus.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-29",
+      "startTime": "18:45",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-liebe/2026-12-29/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Follies_copyright.Filmperlen.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "dialog-in-deutsch-83c2f1ad",
       "title": "Dialog in Deutsch",
       "description": "Wir treffen uns einmal pro Woche eine Stunde *online*, um deutsch zu sprechen. Wir, das sind Teilnehmer_innen aus aller Welt, meist junge Erwachsene, die in Deutschland leben und mehr deutsch sprechen wollen und ein bis zwei Moderator_innen mit Muttersprache Deutsch.\n\nUnsere Gesprächsthemen finden wir spontan während der Stunde, meist Alltagsthemen wie Essen, Reisen, Freizeitaktivitäten, Feiertage etc. Wir wollen ins Sprechen kommen; Ziel ist, dass wir uns verstehen, nicht, dass wir in Grammatik oder Ausdruck perfekt sind.\n\n*Bitte meldet euch an, wenn ihr zum ersten mal mitmachen möchtet:*\nPer Telefon unter (030) 90295-3867 oder per Mail an wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\n*Wir suchen eine zweite Person für die Moderation der Gruppe!*\n\nKannst du gut zuhören und redest gerne mit Leuten? Dann mach mit bei Dialog in Deutsch!\nDu solltest Spaß daran haben, immer wieder mit unterschiedlichen Leuten über Alltagsthemen in einfachen Sätzen zu sprechen und die Gruppe zu moderieren. Du kannst gut zuhören und gehst offen auf die Teilnehmer*innen aus verschiedenen Nationen zu. Dein Ziel ist, sie zum Sprechen zu bringen, du musst nicht selbst viel erzählen.\nKlingt das …",
@@ -14193,6 +13656,68 @@
       "source": "wolfdietrich-schnurre-bibliothek",
       "sources": [
         "wolfdietrich-schnurre-bibliothek"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "dinner-for-one-not-the-617fc2ed",
+      "title": "Dinner for One – not the same procedure as last year",
+      "description": "In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer ganz eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr als 25 Jahren!",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2026-12-29",
+      "startTime": "20:30",
+      "endTime": "22:30",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 10
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-procedure-as-last-year-2/2026-12-29/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2025/11/vw-dinnerforone-brotfabrik.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "we-are-all-strangers-92bb51b9",
+      "title": "We Are All Strangers",
+      "description": "SG 2026 | 157 min | Spielfilm | R: Anthony Chen | OmU | Im heutigen Singapur lebt der 21-jährige Junyang in jugendlicher Leichtigkeit, während sein Vater darum kämpft ihr bescheidenes Leben zusammenzuhalten.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-29",
+      "startTime": "20:45",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/we-are-all-strangers/2026-12-29/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/We-Are-All-Strangers_copyright.Rapid-Eye-Movies.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -17047,6 +16572,36 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kinderbauernhof-knirpsenfarm-geoeffnet-ac70a078",
+      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
+      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
+      "category": "Natur",
+      "categories": [
+        "Natur"
+      ],
+      "date": "2027-01-28",
+      "startTime": "09:00",
+      "endTime": "16:30",
+      "location": {
+        "name": "Kinderbauernhof Knirpsenfarm",
+        "address": "Malchower Chaussee 2, 13051 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Malchower Grashüpfer e.V.",
+      "url": "https://knirpsenfarm-berlin.de/",
+      "source": "inbox",
+      "sources": [
+        "inbox"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
       "cancelled": false
     },
     {
