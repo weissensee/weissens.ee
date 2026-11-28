@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:01:09.480538234Z",
+  "generatedAt": "2026-11-28T14:58:20.827557739Z",
   "events": [
     {
       "id": "kinderphilharmonie-klassik-fuer-kleine-0-5b0c6326",
@@ -296,36 +296,6 @@
       "cancelled": false
     },
     {
-      "id": "emil-und-die-detektive-fe93a6ac",
-      "title": "Emil und die Detektive",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-11-28",
-      "startTime": "13:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/emil-und-die-detektive-2026",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "kinderphilharmonie-klassik-fuer-kleine-1-fc09e599",
       "title": "KINDERPHILHARMONIE - Klassik für Kleine (1 - 3 Jahre)",
       "description": "Duo Nominka: Musik von Piaf bis Pipapo\n\nIm Jahr des Akkordeons laden Sophie Ammann und Peter Podjavorsek Babys und ihre Eltern zu einem besonderen Musikerlebnis ein. Mit viel Gefühl und Spielfreude erzählen ihre Lieder von Freundschaft, Zusammenhalt, Heimat und vom Mut, Neues zu entdecken. Inspiriert von Balkanklängen, Chanson, Tango, spanischen Balladen und Klezmer entsteht eine bunte musikalische Reise – mal ruhig zum Träumen, mal lebendig zum Mitsingen und Tanzen. Ein Konzert für offene Ohren, neugierige Herzen und gemeinsame Momente.\n\n🎤 Mit dem Duo Nominka\n🎶 Für: Familien und alle, die sich von der Musik verzaubern lassen wollen\n\nGenerelle Infos: Wir bitten zu beachten, dass sich dieses Konzert an Babies (1-3 Jahre) richtet. Geschwisterkinder sind natürlich erlaubt. Ihr nehmt auf Teppichen und Matten Platz, bringt gern für eure Kinder Stoppersocken mit.\n\nEinlass: 13:45 Uhr\nBeginn: 14:00 Uhr\nPräsentiert von: Kinderphilharmonie\nTickets: 14,50 Euro (inkl. VVK-Gebühr) - online über den Veranstalter erhältlich! | Kein Tageskassenverkauf\n\nTeilbestuhlt Freie Platzwahl",
@@ -381,36 +351,6 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-d8ee3488",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-11-28",
-      "startTime": "14:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -499,36 +439,6 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "der-frechste-troll-der-welt-76af64c4",
-      "title": "Der frechste Troll der Welt",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-11-28",
-      "startTime": "15:45",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/der-frechste-troll-der-welt",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -17111,6 +17021,32 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "repair-cafe-19062fe0",
+      "title": "Repair-Café",
+      "description": "*Hilfe zur Selbsthilfe bei der Reparatur kleiner Haushaltsgeräte*\nWer technische und handwerkliche Fähigkeiten hat, kann sie weitergeben – wer sie nicht hat, kann sich das Wissen der Expert_innen zunutze machen. Reparieren macht Spaß und ist oft einfacher, als man denkt! In lockerer Atmosphäre heißt es wieder gemeinsam Tüfteln, Reparieren oder sein Wissen weitergeben – darum geht es beim Repair-Café.\n\nWir helfen Ihnen das Problem zu finden und das defekte Gerät zu reparieren.\n\nDas Angebot richtet sich an alle Altersgruppen\n\n*Anmeldung erwünscht* unter (030) 90295-3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=267133",
+      "category": "",
+      "date": "2027-01-27",
+      "startTime": "16:00",
+      "endTime": "",
+      "location": {
+        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtbibliothek Pankow",
+      "url": "https://weissens.ee/#repair-cafe-19062fe0",
+      "source": "wolfdietrich-schnurre-bibliothek",
+      "sources": [
+        "wolfdietrich-schnurre-bibliothek"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
