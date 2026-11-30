@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T05:53:39.73534027Z",
+  "generatedAt": "2026-11-30T18:12:34.026280583Z",
   "events": [
     {
       "id": "babysprechstunde-c7b8a606",
@@ -185,36 +185,6 @@
       "cancelled": false
     },
     {
-      "id": "wie-verhext-4f19c11f",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-11-30",
-      "startTime": "12:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "karten-und-brettspiele-fuer-alle-402767f2",
       "title": "Karten- und Brettspiele für alle",
       "description": "Wöchentlich findet unser geselliger Spiele-Nachmittag mit Hauscafé im Stadtteilzentrum statt.\nSchauen Sie gerne einfach vorbei, ob allein oder mit anderen Spielern im Gepäck.\nWann: Montag, 13.00 – 18.00 Uhr im Saal\nKosten: 2 € (1,50 €)",
@@ -239,36 +209,6 @@
       "source": "stadtteilzentrum-weissensee",
       "sources": [
         "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "emil-und-die-detektive-c02d39f9",
-      "title": "Emil und die Detektive",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-11-30",
-      "startTime": "13:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/emil-und-die-detektive-2026",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -303,36 +243,6 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-e6cd5f91",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-11-30",
-      "startTime": "14:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -393,36 +303,6 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "der-frechste-troll-der-welt-f0a79145",
-      "title": "Der frechste Troll der Welt",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-11-30",
-      "startTime": "15:45",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/der-frechste-troll-der-welt",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -509,36 +389,6 @@
       "cancelled": false
     },
     {
-      "id": "wie-verhext-5e5919af",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-11-30",
-      "startTime": "17:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "uebergang-eecc4513",
       "title": "Übergang",
       "description": "D 2026 | 120 min | Dokumentarfilm | R: Peter Badel \u0026 Chris Wright | Ende 2023 begann Thomas Heise die Arbeit an seinem letzten Dokumentarfilm, der nach dem Tod des vielfach preisgekrönten Regisseurs im Mai 2024",
@@ -563,36 +413,6 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wild-horse-nine-8ff9586b",
-      "title": "Wild Horse Nine",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-11-30",
-      "startTime": "17:45",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wild-horse-nine",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2376,6 +2196,36 @@
       "cancelled": false
     },
     {
+      "id": "wie-verhext-6ab91d17",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-03",
+      "startTime": "12:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "digital-zebra-473fc5ae",
       "title": "Digital-Zebra",
       "description": "Probleme mit dem Smartphone, dem Internet oder mit digitalen Formularen?\nDann kommen Sie zum Digital-Zebra!\nIch unterstütze Sie ohne Voranmeldung und kostenfrei.\n\nMeine Servicezeiten in der Wolfdietrich-Schnurre-Bibliothek:\n\n*jeden Donnerstag* von 13.00 - 16.00 Uhr\n*jeden 2. und 4. Montag* von 13.00 - 16.00 Uhr\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=294835",
@@ -2395,6 +2245,36 @@
       "source": "wolfdietrich-schnurre-bibliothek",
       "sources": [
         "wolfdietrich-schnurre-bibliothek"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "alte-liebe-a9b74935",
+      "title": "Alte Liebe",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-03",
+      "startTime": "13:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/alte-liebe",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2426,6 +2306,66 @@
       "source": "stadtteilzentrum-weissensee",
       "sources": [
         "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wie-verhext-7193f413",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-03",
+      "startTime": "14:45",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "der-frechste-troll-der-welt-1fcb928b",
+      "title": "Der frechste Troll der Welt",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-03",
+      "startTime": "15:45",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/der-frechste-troll-der-welt",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2517,6 +2457,66 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "emil-und-die-detektive-f9155cd9",
+      "title": "Emil und die Detektive",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-03",
+      "startTime": "17:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/emil-und-die-detektive-2026",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wie-verhext-e123e366",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-03",
+      "startTime": "17:45",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2647,6 +2647,36 @@
       "cancelled": false
     },
     {
+      "id": "heimsuchung-eine-jahrhundertgeschichte-1974684a",
+      "title": "Heimsuchung - Eine Jahrhundertgeschichte",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-03",
+      "startTime": "19:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/heimsuchung",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "tentakel-ausbilden-buchpremiere-mit-alex-fe65abbf",
       "title": "»Tentakel ausbilden« – Buchpremiere mit Alexander Graeff \u0026 Nadine Kube",
       "description": "In »Tentakel ausbilden. Plädoyer für queeres Denken« (Gans Verlag, 2026) verknüpft Alexander Graeff persönliche Erfahrungen aus Dorfkindheit, queerer Selbstfindung und Literaturbetrieb.",
@@ -2701,6 +2731,36 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wild-horse-nine-64e55a81",
+      "title": "Wild Horse Nine",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-03",
+      "startTime": "20:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wild-horse-nine",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2825,7 +2885,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "singen-mit-baby-a6a1e895",
@@ -2919,6 +2979,36 @@
       "cancelled": false
     },
     {
+      "id": "wie-verhext-e252432a",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-04",
+      "startTime": "14:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kreative-holzwerkstatt-fa6d889f",
       "title": "Kreative Holzwerkstatt",
       "description": "für Kinder (ab 4 Jahren) mit Eltern Ob Sägen, Feilen, Hämmern oder Schleifen…in der kreativen Holzwerkstatt können Familien das Material Holz entdecken, Formen finden und gestalten. Unter pädagogischer Anleitung könnt ihr kleine oder auch größere Objekte bauen. Als Familie könnt ihr entweder gemeinsam werkeln, oder Bezugspersonen begleiten und unterstützen ihre Kinder bei der Umsetzung ihrer Ideen. Im Vordergrund steht die Freude am Ausprobieren. Auch andere Materialen wie zum Beispiel Stoff und Farbe dürfen ergänzend zum Einsatz kommen. Dabei entstehen überraschende Werke wie Roboter, Raketen, Lolis oder Fantasiewesen.",
@@ -2949,6 +3039,36 @@
       "cancelled": false
     },
     {
+      "id": "der-frechste-troll-der-welt-3e870a44",
+      "title": "Der frechste Troll der Welt",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-04",
+      "startTime": "15:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/der-frechste-troll-der-welt",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "pokemon-nachmittag-34b150c0",
       "title": "Pokémon-Nachmittag",
       "description": "Ein Nachmittag, gemacht für alle Fans des Pokémon Franchise!\nKommt vorbei, tauscht untereinander eure Karten, spielt miteinander oder vernetzt euch.\nAuch, wenn ihr euch zum Pokémon Go! spielen verabreden wollt, findet ihr hierfür einen Platz.\nKeine Anmeldung nötig, kommt einfach vorbei!\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=297266",
@@ -2968,6 +3088,36 @@
       "source": "wolfdietrich-schnurre-bibliothek",
       "sources": [
         "wolfdietrich-schnurre-bibliothek"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "emil-und-die-detektive-93e3327e",
+      "title": "Emil und die Detektive",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-04",
+      "startTime": "17:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/emil-und-die-detektive-2026",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3036,6 +3186,36 @@
       "cancelled": false
     },
     {
+      "id": "wie-verhext-8737f13c",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-04",
+      "startTime": "17:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "a-berlin-drag-queens-christmas-b1421cc0",
       "title": "A Berlin Drag Queens CHRISTMAS SHOW by DUCT TAPE",
       "description": "Dieses Weihnachten bringt DUCT TAPE die Berliner Drag-Szene für zwei ganz besondere Abende im Theater im Delphi zusammen.\nAm 4. und 5. Dezember wird Weihnachten gefeiert mit zwei unterschiedlichen gigantischen Berlin Allstars Line-ups.",
@@ -3091,6 +3271,66 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "vaterland-f5916e9d",
+      "title": "Vaterland",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-04",
+      "startTime": "19:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/vaterland",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wild-horse-nine-f7a1c0d1",
+      "title": "Wild Horse Nine",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-04",
+      "startTime": "20:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wild-horse-nine",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3220,6 +3460,66 @@
       "cancelled": false
     },
     {
+      "id": "der-frechste-troll-der-welt-b7e8ffa0",
+      "title": "Der frechste Troll der Welt",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-05",
+      "startTime": "10:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/der-frechste-troll-der-welt",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wie-verhext-0644f94b",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-05",
+      "startTime": "10:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "soft-opening-e9300c7d",
       "title": "SOFT OPENING",
       "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
@@ -3271,6 +3571,36 @@
       },
       "organizer": "Kino Toni",
       "url": "https://kino-toni.de/programm/",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wie-verhext-f47cab1c",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-05",
+      "startTime": "12:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -3336,6 +3666,36 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wie-verhext-d1fe0b20",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-05",
+      "startTime": "15:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3455,6 +3815,36 @@
       },
       "organizer": "Kino Toni",
       "url": "https://kino-toni.de/programm/",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wie-verhext-b44dd058",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-05",
+      "startTime": "17:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -3619,6 +4009,36 @@
       "cancelled": false
     },
     {
+      "id": "wild-horse-nine-ad60211d",
+      "title": "Wild Horse Nine",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-05",
+      "startTime": "20:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wild-horse-nine",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "la-bola-negra-9664bac1",
       "title": "La bola negra",
       "description": "ES/F 2026 | 155 min | Spielfilm | R: Javier Ambrossi | Javier Calvo | DF + OmU | Drei Leben, drei miteinander verwobene Schicksale, ein gemeinsames Erbe: Die Jahre 1932, 1937 und 2017 umspannend",
@@ -3710,6 +4130,36 @@
       "cancelled": false
     },
     {
+      "id": "wie-verhext-265720ef",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-06",
+      "startTime": "10:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "adventskino-die-legende-vom-weihnachtsst-b14549cb",
       "title": "Adventskino: Die Legende vom Weihnachtsstern",
       "description": "",
@@ -3795,6 +4245,36 @@
       "source": "stadtteilzentrum-weissensee",
       "sources": [
         "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wie-verhext-73cbe9b2",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-06",
+      "startTime": "12:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3925,6 +4405,36 @@
       "cancelled": false
     },
     {
+      "id": "wie-verhext-fb39608c",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-06",
+      "startTime": "15:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "adventskino-ein-junge-namens-weihnacht-6da0c801",
       "title": "Adventskino: Ein Junge namens Weihnacht",
       "description": "",
@@ -4017,6 +4527,36 @@
       "cancelled": false
     },
     {
+      "id": "wie-verhext-a31cbe3f",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-06",
+      "startTime": "17:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "ein-bus-voller-leben-4956ae93",
       "title": "Ein Bus voller Leben",
       "description": "Andrés (Dani Rovira) ist Musiklehrer in Madrid und träumt noch immer davon, selbst auf der Bühne zu stehen.",
@@ -4048,6 +4588,36 @@
       "cancelled": false
     },
     {
+      "id": "vaterland-5b9cf712",
+      "title": "Vaterland",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-06",
+      "startTime": "19:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/vaterland",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "die-letzten-kinder-der-ddr-32b051c1",
       "title": "Die letzten Kinder der DDR | Beginn",
       "description": "Immer am ersten Sonntag im Monat in der Brotfabrik nehmen vier Berliner Liedermacher*innen mit DDR-Eltern das Publikum mit auf eine musikalische Reise in eine Geschichte, die zu oft auf ihre dunkelsten Kapitel reduziert wird.",
@@ -4072,6 +4642,36 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wild-horse-nine-2c1ff44f",
+      "title": "Wild Horse Nine",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-06",
+      "startTime": "20:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wild-horse-nine",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4292,6 +4892,36 @@
       "cancelled": false
     },
     {
+      "id": "alte-liebe-30e51fe4",
+      "title": "Alte Liebe",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-07",
+      "startTime": "13:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/alte-liebe",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "baby-massage-kurs-2371a51c",
       "title": "Baby-Massage-Kurs",
       "description": "Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten Mit Anmeldung Im Baby-Massage-Kurs lernen Bezugspersonen mit Kindern im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …",
@@ -4322,6 +4952,36 @@
       "cancelled": false
     },
     {
+      "id": "wie-verhext-1a1b5895",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-07",
+      "startTime": "14:45",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kreative-holzwerkstatt-9875852f",
       "title": "Kreative Holzwerkstatt",
       "description": "Für Kinder ab 4 Jahren in Begleitung einer erwachsenen Person Ohne Anmeldung Kosten : Solidarische Materialkostenspende 1-5€",
@@ -4349,7 +5009,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "strick-cafe-15a77879",
@@ -4379,6 +5039,36 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "der-frechste-troll-der-welt-1d72babd",
+      "title": "Der frechste Troll der Welt",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-07",
+      "startTime": "15:45",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/der-frechste-troll-der-welt",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -4496,6 +5186,66 @@
       "cancelled": false
     },
     {
+      "id": "emil-und-die-detektive-3e833634",
+      "title": "Emil und die Detektive",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-07",
+      "startTime": "17:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/emil-und-die-detektive-2026",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wie-verhext-0da65f1f",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-07",
+      "startTime": "17:45",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "ein-bus-voller-leben-c6c94784",
       "title": "Ein Bus voller Leben",
       "description": "Andrés (Dani Rovira) ist Musiklehrer in Madrid und träumt noch immer davon, selbst auf der Bühne zu stehen.",
@@ -4520,6 +5270,66 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "heimsuchung-eine-jahrhundertgeschichte-67ebda65",
+      "title": "Heimsuchung - Eine Jahrhundertgeschichte",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-07",
+      "startTime": "19:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/heimsuchung",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wild-horse-nine-3a5b6f36",
+      "title": "Wild Horse Nine",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-07",
+      "startTime": "20:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wild-horse-nine",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4769,6 +5579,36 @@
       "cancelled": false
     },
     {
+      "id": "alte-liebe-9f02387e",
+      "title": "Alte Liebe",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-08",
+      "startTime": "13:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/alte-liebe",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kiezspaziergaenge-in-weissensee-e9f34ed8",
       "title": "Kiezspaziergänge in Weißensee",
       "description": "Gemeinsam statt allein unterwegs sein! Bei unseren Spaziergängen entdecken wir Weißensee, genießen die frische Luft und bleiben gemeinsam in Bewegung. In entspannter Atmosphäre ist Zeit für nette Gespräche, neue Begegnungen und kleine Entdeckungen im Kiez. Wer mag, kann den Nachmittag anschließend ab 16 Uhr bei Kaffee und Kuchen im Kiezcafé ausklingen lassen.\n\nWann: Jeden Dienstag, 14:30–15:30/15:45 Uhr\nTreffpunkt: 14:15 Uhr im Garten des Stadtteilzentrums\nOhne Anmeldung – einfach vorbeikommen!",
@@ -4800,6 +5640,36 @@
       "cancelled": false
     },
     {
+      "id": "wie-verhext-1b3dc99c",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-08",
+      "startTime": "14:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "geschichten-kiste-2db23758",
       "title": "Geschichten-Kiste",
       "description": "Jeden Dienstag um 15 Uhr öffnen wir unsere Geschichten-Kiste für euch!\nEinfach hinsetzen, lauschen und schöne Illustrationen anschauen.\nWir freuen uns auf euch!\n\nFür Kinder. Keine Anmeldung nötig\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=270517",
@@ -4819,6 +5689,36 @@
       "source": "wolfdietrich-schnurre-bibliothek",
       "sources": [
         "wolfdietrich-schnurre-bibliothek"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "der-frechste-troll-der-welt-64218dee",
+      "title": "Der frechste Troll der Welt",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-08",
+      "startTime": "15:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/der-frechste-troll-der-welt",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4888,6 +5788,36 @@
       "cancelled": false
     },
     {
+      "id": "emil-und-die-detektive-ed92080c",
+      "title": "Emil und die Detektive",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-08",
+      "startTime": "17:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/emil-und-die-detektive-2026",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "la-bola-negra-4c825d3e",
       "title": "La bola negra",
       "description": "ES/F 2026 | 155 min | Spielfilm | R: Javier Ambrossi | Javier Calvo | DF + OmU | Drei Leben, drei miteinander verwobene Schicksale, ein gemeinsames Erbe: Die Jahre 1932, 1937 und 2017 umspannend",
@@ -4912,6 +5842,36 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wie-verhext-ba5eb565",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-08",
+      "startTime": "17:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -5037,6 +5997,36 @@
       "cancelled": false
     },
     {
+      "id": "vaterland-8f48167b",
+      "title": "Vaterland",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-08",
+      "startTime": "19:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/vaterland",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "neu-zeit-dr-neu-trifft-e73c0827",
       "title": "Neu-Zeit: Dr. Neu trifft Gabriele Gysi [VERSCHOBEN!]",
       "description": "Hinweis: Veranstaltung verschoben auf 24.02.2027 !\n\nGabriele Gysi , die große Schwester des Politikers und Publizisten Gregor Gysi,ist eine ostdeutsche Schauspielerin, Regisseurin und Autorin. Die Volksbühne ist ihre künstlerische Heimat.\n\nFrau Gysi ist auch eine unbequeme politische Stimme im Hintergrund: Sie reflektiert ungeschminkt über die DDR und übt Kritik an den zeitgenössischen politischen Verhältnissen, bei denen andere lieber Schweigen. Und derweil gibt es viel, sehr vieles anzusprechen in der Politik, in der Außen- sowie der Innenpolitik: Krieg und Frieden, Demokratie versus Autokratie sind die aktuellen Themen, die uns bewegen und bewegen sollten. Frau Gysis letztes Werk lautet: „Die Nacht, als Soldaten Verkehrspolizisten wurden“, erschienen 2025 im Westend Verlag. Darin arbeitet sie die deutsch-deutsche Geschichte auf, ein Rückblick auf die DDR und was aus dem vereinten Deutschland wurde. „Der Fall Ulrike Guerot – Versuche einer öffentlichen Hinrichtung“, erschienen 2024 im Westend Verlag. In diesem Buch beschreibt Frau Gysi den Skandal um die Politikwissenschaftlerin Prof. Dr. Ulrike Guerot.\n\nÜber Ihre politischen Ansichten und Analysen in Zeiten von Krieg und Krisen …",
@@ -5066,6 +6056,36 @@
       "registrationRequired": false,
       "familyFriendly": false,
       "cancelled": true
+    },
+    {
+      "id": "wild-horse-nine-omu-aff28247",
+      "title": "Wild Horse Nine (OmU)",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-08",
+      "startTime": "20:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wild-horse-nine",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
     },
     {
       "id": "abwaerts-praesentiert-4-texte-filme-ac931e67",
@@ -5220,6 +6240,66 @@
       "cancelled": false
     },
     {
+      "id": "wie-verhext-6f8f0681",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-09",
+      "startTime": "12:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "der-frechste-troll-der-welt-585b550f",
+      "title": "Der frechste Troll der Welt",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-09",
+      "startTime": "13:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/der-frechste-troll-der-welt",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "telefon-beratung-6e47ae18",
       "title": "Telefon-Beratung",
       "description": "Für alle die vor Herausforderungen stehen und sich Unterstützung wünschen Mit oder ohne Anmeldung Du hast eine Frage, ein Problem oder ein Anliegen, …",
@@ -5247,6 +6327,66 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "wie-verhext-9e673e20",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-09",
+      "startTime": "14:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "emil-und-die-detektive-8909a461",
+      "title": "Emil und die Detektive",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-09",
+      "startTime": "15:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/emil-und-die-detektive-2026",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -5356,6 +6496,36 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wie-verhext-15f2d31c",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-09",
+      "startTime": "17:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -5486,9 +6656,39 @@
       "cancelled": false
     },
     {
+      "id": "heimsuchung-eine-jahrhundertgeschichte-f2e15818",
+      "title": "Heimsuchung - Eine Jahrhundertgeschichte",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-09",
+      "startTime": "19:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/heimsuchung",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "donna-the-show-fa0a3dcc",
       "title": "Donna The Show",
-      "description": "Entstanden aus dem Drang, etwas Wagemutiges und Gegenwärtiges auf die Bühne zu bringen, lässt Donna The Show das Revue-Theater des 20. Jahrhundert in einer ungefilterten, sinnlichen und experimentierfreudigen Form neu aufleben.",
+      "description": "Entstanden aus dem Drang, etwas Wagemutiges und Experimentelles auf die Bühne zu bringen, lässt Donna The Show das Revue-Theater des 20. Jahrhundert in einer ungefilterten, sinnlichen und experimentierfreudigen Form neu aufleben.",
       "category": "Theater",
       "categories": [
         "Theater"
@@ -5541,6 +6741,36 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wild-horse-nine-e5349ae6",
+      "title": "Wild Horse Nine",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-09",
+      "startTime": "20:45",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wild-horse-nine",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -9426,7 +10656,7 @@
     {
       "id": "fit-ballet-presents-a-christmas-7430804a",
       "title": "Fit'Ballet Presents: A Christmas Paquita",
-      "description": "Dieses Weihnachten erweckt Fit’Ballet Berlin „Paquita“ zum Leben: eine klassische Ballettvorstellung mit Amateur-Tänzer:innen aller Leistungsstufen, vom Anfänger bis zum Fortgeschrittenen.",
+      "description": "Dieses Weihnachten erweckt Fit’Ballet Berlin „Paquita“ zum Leben: eine klassische Ballettvorstellung mit Amateur-Tänzer:innen aller Leistungsstufen, vom Anfänger bis zur Fortgeschrittenen.",
       "category": "Theater",
       "categories": [
         "Theater"
@@ -9518,7 +10748,7 @@
     {
       "id": "fit-ballet-presents-a-christmas-319ec27d",
       "title": "Fit'Ballet Presents: A Christmas Paquita",
-      "description": "Dieses Weihnachten erweckt Fit’Ballet Berlin „Paquita“ zum Leben: eine klassische Ballettvorstellung mit Amateur-Tänzer:innen aller Leistungsstufen, vom Anfänger bis zum Fortgeschrittenen.",
+      "description": "Dieses Weihnachten erweckt Fit’Ballet Berlin „Paquita“ zum Leben: eine klassische Ballettvorstellung mit Amateur-Tänzer:innen aller Leistungsstufen, vom Anfänger bis zur Fortgeschrittenen.",
       "category": "Theater",
       "categories": [
         "Theater"
@@ -13628,7 +14858,7 @@
     {
       "id": "roadmap-to-my-heartchamber-e52421c2",
       "title": "Roadmap to my Heartchamber",
-      "description": "Roadmap to my Heartchamber ist eine bunte Hitliste, die sich dem wohl beliebtesten Thema in der Musik widmet: Der Liebe. Die lautten compagney BERLIN spielt Arien, Chansons und Schlager, die direkt ins Herz gehen, mit Laute und mit der unverwechselbaren Stimme der Sopranistin Josefine Göhmann!",
+      "description": "Roadmap to my Heartchamber ist eine bunte Hitliste, die sich dem wohl beliebtesten Thema in der Musik widmet: der Liebe. Die lautten compagney BERLIN spielt Arien, Chansons und Schlager, die direkt ins Herz gehen, mit Laute und mit der unverwechselbaren Stimme der Sopranistin Josefine Göhmann!",
       "category": "Theater",
       "categories": [
         "Theater"
@@ -16347,7 +17577,7 @@
     {
       "id": "donna-the-show-3ef199d8",
       "title": "Donna The Show",
-      "description": "Entstanden aus dem Drang, etwas Wagemutiges und Gegenwärtiges auf die Bühne zu bringen, lässt Donna The Show das Revue-Theater des 20. Jahrhundert in einer ungefilterten, sinnlichen und experimentierfreudigen Form neu aufleben.",
+      "description": "Entstanden aus dem Drang, etwas Wagemutiges und Experimentelles auf die Bühne zu bringen, lässt Donna The Show das Revue-Theater des 20. Jahrhundert in einer ungefilterten, sinnlichen und experimentierfreudigen Form neu aufleben.",
       "category": "Theater",
       "categories": [
         "Theater"
@@ -16378,7 +17608,7 @@
     {
       "id": "donna-the-show-84288f04",
       "title": "Donna The Show",
-      "description": "Entstanden aus dem Drang, etwas Wagemutiges und Gegenwärtiges auf die Bühne zu bringen, lässt Donna The Show das Revue-Theater des 20. Jahrhundert in einer ungefilterten, sinnlichen und experimentierfreudigen Form neu aufleben.",
+      "description": "Entstanden aus dem Drang, etwas Wagemutiges und Experimentelles auf die Bühne zu bringen, lässt Donna The Show das Revue-Theater des 20. Jahrhundert in einer ungefilterten, sinnlichen und experimentierfreudigen Form neu aufleben.",
       "category": "Theater",
       "categories": [
         "Theater"
@@ -16439,7 +17669,7 @@
     {
       "id": "donna-the-show-f85cb9f7",
       "title": "Donna The Show",
-      "description": "Entstanden aus dem Drang, etwas Wagemutiges und Gegenwärtiges auf die Bühne zu bringen, lässt Donna The Show das Revue-Theater des 20. Jahrhundert in einer ungefilterten, sinnlichen und experimentierfreudigen Form neu aufleben.",
+      "description": "Entstanden aus dem Drang, etwas Wagemutiges und Experimentelles auf die Bühne zu bringen, lässt Donna The Show das Revue-Theater des 20. Jahrhundert in einer ungefilterten, sinnlichen und experimentierfreudigen Form neu aufleben.",
       "category": "Theater",
       "categories": [
         "Theater"
@@ -16470,7 +17700,7 @@
     {
       "id": "donna-the-show-c214a5f5",
       "title": "Donna The Show",
-      "description": "Entstanden aus dem Drang, etwas Wagemutiges und Gegenwärtiges auf die Bühne zu bringen, lässt Donna The Show das Revue-Theater des 20. Jahrhundert in einer ungefilterten, sinnlichen und experimentierfreudigen Form neu aufleben.",
+      "description": "Entstanden aus dem Drang, etwas Wagemutiges und Experimentelles auf die Bühne zu bringen, lässt Donna The Show das Revue-Theater des 20. Jahrhundert in einer ungefilterten, sinnlichen und experimentierfreudigen Form neu aufleben.",
       "category": "Theater",
       "categories": [
         "Theater"
