@@ -1,522 +1,6 @@
 {
-  "generatedAt": "2026-12-03T19:17:09.919834758Z",
+  "generatedAt": "2026-12-03T23:04:39.086842887Z",
   "events": [
-    {
-      "id": "kinderbauernhof-knirpsenfarm-geoeffnet-616f4131",
-      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
-      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
-      "category": "Natur",
-      "categories": [
-        "Natur"
-      ],
-      "date": "2026-12-03",
-      "startTime": "09:00",
-      "endTime": "16:30",
-      "location": {
-        "name": "Kinderbauernhof Knirpsenfarm",
-        "address": "Malchower Chaussee 2, 13051 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Malchower Grashüpfer e.V.",
-      "url": "https://knirpsenfarm-berlin.de/",
-      "source": "inbox",
-      "sources": [
-        "inbox"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "baby-cafe-e060aec9",
-      "title": "Baby-Café",
-      "description": "Für Menschen mit Babys in allen Familienkonstellationen Ohne Anmeldung Das Babycafé ist ein offenes Austauschformat für frisch gewordene oder werdende Eltern. Hier …",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-03",
-      "startTime": "10:00",
-      "endTime": "11:30",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Café, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/baby-cafe/?wcs_timestamp=1796292000",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "singen-mit-kleinkind-8d112528",
-      "title": "Singen mit Kleinkind",
-      "description": "Für Erwachsene mit Kleinkindern von 1-2 Jahren Wir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Es gibt klingendes Spielzeug und Percussion-Instrumente. Noten und Texte sind vorhanden, bringt aber gerne eure Liedideen mit.",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-03",
-      "startTime": "10:00",
-      "endTime": "10:30",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/singen-klingen-2-2/?wcs_timestamp=1796292030",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "weihnachten-im-hexenwald-f8e22f64",
-      "title": "Weihnachten im Hexenwald",
-      "description": "30.11. – 3.12. | 10 Uhr | 3 – 8 Jahre / Dauer ca. 40 Min. | Von Beatrice Ellinger | Der Weihnachtsmann ist viel zu spät dran, um die Geschenke rechtzeitig zu den Kindern zu bringen.",
-      "category": "Theater",
-      "categories": [
-        "Theater"
-      ],
-      "date": "2026-12-03",
-      "startTime": "10:00",
-      "endTime": "12:00",
-      "location": {
-        "name": "BÜHNE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 5
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/weihnachten-im-hexenwald/2026-12-03/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/07/Weihnachten-im-Hexenwlad.png",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "offenes-atelier-malen-nach-sound-87a25791",
-      "title": "Offenes Atelier, Malen nach Sound",
-      "description": "Dienstag: 11-14 Uhr | Donnerstag: 11-14 Uhr | Durch Sounds ausgelöste seelische Regungen erkennen und visuell auf Papier artikulieren.",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-03",
-      "startTime": "11:00",
-      "endTime": "14:00",
-      "location": {
-        "name": "ATELIER Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/offenes-atelier-malen-nach-sound-2/2026-12-03/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2025/09/malen-nach-sound.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "soft-opening-11023005",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-03",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-03/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "digital-zebra-473fc5ae",
-      "title": "Digital-Zebra",
-      "description": "Probleme mit dem Smartphone, dem Internet oder mit digitalen Formularen?\nDann kommen Sie zum Digital-Zebra!\nIch unterstütze Sie ohne Voranmeldung und kostenfrei.\n\nMeine Servicezeiten in der Wolfdietrich-Schnurre-Bibliothek:\n\n*jeden Donnerstag* von 13.00 - 16.00 Uhr\n*jeden 2. und 4. Montag* von 13.00 - 16.00 Uhr\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=294835",
-      "category": "",
-      "date": "2026-12-03",
-      "startTime": "13:00",
-      "endTime": "16:00",
-      "location": {
-        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtbibliothek Pankow",
-      "url": "https://weissens.ee/#digital-zebra-473fc5ae",
-      "source": "wolfdietrich-schnurre-bibliothek",
-      "sources": [
-        "wolfdietrich-schnurre-bibliothek"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "initiative-faires-pankow-5df09e00",
-      "title": "Initiative Faires.Pankow",
-      "description": "Der Faire.Donnerstag ist ein neues wöchentliches Nachbarschaftsprojekt im Stadtteilzentrum Weißensee, das ökologische Nachhaltigkeit, soziale Teilhabe und gemeinschaftliches Handeln verbindet.\nImmer donnerstags wird das Haus zum Treffpunkt für alle, die teilen, helfen, tauschen oder einfach beisammen sein möchten.\n\nDas Herzstück ist das Fair.Café – immer von 14 bis 17 Uhr . Hier gibt es kostenlosen Kaffee, gerettete Lebensmittel, nette Gespräche und Raum für neue Ideen – ganz ohne Konsumzwang und Kostendruck, getragen vom Engagement Nachbarschaftsinitiative Faires.Pankow. Bringt gerne (Stoff)-Tüten, Dosen und andere lebensmittelsichere Behälter mit, um die geretteten Lebensmittel sicher zu transportieren. Achtung: Die geretteten Lebensmittel sind möglicherweise schon vor dem Ende der Veranstaltung vergriffen, je nach Menge und Rückfrage. Beginn der Ausgabe ist um 14 Uhr.\n\nIm Anschluss an das Fair.Café finden wechselnde Workshops, Aktionen und Veranstaltungen rund um Nachhaltigkeit, Reparatur, Upcycling oder Nachbarschaftsprojekte statt. Hier können sich alle einbringen, mitmachen oder selbst etwas auf die Beine stellen. Wie mitmachen? Komm vorbei – mit deiner Idee! Ob beim …",
-      "category": "Beratung",
-      "categories": [
-        "Nachbarschaft"
-      ],
-      "date": "2026-12-03",
-      "startTime": "14:00",
-      "endTime": "17:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/faircafe%CC%81.png",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "aus-der-tonne-e0895513",
-      "title": "Aus der Tonne",
-      "description": "Ein Upcycling- und Kreativangebot für Kinder ab 4 Jahren und Bezugspersonen Ohne Anmeldung Holt euren Müll, Rammsch und Schrott aus der Tonne! Gemeinsam machen wir …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-03",
-      "startTime": "16:00",
-      "endTime": "17:30",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Kreativwerkstatt (Untergeschoss), Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/sprechstunde-familienrecht/?wcs_timestamp=1796313600",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "offene-beratung-baf9c35a",
-      "title": "Offene Beratung",
-      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen Mit oder ohne Anmeldung Du hast eine Frage, ein Problem oder ein Anliegen, …",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-03",
-      "startTime": "16:00",
-      "endTime": "17:00",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/offene-beratung/?wcs_timestamp=1796313600",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "einar-schleef-ich-habe-kein-33e72f29",
-      "title": "Einar Schleef – Ich habe kein Deutschland gefunden",
-      "description": "D 2026 | 93 min | Dokumentarfilm | R: Sandra Prechtel | Einar Schleef war Theatermacher, Bühnenbildner, Schriftsteller, Fotograf, Maler und Filmemacher.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-03",
-      "startTime": "17:00",
-      "endTime": "19:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/einar-schleef-ich-habe-kein-deutschland-gefunden/2026-12-03/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/Einar-Schleef_Foto-Boris-Klinge_copyright.Filmgalerie451.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "repariererei-35560262",
-      "title": "Repariererei",
-      "description": "Du hast ein altes oder kaputtes Lieblingsstück zu Hause? Du möchtest es reparieren, aber dir fehlen die Werkzeuge oder das Know-How? Du tüftelst gern und hast Lust, dein Wissen mit anderen zu teilen? Dann komm doch zur Repariererei! Ob platter Reifen, Wackelkontakt oder loses Stuhlbein - unsere erfahrenen Ehrenamtlichen beraten und unterstützen Dich. Wir haben Werkzeuge vor Ort.\nJeden 1. und 3. Donnerstag von 18 – 20 Uhr Im Kreativraum (UG)\nAnsprechpersonen: Franziska, Rouven \u0026 Thomas\nInfo: 0177 3265082 oder reparierbar-stz@mail.de\nKostenbeitrag: Spenden",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-03",
-      "startTime": "18:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/repariererei.jpg",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "schwangerengruppe-eedcaed0",
-      "title": "Schwangerengruppe",
-      "description": "Austausch und Impulse für alle schwangere Menschen Mit Anmeldung Kostenfrei Die Schwangerengruppe bietet …",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-03",
-      "startTime": "18:00",
-      "endTime": "19:00",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/schwangerengruppe/?wcs_timestamp=1796320800",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "ein-bus-voller-leben-ccc5e4a0",
-      "title": "Ein Bus voller Leben",
-      "description": "Andrés (Dani Rovira) ist Musiklehrer in Madrid und träumt noch immer davon, selbst auf der Bühne zu stehen.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-03",
-      "startTime": "18:45",
-      "endTime": "21:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/ein-bus-voller-leben/2026-12-03/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Ein-Bus-voller-Leben_Foto-David-Herranz_copyright.2026_24-Bilder-Film-GmbH.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "buchpremiere-auf-der-buehne-tentakel-84d2c32c",
-      "title": "Buchpremiere auf der Bühne: »Tentakel ausbilden«. Mit Alexander Graeff \u0026 Nadine Kube",
-      "description": "Das Team der Bühne hat anlässlich des Erscheinens des neuen Buches von Brotfabrik Literaturkurator Alexander Graeff den Autor eingeladen.",
-      "category": "Theater",
-      "categories": [
-        "Theater"
-      ],
-      "date": "2026-12-03",
-      "startTime": "19:30",
-      "endTime": "21:30",
-      "location": {
-        "name": "BÜHNE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 5
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/buchpremiere-auf-der-buehne-alexander-graeff-tentakel-ausbilden/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Tentakel-ausbilden.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "tentakel-ausbilden-buchpremiere-mit-alex-fe65abbf",
-      "title": "»Tentakel ausbilden« – Buchpremiere mit Alexander Graeff \u0026 Nadine Kube",
-      "description": "In »Tentakel ausbilden. Plädoyer für queeres Denken« (Gans Verlag, 2026) verknüpft Alexander Graeff persönliche Erfahrungen aus Dorfkindheit, queerer Selbstfindung und Literaturbetrieb.",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-03",
-      "startTime": "19:30",
-      "endTime": "21:30",
-      "location": {
-        "name": "BÜHNE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 5
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/tentakel-ausbilden-buchpremiere-mit-alexander-graeff-nadine-kube/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Tentakel-ausbilden.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "la-bola-negra-2fd067e7",
-      "title": "La bola negra",
-      "description": "ES/F 2026 | 155 min | Spielfilm | R: Javier Ambrossi | Javier Calvo | DF + OmU | Drei Leben, drei miteinander verwobene Schicksale, ein gemeinsames Erbe: Die Jahre 1932, 1937 und 2017 umspannend",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-03",
-      "startTime": "20:30",
-      "endTime": "22:30",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/la-bola-negra/2026-12-03/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/La-bola-negra_copyright.Pandora-Filmverleih.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-edba4cd3",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
@@ -4861,6 +4345,37 @@
       "cancelled": false
     },
     {
+      "id": "initiative-faires-pankow-73b7ad7b",
+      "title": "Initiative Faires.Pankow",
+      "description": "Der Faire.Donnerstag ist ein neues wöchentliches Nachbarschaftsprojekt im Stadtteilzentrum Weißensee, das ökologische Nachhaltigkeit, soziale Teilhabe und gemeinschaftliches Handeln verbindet.\nImmer donnerstags wird das Haus zum Treffpunkt für alle, die teilen, helfen, tauschen oder einfach beisammen sein möchten.\n\nDas Herzstück ist das Fair.Café – immer von 14 bis 17 Uhr . Hier gibt es kostenlosen Kaffee, gerettete Lebensmittel, nette Gespräche und Raum für neue Ideen – ganz ohne Konsumzwang und Kostendruck, getragen vom Engagement Nachbarschaftsinitiative Faires.Pankow. Bringt gerne (Stoff)-Tüten, Dosen und andere lebensmittelsichere Behälter mit, um die geretteten Lebensmittel sicher zu transportieren. Achtung: Die geretteten Lebensmittel sind möglicherweise schon vor dem Ende der Veranstaltung vergriffen, je nach Menge und Rückfrage. Beginn der Ausgabe ist um 14 Uhr.\n\nIm Anschluss an das Fair.Café finden wechselnde Workshops, Aktionen und Veranstaltungen rund um Nachhaltigkeit, Reparatur, Upcycling oder Nachbarschaftsprojekte statt. Hier können sich alle einbringen, mitmachen oder selbst etwas auf die Beine stellen. Wie mitmachen? Komm vorbei – mit deiner Idee! Ob beim …",
+      "category": "Beratung",
+      "categories": [
+        "Nachbarschaft"
+      ],
+      "date": "2026-12-10",
+      "startTime": "14:00",
+      "endTime": "17:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/faircafe%CC%81.png",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "aus-der-tonne-76b5d75a",
       "title": "Aus der Tonne",
       "description": "Ein Upcycling- und Kreativangebot für Kinder ab 4 Jahren und Bezugspersonen Ohne Anmeldung Holt euren Müll, Rammsch und Schrott aus der Tonne! Gemeinsam machen wir …",
@@ -8075,6 +7590,37 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "repariererei-fce10c10",
+      "title": "Repariererei",
+      "description": "Du hast ein altes oder kaputtes Lieblingsstück zu Hause? Du möchtest es reparieren, aber dir fehlen die Werkzeuge oder das Know-How? Du tüftelst gern und hast Lust, dein Wissen mit anderen zu teilen? Dann komm doch zur Repariererei! Ob platter Reifen, Wackelkontakt oder loses Stuhlbein - unsere erfahrenen Ehrenamtlichen beraten und unterstützen Dich. Wir haben Werkzeuge vor Ort.\nJeden 1. und 3. Donnerstag von 18 – 20 Uhr Im Kreativraum (UG)\nAnsprechpersonen: Franziska, Rouven \u0026 Thomas\nInfo: 0177 3265082 oder reparierbar-stz@mail.de\nKostenbeitrag: Spenden",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2026-12-17",
+      "startTime": "18:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/repariererei.jpg",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -13494,6 +13040,37 @@
       "cancelled": false
     },
     {
+      "id": "soft-opening-d761a653",
+      "title": "SOFT OPENING",
+      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2027-01-03",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2027-01-03/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "100-jahre-stan-ollie-6b51c9e2",
       "title": "100 Jahre Stan \u0026 Ollie",
       "description": "Filmkonzert mit dem METROPOLIS ORCHESTER BERLIN und Knut Elstermann. Richard Siedhoff und Manuel Rösler komponierten brandneue und witzige Musiken exklusiv für dieses Konzert. Die Moderation liegt wie immer in den kundigen Händen des großartigen Knut Elstermann, der am 2. Januar mit Filmpate Stefan Jürgens über die beiden bedeutenden Komiker sprechen wird. Swing-Party mit Let it Swing School am 3. Januar.",
@@ -16142,6 +15719,65 @@
       "cancelled": false
     },
     {
+      "id": "kinderbauernhof-knirpsenfarm-geoeffnet-99326e04",
+      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
+      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
+      "category": "Natur",
+      "categories": [
+        "Natur"
+      ],
+      "date": "2027-02-02",
+      "startTime": "09:00",
+      "endTime": "16:30",
+      "location": {
+        "name": "Kinderbauernhof Knirpsenfarm",
+        "address": "Malchower Chaussee 2, 13051 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Malchower Grashüpfer e.V.",
+      "url": "https://knirpsenfarm-berlin.de/",
+      "source": "inbox",
+      "sources": [
+        "inbox"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "wochenmarkt-antonplatz-d9ec0bba",
+      "title": "Wochenmarkt Antonplatz",
+      "description": "Wochenmarkt auf dem Antonplatz, dienstags und freitags. An Feiertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter bestätigt).",
+      "category": "Markt",
+      "categories": [
+        "Markt"
+      ],
+      "date": "2027-02-02",
+      "startTime": "09:00",
+      "endTime": "18:00",
+      "location": {
+        "name": "Wochenmarkt Antonplatz",
+        "address": "Antonplatz, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "url": "https://www.openstreetmap.org/node/12356318726",
+      "source": "inbox",
+      "sources": [
+        "inbox"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "yannicks-salon-meisterwerke-der-kammermu-2158c92d",
       "title": "Yannicks Salon - Meisterwerke der Kammermusik",
       "description": "Mit Yannick Rafalimanana\n\nDer mehrfach ausgezeichnete Pianist Yannick Rafalimanana lädt zu einem außergewöhnlichen Klavierquartett-Abend in seinen Musiksalon ein. Mit der renommierten Geigerin Viviane Hagner und dem Cellisten Mikayel Hakhnazaryan kehren zwei geschätzte Gäste zurück. Seine Premiere feiert der irische Bratschist Martin Moriarty. Viviane Hagner konzertiert weltweit mit den bedeutendsten Orchestern und wurde kürzlich mit dem Bundesverdienstkreuz ausgezeichnet. Martin Moriarty zählt zu Irlands führenden Streichern. Mikayel Hakhnazaryan ist Cellist des Kuss Quartetts, Solocellist des Münchner Kammerorchesters und regelmäßiger Gast bei den Berliner Philharmonikern. Yannick Rafalimanana gastiert international auf bedeutenden Podien, als Solist in der Berliner Philharmonie sowie mit dem Pangaea Trio Berlin.\n\nEinlass: 18:30 Uhr\nBeginn: 19:30 Uhr\nTickets: 19,62 Euro Normalpreis / 32,04 Euro Supporterpreis (inkl. VVK-Gebühr) - online und beim Ticketshop vor Ort erhältlich! | Abendkasse: 23 Euro\n\nBestuhlt Freie Platzwahl",
@@ -16754,6 +16390,37 @@
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "sinatra-the-swingin-ladies-7d139d5b",
+      "title": "Sinatra \u0026 The Swingin' Ladies",
+      "description": "Die schönsten Duette\n\nRoger Pabst \u0026 Orchestra präsentieren\n\nSINATRA \u0026 The Swingin` Ladies | Die schönsten Duette\n\nFür die Saison 2027/28 haben sich Roger Pabst und seine Gesangspartnerinnen etwas ganz Besonderes einfallen lassen: Die Hits von Frankie Boy im Duett! Sinatra hat im Laufe seiner jahrzehntelangen Karriere oft und gern mit den grössten Sängerinnen des amerikanischen Entertainments gearbeitet-Ella Fitzgerald, Peggy Lee, Natalie Cole, Aretha Franklin, Liza Minelli, Barbra Streisand...und natürlich mit seiner Tochter Nancy! Freuen Sie sich auf eine abwechslungsreiches und humorvolles Programm- There`s No Business Like Showbusiness!\n\nEinlass: 19:00 Uhr\nBeginn: 20:00 Uhr\nTickets: Ab 35 Euro (inkl. VVK-Gebühr) - online und beim Ticketshop vor Ort erhältlich! | Abendkasse: Ab 39 Euro\n\nBestuhlt Mit Sitzplatzreservierung",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-04-03",
+      "startTime": "20:00",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 35
+      },
+      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
+      "url": "https://www.peteredel.de/events/",
+      "image": "https://www.peteredel.de/media/2724/sinatra-small.jpg",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
