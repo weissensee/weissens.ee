@@ -1,470 +1,10 @@
 {
-  "generatedAt": "2026-12-06T15:08:10.217984795Z",
+  "generatedAt": "2026-12-06T23:52:32.039042293Z",
   "events": [
-    {
-      "id": "hansamarkt-troedelmarkt-weissensee-58f57a90",
-      "title": "HansaMarkt – Trödelmarkt Weißensee",
-      "description": "Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. Für Besucher 9–16 Uhr.",
-      "category": "Markt",
-      "categories": [
-        "Markt"
-      ],
-      "date": "2026-12-06",
-      "startTime": "09:00",
-      "endTime": "16:00",
-      "location": {
-        "name": "HansaMarkt – Trödelmarkt Weißensee",
-        "address": "Hansastraße 188, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "HansaMarkt",
-      "url": "https://www.hansamarkt.de/",
-      "source": "hansamarkt",
-      "sources": [
-        "hansamarkt"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "kinderbauernhof-knirpsenfarm-geoeffnet-20ddc7c3",
-      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
-      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.",
-      "category": "Natur",
-      "categories": [
-        "Natur"
-      ],
-      "date": "2026-12-06",
-      "startTime": "09:00",
-      "endTime": "16:00",
-      "location": {
-        "name": "Kinderbauernhof Knirpsenfarm",
-        "address": "Malchower Chaussee 2, 13051 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Malchower Grashüpfer e.V.",
-      "url": "https://knirpsenfarm-berlin.de/",
-      "source": "inbox",
-      "sources": [
-        "inbox"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "soft-opening-a9fc24ba",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-06",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-06/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "queer-bake-cake-6d8b2dcd",
-      "title": "Queer Bake \u0026 Cake",
-      "description": "Wir kommen sonntags in entspannter Atmosphäre zum crazy Backen und Kaffee-Klatschen zusammen. Dabei stehen Spaß und Austausch für die LGBTQ+ Community im Vordergrund.\nLeitung: Mike Falk, Emanzipatorische Selbsthilfe e.V.\nAnmeldung: queerbakeandcake@gmx.de oder über Instagram @queerbakeandcake.de",
-      "category": "Nachbarschaft",
-      "categories": [
-        "Nachbarschaft"
-      ],
-      "date": "2026-12-06",
-      "startTime": "12:00",
-      "endTime": "17:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/2.jpeg",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wintermarkt-brotfabrik-f71b4584",
-      "title": "Wintermarkt Brotfabrik",
-      "description": "Stände mit Selbstgemachtem, 14.00 Auftritt Chor ‚Jede Woche Anders‘, 15.00 Auftritt Chor WinsVox-Ensemble, 16.30 Auftritt Chor der Brotfabrik: Inklusiver Musikalischer Salon",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-06",
-      "startTime": "13:00",
-      "endTime": "18:00",
-      "location": {
-        "name": "Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/wintermarkt-brotfabrik/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Wintermarkt-.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "2m-wo-ist-dein-platz-f041b9b0",
-      "title": "2m² – Wo ist dein Platz für die Ewigkeit",
-      "description": "D/B/TR 2026 | 82 min | Dokumentarfilm | R: Volkan Üce | Tayfun, ein Bestatter für die belgisch-türkische Gemeinschaft, muss Familien dabei helfen, zu entscheiden, wo ihre Angehörigen beigesetzt werden sollen.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-06",
-      "startTime": "15:00",
-      "endTime": "17:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/2m%c2%b2-wo-ist-dein-platz-fuer-die-ewigkeit/2026-12-06/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/2m2_copyright.Menuetto2Pilotsfilmfaustmitrafilms2025.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "tanztee-im-peter-edel-582d2d43",
-      "title": "Tanztee im PETER EDEL",
-      "description": "Mit der Alex-Band\n\nDer Klassiker des Hauses mit über 50-jähriger Tradition! Einmal monatlich versammeln sich alle Tanzfreudigen im Großen Saal am Weißen See und erleben neben ausgesuchten DJs auch Livemusik, Motto-Parties und mehr.\n\nEine Veranstaltung, das ganz besonders denen eine Freude machen soll, die den alten Kulturhaus-Flair noch im Herzen tragen!\n\nEinlass: 14:00 Uhr\nBeginn: 15:00 Uhr\nTickets: 11,34 Euro (inkl. VVK-Gebühr) - online und beim Ticketshop vor Ort erhältlich! | 11,34 Euro (Tageskasse)\n\nBestuhlt Freie Platzwahl",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-06",
-      "startTime": "15:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 11.34
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/tanztee-im-peter-edel/",
-      "image": "https://www.peteredel.de/media/2199/tanztee-peter-edel.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "frau-holle-a8555628",
-      "title": "Frau Holle",
-      "description": "Erzähltheater mit Objekten aus der Backstube | Es schneit, es schneit! Endlich! Frau Holle schüttelt die Betten aus! Was für ein Glück!",
-      "category": "Theater",
-      "categories": [
-        "Theater"
-      ],
-      "date": "2026-12-06",
-      "startTime": "16:00",
-      "endTime": "18:00",
-      "location": {
-        "name": "BÜHNE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 5
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/frau-holle-2/2026-12-06/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/holle.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "schoene-seelen-a3aa0261",
-      "title": "Schöne Seelen",
-      "description": "Sommer 1996. Der ewig jugendliche Tagelöhner Freddy, hangelt sich von einem Gelegenheitsjob zum nächsten.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-06",
-      "startTime": "16:30",
-      "endTime": "18:30",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/schoene-seelen-2/2026-12-06/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Schoene-Seelen_copyright.Camino-Filmverleih.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-a31cbe3f",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-06",
-      "startTime": "17:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "ein-bus-voller-leben-4956ae93",
-      "title": "Ein Bus voller Leben",
-      "description": "Andrés (Dani Rovira) ist Musiklehrer in Madrid und träumt noch immer davon, selbst auf der Bühne zu stehen.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-06",
-      "startTime": "18:45",
-      "endTime": "21:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/ein-bus-voller-leben/2026-12-06/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Ein-Bus-voller-Leben_Foto-David-Herranz_copyright.2026_24-Bilder-Film-GmbH.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "vaterland-5b9cf712",
-      "title": "Vaterland",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-06",
-      "startTime": "19:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/vaterland",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "die-letzten-kinder-der-ddr-32b051c1",
-      "title": "Die letzten Kinder der DDR | Beginn",
-      "description": "Immer am ersten Sonntag im Monat in der Brotfabrik nehmen vier Berliner Liedermacher*innen mit DDR-Eltern das Publikum mit auf eine musikalische Reise in eine Geschichte, die zu oft auf ihre dunkelsten Kapitel reduziert wird.",
-      "category": "Theater",
-      "categories": [
-        "Theater"
-      ],
-      "date": "2026-12-06",
-      "startTime": "20:00",
-      "endTime": "22:00",
-      "location": {
-        "name": "BÜHNE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 8
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/die-letzten-kinder-der-ddr-beginn/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/06/Die-letzten-Kinder-der-DDR-1.png",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wild-horse-nine-2c1ff44f",
-      "title": "Wild Horse Nine",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-06",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wild-horse-nine",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "la-bola-negra-6c52bcb3",
-      "title": "La bola negra",
-      "description": "ES/F 2026 | 155 min | Spielfilm | R: Javier Ambrossi | Javier Calvo | DF + OmU | Drei Leben, drei miteinander verwobene Schicksale, ein gemeinsames Erbe: Die Jahre 1932, 1937 und 2017 umspannend",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-06",
-      "startTime": "20:30",
-      "endTime": "22:30",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/la-bola-negra/2026-12-06/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/La-bola-negra_copyright.Pandora-Filmverleih.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
     {
       "id": "babysprechstunde-6b460f90",
       "title": "Babysprechstunde",
-      "description": "Für Familien mit Babys und Kleinkindern bis 1,5 Jahre Mit Anmeldung Euer Baby schreit sehr viel oder schläft sehr wenig?​",
+      "description": "Für Familien mit Babys und Kleinkindern bis 1,5 Jahre\n\nMit Anmeldung\n\nEuer Baby schreit sehr viel oder schläft sehr wenig?\n\n\u003c!...",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -524,7 +64,7 @@
     {
       "id": "offene-beratung-dc066324",
       "title": "Offene Beratung",
-      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen Mit oder ohne Anmeldung Du hast eine Frage, ein Problem oder ein Anliegen, …",
+      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -616,7 +156,7 @@
     {
       "id": "unser-dorf-0fece0f8",
       "title": "Unser Dorf",
-      "description": "Austauschgruppe für Eltern und Bezugspersonen von Babys, die viel Begleitung brauchen Ohne Anmeldung Dein Baby weint viel, schläft schlecht oder lässt sich schwer …",
+      "description": "Austauschgruppe für Eltern und Bezugspersonen von Babys, die viel Begleitung brauchen\n\nOhne Anmeldung\n\nDein Baby weint viel, schläft schlecht oder lässt sich schwer …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -769,7 +309,7 @@
     {
       "id": "baby-massage-kurs-2371a51c",
       "title": "Baby-Massage-Kurs",
-      "description": "Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten Mit Anmeldung Im Baby-Massage-Kurs lernen Bezugspersonen mit Kindern im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …",
+      "description": "Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten\n\nMit Anmeldung\n\nIm Baby-Massage-Kurs lernen Bezugspersonen mit Kindern im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -829,7 +369,7 @@
     {
       "id": "kreative-holzwerkstatt-9875852f",
       "title": "Kreative Holzwerkstatt",
-      "description": "Für Kinder ab 4 Jahren in Begleitung einer erwachsenen Person Ohne Anmeldung Kosten : Solidarische Materialkostenspende 1-5€",
+      "description": "Für Kinder ab 4 Jahren in Begleitung einer erwachsenen Person\n\nOhne Anmeldung\n\nKosten : Solidarische Materialkostenspende 1-5€\n\n\u003c!-- wp:paragraph ...",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -859,7 +399,7 @@
     {
       "id": "strick-cafe-15a77879",
       "title": "Strick-Café",
-      "description": "Für alle, die Freude am Stricken haben Ohne Anmeldung Hast du Freude am Stricken und suchst Gleichgesinnte? Liegt bei dir zu Hause vielleicht ein angefangenes …",
+      "description": "Für alle, die Freude am Stricken haben\n\nOhne Anmeldung\n\nHast du Freude am Stricken und suchst Gleichgesinnte? Liegt bei dir zu Hause vielleicht ein angefangenes …",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -1245,7 +785,7 @@
     {
       "id": "pilates-mit-baby-3c0d00ef",
       "title": "Pilates mit Baby",
-      "description": "Mit Anmeldung , es gibt noch freie Plätze! Bringe Deinen Körper in Bewegung und kräftige Deine Muskulatur, besonders die von Beckenboden, Bauch und Rücken.",
+      "description": "Mit Anmeldung , es gibt noch freie Plätze!\n\nBringe Deinen Körper in Bewegung und kräftige Deine Muskulatur, besonders die von Beckenboden, Bauch und Rücken.\n\n\u003c...",
       "category": "Sport",
       "categories": [
         "Sport"
@@ -1334,7 +874,7 @@
     {
       "id": "bewegungsbaustelle-a7142419",
       "title": "Bewegungsbaustelle",
-      "description": "Offenes Bewegungsangebot für Kinder von 1 bis 3 Jahren mit Bezugspersonen Ohne Anmeldung Jeden Dienstag bauen wir eine kleine Bewegungsbaustelle auf, die euch zur freien Nutzung zur …",
+      "description": "Offenes Bewegungsangebot für Kinder von 1 bis 3 Jahren mit Bezugspersonen\n\nOhne Anmeldung\n\nJeden Dienstag bauen wir eine kleine Bewegungsbaustelle auf, die euch zur freien Nutzung zur …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -1788,7 +1328,7 @@
     {
       "id": "hatha-yoga-1a801dd6",
       "title": "Hatha Yoga",
-      "description": "Mit Anmeldung Schön, dass du da bist und Lust hast Yoga zu praktizieren. Meine Stunden legen den Fokus auf Ausrichtung, Körperbewusstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarbeit), Meditation und Mantras, um die Reise …",
+      "description": "Mit Anmeldung\n\nSchön, dass du da bist und Lust hast Yoga zu praktizieren. Meine Stunden legen den Fokus auf Ausrichtung, Körperbewusstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarbeit), Meditation und Mantras, um die Reise …",
       "category": "Sport",
       "categories": [
         "Sport"
@@ -1903,37 +1443,6 @@
       "cancelled": false
     },
     {
-      "id": "neu-zeit-dr-neu-trifft-e73c0827",
-      "title": "Neu-Zeit: Dr. Neu trifft Gabriele Gysi [VERSCHOBEN!]",
-      "description": "Hinweis: Veranstaltung verschoben auf 24.02.2027 !\n\nGabriele Gysi , die große Schwester des Politikers und Publizisten Gregor Gysi,ist eine ostdeutsche Schauspielerin, Regisseurin und Autorin. Die Volksbühne ist ihre künstlerische Heimat.\n\nFrau Gysi ist auch eine unbequeme politische Stimme im Hintergrund: Sie reflektiert ungeschminkt über die DDR und übt Kritik an den zeitgenössischen politischen Verhältnissen, bei denen andere lieber Schweigen. Und derweil gibt es viel, sehr vieles anzusprechen in der Politik, in der Außen- sowie der Innenpolitik: Krieg und Frieden, Demokratie versus Autokratie sind die aktuellen Themen, die uns bewegen und bewegen sollten. Frau Gysis letztes Werk lautet: „Die Nacht, als Soldaten Verkehrspolizisten wurden“, erschienen 2025 im Westend Verlag. Darin arbeitet sie die deutsch-deutsche Geschichte auf, ein Rückblick auf die DDR und was aus dem vereinten Deutschland wurde. „Der Fall Ulrike Guerot – Versuche einer öffentlichen Hinrichtung“, erschienen 2024 im Westend Verlag. In diesem Buch beschreibt Frau Gysi den Skandal um die Politikwissenschaftlerin Prof. Dr. Ulrike Guerot.\n\nÜber Ihre politischen Ansichten und Analysen in Zeiten von Krieg und Krisen …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-08",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/",
-      "image": "https://www.peteredel.de/media/2737/ggysi.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": true
-    },
-    {
       "id": "wild-horse-nine-omu-aff28247",
       "title": "Wild Horse Nine (OmU)",
       "description": "",
@@ -2027,7 +1536,7 @@
     {
       "id": "krabbelgruppe-b22b6b38",
       "title": "Krabbelgruppe",
-      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren Ohne Anmeldung In der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
+      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren\n\nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
       "category": "Sport",
       "categories": [
         "Sport"
@@ -2057,7 +1566,7 @@
     {
       "id": "krabbelgruppe-cb10cc7f",
       "title": "Krabbelgruppe",
-      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren Ohne Anmeldung In der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
+      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren\n\nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
       "category": "Sport",
       "categories": [
         "Sport"
@@ -2178,7 +1687,7 @@
     {
       "id": "telefon-beratung-6e47ae18",
       "title": "Telefon-Beratung",
-      "description": "Für alle die vor Herausforderungen stehen und sich Unterstützung wünschen Mit oder ohne Anmeldung Du hast eine Frage, ein Problem oder ein Anliegen, …",
+      "description": "Für alle die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -2325,7 +1834,7 @@
     {
       "id": "queer-cafe-37a2f666",
       "title": "Queer Café",
-      "description": "Für queere Menschen in Familien und in Familienplanung Ohne Anmeldung Das Queer Café ist ein offener Treff und ein safer space für queere …",
+      "description": "Für queere Menschen in Familien und in Familienplanung\n\nOhne Anmeldung\n\nDas Queer Café ist ein offener Treff und ein safer space für queere …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -2717,7 +2226,7 @@
     {
       "id": "baby-cafe-c298e39a",
       "title": "Baby-Café",
-      "description": "Für Menschen mit Babys in allen Familienkonstellationen Ohne Anmeldung Das Babycafé ist ein offenes Austauschformat für frisch gewordene oder werdende Eltern. Hier …",
+      "description": "Für Menschen mit Babys in allen Familienkonstellationen\n\nOhne Anmeldung\n\nDas Babycafé ist ein offenes Austauschformat für frisch gewordene oder werdende Eltern. Hier …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -2747,7 +2256,7 @@
     {
       "id": "singen-mit-kleinkind-1af77f8e",
       "title": "Singen mit Kleinkind",
-      "description": "Für Erwachsene mit Kleinkindern von 1-2 Jahren Wir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Es gibt klingendes Spielzeug und Percussion-Instrumente. Noten und Texte sind vorhanden, bringt aber gerne eure Liedideen mit.",
+      "description": "Für Erwachsene mit Kleinkindern von 1-2 Jahren\n\nWir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Es gibt klingendes Spielzeug und Percussion-Instrumente. Noten und Texte sind vorhanden, bringt aber gerne eure Liedideen mit.\n\n\u003c!-- /...",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -2896,7 +2405,7 @@
     {
       "id": "aus-der-tonne-76b5d75a",
       "title": "Aus der Tonne",
-      "description": "Ein Upcycling- und Kreativangebot für Kinder ab 4 Jahren und Bezugspersonen Ohne Anmeldung Holt euren Müll, Rammsch und Schrott aus der Tonne! Gemeinsam machen wir …",
+      "description": "Ein Upcycling- und Kreativangebot für Kinder ab 4 Jahren und Bezugspersonen\n\nOhne Anmeldung\n\nHolt euren Müll, Rammsch und Schrott aus der Tonne! Gemeinsam machen wir …",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -2952,7 +2461,7 @@
     {
       "id": "offene-beratung-782e131e",
       "title": "Offene Beratung",
-      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen Mit oder ohne Anmeldung Du hast eine Frage, ein Problem oder ein Anliegen, …",
+      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -3013,7 +2522,7 @@
     {
       "id": "schwangerengruppe-4f6a4fc8",
       "title": "Schwangerengruppe",
-      "description": "Austausch und Impulse für alle schwangere Menschen Mit Anmeldung Kostenfrei Die Schwangerengruppe bietet …",
+      "description": "Austausch und Impulse für alle schwangere Menschen\n\nMit Anmeldung\n\nKostenfrei\n\nDie Schwangerengruppe bietet …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -3257,7 +2766,7 @@
     {
       "id": "singen-mit-baby-e334570c",
       "title": "Singen mit Baby",
-      "description": "Für Erwachsene mit Babys von 0-12 Monaten Wir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und Texte sind vorhanden, eure eigenen Lied-Ideen …",
+      "description": "Für Erwachsene mit Babys von 0-12 Monaten\n\nWir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und Texte sind vorhanden, eure eigenen Lied-Ideen …",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -3287,7 +2796,7 @@
     {
       "id": "singen-mit-baby-9af0eb09",
       "title": "Singen mit Baby",
-      "description": "Für Erwachsene mit Babys von 0-12 Monaten Wir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und Texte sind vorhanden, eure eigenen Lied-Ideen …",
+      "description": "Für Erwachsene mit Babys von 0-12 Monaten\n\nWir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und Texte sind vorhanden, eure eigenen Lied-Ideen …",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -3347,7 +2856,7 @@
     {
       "id": "kita-sprechstunde-d00e1537",
       "title": "Kita-Sprechstunde",
-      "description": "Für alle Menschen mit Fragen und Sorgen rund um Kita, Eingewöhnung und Einschulung Mit Anmeldung Ihr habt Sorgen oder Unsicherheiten rund um das Thema …",
+      "description": "Für alle Menschen mit Fragen und Sorgen rund um Kita, Eingewöhnung und Einschulung\n\nMit Anmeldung\n\nIhr habt Sorgen oder Unsicherheiten rund um das Thema …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -3408,7 +2917,7 @@
     {
       "id": "kreative-holzwerkstatt-17a55488",
       "title": "Kreative Holzwerkstatt",
-      "description": "für Kinder (ab 4 Jahren) mit Eltern Ob Sägen, Feilen, Hämmern oder Schleifen…in der kreativen Holzwerkstatt können Familien das Material Holz entdecken, Formen finden und gestalten. Unter pädagogischer Anleitung könnt ihr kleine oder auch größere Objekte bauen. Als Familie könnt ihr entweder gemeinsam werkeln, oder Bezugspersonen begleiten und unterstützen ihre Kinder bei der Umsetzung ihrer Ideen. Im Vordergrund steht die Freude am Ausprobieren. Auch andere Materialen wie zum Beispiel Stoff und Farbe dürfen ergänzend zum Einsatz kommen. Dabei entstehen überraschende Werke wie Roboter, Raketen, Lolis oder Fantasiewesen.",
+      "description": "für Kinder (ab 4 Jahren) mit Eltern\n\nOb Sägen, Feilen, Hämmern oder Schleifen…in der kreativen Holzwerkstatt können Familien das Material Holz entdecken, Formen finden und gestalten.\n\nUnter pädagogischer Anleitung könnt ihr kleine oder auch größere Objekte bauen. Als Familie könnt ihr entweder gemeinsam werkeln, oder Bezugspersonen begleiten und unterstützen ihre Kinder bei der Umsetzung ihrer Ideen. Im Vordergrund steht die Freude am Ausprobieren.\n\nAuch andere Materialen wie zum Beispiel Stoff und Farbe dürfen ergänzend zum Einsatz kommen.\n\nDabei entstehen überraschende Werke wie Roboter, Raketen, Lolis oder Fantasiewesen.",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -3863,37 +3372,6 @@
       "cancelled": false
     },
     {
-      "id": "fil-mit-neuer-show-ausverkauft-62ccd128",
-      "title": "FIL - MIT NEUER SHOW - AUSVERKAUFT!",
-      "description": "Zusatzshow am 20.02.2027 - Tickets jetzt erhältlich!\n\nFil wuchs im Märkischen Viertel auf, wie Sido, entschied sich aber für eine Karriere abseits des Hip Hop. Er begann mit 15 Jahren für die Berliner Stadtzeitung \"Zitty\" Comics zu zeichnen und errang sich damit über die Jahre einen ehrlichen erdigen Ruhm bei seinen Mitbürgern. Mit 25 begann er, zusätzlich noch aufzutreten mit Gitarre und - eine Zeitlang, jetzt schon lange nicht mehr - mit einem fantastischen Stoffhai. Jetzt ist Fil über 50, sieht jünger aus (aber halt trotzdem nicht richtig gut. Er sieht aus, wie ein sehr unattraktiver 45jähriger) und - ach so, genau, hat auch bereits 2 Romane geschrieben. Nicht nur geschrieben, auch noch von einem bürgerlichen Verlag drucken lassen.\n\nFil ist eine Art alte Stefanie Sargnagel mit Penis, die Gitarre spielen und zeichnen kann. Fil ist wie ein tropfender Hahn, der sich selber nervt. Sehr unterhaltsam für andere.\n\n«Und noch etwas kommt in FIL zusammen: Professionalität und Dilettantismus. Das Resultat ist kultiviertes Chaos. (…) Und das ist lustig? Ich schwöre, das ist es.» (Titanic)\n\nEinlass: 19:00 Uhr\nBeginn: 20:00 Uhr\nTickets: Ausverkauft! Vielen Dank!\n\nBestuhlt Freie Platzwahl",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-12",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/",
-      "image": "https://www.peteredel.de/media/2739/fil.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "schoene-seelen-8031c68c",
       "title": "Schöne Seelen",
       "description": "Sommer 1996. Der ewig jugendliche Tagelöhner Freddy, hangelt sich von einem Gelegenheitsjob zum nächsten.",
@@ -3982,37 +3460,6 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "1-day-chor-696eb255",
-      "title": "1 DAY CHOR",
-      "description": "100% Power - 0% Commitment\n\nDu singst gerne? Vielleicht hast du früher mal im Chor gesungen oder möchtest es mal ausprobieren, aber wöchentliche Chorproben passen aktuell einfach nicht in deinen Alltag? Hast du schon mal diese Videos auf Insta gesehen, in denen Hunderte Menschen im Kreis stehen und ultra coole Pop-Songs raushauen? Lust, sowas auch mal zu erleben? Ein Chor für einen Tag, ohne langes Commitment. Unter Leitung von Constantin Gold entsteht mit anderen ein Medley aus 5 bis 7 Songs, und am Ende wird das gemeinsam Erarbeitete professionell aufgenommen\n\n🎤 Mehr Informtionen zum Ablauf auf der Webseite des Veranstalters.\n\nEinlass: 10:00 Uhr\nBeginn: 10:30 Uhr\nPräsentiert von: RAUSGEGANGEN\nTickets: 60,00 Euro (inkl. VVK-Gebühr) - online über den Veranstalter erhältlich! | Abendkasse: TBA\n\nTeilbestuhlt Keine Sitzplatzgarantie",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-13",
-      "startTime": "10:30",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 60
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://rausgegangen.de/events/1-day-chor-berlin-0/",
-      "image": "https://www.peteredel.de/media/2754/1daychor.png",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -4264,37 +3711,6 @@
       "cancelled": false
     },
     {
-      "id": "fil-mit-neuer-show-ausverkauft-4828f78a",
-      "title": "FIL - MIT NEUER SHOW - AUSVERKAUFT!",
-      "description": "Zusatzshow am 20.02.2027 - Tickets jetzt erhältlich!\n\nFil wuchs im Märkischen Viertel auf, wie Sido, entschied sich aber für eine Karriere abseits des Hip Hop. Er begann mit 15 Jahren für die Berliner Stadtzeitung \"Zitty\" Comics zu zeichnen und errang sich damit über die Jahre einen ehrlichen erdigen Ruhm bei seinen Mitbürgern. Mit 25 begann er, zusätzlich noch aufzutreten mit Gitarre und - eine Zeitlang, jetzt schon lange nicht mehr - mit einem fantastischen Stoffhai. Jetzt ist Fil über 50, sieht jünger aus (aber halt trotzdem nicht richtig gut. Er sieht aus, wie ein sehr unattraktiver 45jähriger) und - ach so, genau, hat auch bereits 2 Romane geschrieben. Nicht nur geschrieben, auch noch von einem bürgerlichen Verlag drucken lassen.\n\nFil ist eine Art alte Stefanie Sargnagel mit Penis, die Gitarre spielen und zeichnen kann. Fil ist wie ein tropfender Hahn, der sich selber nervt. Sehr unterhaltsam für andere.\n\n«Und noch etwas kommt in FIL zusammen: Professionalität und Dilettantismus. Das Resultat ist kultiviertes Chaos. (…) Und das ist lustig? Ich schwöre, das ist es.» (Titanic)\n\nEinlass: 19:00 Uhr\nBeginn: 20:00 Uhr\nTickets: Ausverkauft! Vielen Dank!\n\nBestuhlt Freie Platzwahl",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-13",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/",
-      "image": "https://www.peteredel.de/media/2739/fil.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "move-your-shoes-performance-jam-91db2c35",
       "title": "MOVE YOUR SHOES • PERFORMANCE JAM",
       "description": "Für Laien und Profis/neu auf der Bühne! Die Elektroschuhe laden zur Impro-Jam mit Live-Musik ein. Künstler*innen und besondere Objekte sorgen für überraschende Impulse.",
@@ -4359,7 +3775,7 @@
     {
       "id": "babysprechstunde-1cfab692",
       "title": "Babysprechstunde",
-      "description": "Für Familien mit Babys und Kleinkindern bis 1,5 Jahre Mit Anmeldung Euer Baby schreit sehr viel oder schläft sehr wenig?​",
+      "description": "Für Familien mit Babys und Kleinkindern bis 1,5 Jahre\n\nMit Anmeldung\n\nEuer Baby schreit sehr viel oder schläft sehr wenig?\n\n\u003c!...",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -4419,7 +3835,7 @@
     {
       "id": "offene-beratung-220ea61d",
       "title": "Offene Beratung",
-      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen Mit oder ohne Anmeldung Du hast eine Frage, ein Problem oder ein Anliegen, …",
+      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -4537,7 +3953,7 @@
     {
       "id": "baby-massage-kurs-fdced14e",
       "title": "Baby-Massage-Kurs",
-      "description": "Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten Mit Anmeldung Im Baby-Massage-Kurs lernen Bezugspersonen mit Kindern im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …",
+      "description": "Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten\n\nMit Anmeldung\n\nIm Baby-Massage-Kurs lernen Bezugspersonen mit Kindern im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -4567,7 +3983,7 @@
     {
       "id": "kreative-holzwerkstatt-e7d4639f",
       "title": "Kreative Holzwerkstatt",
-      "description": "Für Kinder ab 4 Jahren in Begleitung einer erwachsenen Person Ohne Anmeldung Kosten : Solidarische Materialkostenspende 1-5€",
+      "description": "Für Kinder ab 4 Jahren in Begleitung einer erwachsenen Person\n\nOhne Anmeldung\n\nKosten : Solidarische Materialkostenspende 1-5€\n\n\u003c!-- wp:paragraph ...",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -4597,7 +4013,7 @@
     {
       "id": "strick-cafe-a1283dfa",
       "title": "Strick-Café",
-      "description": "Für alle, die Freude am Stricken haben Ohne Anmeldung Hast du Freude am Stricken und suchst Gleichgesinnte? Liegt bei dir zu Hause vielleicht ein angefangenes …",
+      "description": "Für alle, die Freude am Stricken haben\n\nOhne Anmeldung\n\nHast du Freude am Stricken und suchst Gleichgesinnte? Liegt bei dir zu Hause vielleicht ein angefangenes …",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -4864,7 +4280,7 @@
     {
       "id": "pilates-mit-baby-13808f71",
       "title": "Pilates mit Baby",
-      "description": "Mit Anmeldung , es gibt noch freie Plätze! Bringe Deinen Körper in Bewegung und kräftige Deine Muskulatur, besonders die von Beckenboden, Bauch und Rücken.",
+      "description": "Mit Anmeldung , es gibt noch freie Plätze!\n\nBringe Deinen Körper in Bewegung und kräftige Deine Muskulatur, besonders die von Beckenboden, Bauch und Rücken.\n\n\u003c...",
       "category": "Sport",
       "categories": [
         "Sport"
@@ -4953,7 +4369,7 @@
     {
       "id": "bewegungsbaustelle-3910e44b",
       "title": "Bewegungsbaustelle",
-      "description": "Offenes Bewegungsangebot für Kinder von 1 bis 3 Jahren mit Bezugspersonen Ohne Anmeldung Jeden Dienstag bauen wir eine kleine Bewegungsbaustelle auf, die euch zur freien Nutzung zur …",
+      "description": "Offenes Bewegungsangebot für Kinder von 1 bis 3 Jahren mit Bezugspersonen\n\nOhne Anmeldung\n\nJeden Dienstag bauen wir eine kleine Bewegungsbaustelle auf, die euch zur freien Nutzung zur …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -5163,7 +4579,7 @@
     {
       "id": "hatha-yoga-8244b2ed",
       "title": "Hatha Yoga",
-      "description": "Mit Anmeldung Schön, dass du da bist und Lust hast Yoga zu praktizieren. Meine Stunden legen den Fokus auf Ausrichtung, Körperbewusstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarbeit), Meditation und Mantras, um die Reise …",
+      "description": "Mit Anmeldung\n\nSchön, dass du da bist und Lust hast Yoga zu praktizieren. Meine Stunden legen den Fokus auf Ausrichtung, Körperbewusstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarbeit), Meditation und Mantras, um die Reise …",
       "category": "Sport",
       "categories": [
         "Sport"
@@ -5368,7 +4784,7 @@
     {
       "id": "krabbelgruppe-0d1ce920",
       "title": "Krabbelgruppe",
-      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren Ohne Anmeldung In der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
+      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren\n\nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
       "category": "Sport",
       "categories": [
         "Sport"
@@ -5398,7 +4814,7 @@
     {
       "id": "krabbelgruppe-bc5cd9dd",
       "title": "Krabbelgruppe",
-      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren Ohne Anmeldung In der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
+      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren\n\nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
       "category": "Sport",
       "categories": [
         "Sport"
@@ -5459,7 +4875,7 @@
     {
       "id": "telefon-beratung-e4d8f3bc",
       "title": "Telefon-Beratung",
-      "description": "Für alle die vor Herausforderungen stehen und sich Unterstützung wünschen Mit oder ohne Anmeldung Du hast eine Frage, ein Problem oder ein Anliegen, …",
+      "description": "Für alle die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -5546,7 +4962,7 @@
     {
       "id": "queer-cafe-e9703d87",
       "title": "Queer Café",
-      "description": "Für queere Menschen in Familien und in Familienplanung Ohne Anmeldung Das Queer Café ist ein offener Treff und ein safer space für queere …",
+      "description": "Für queere Menschen in Familien und in Familienplanung\n\nOhne Anmeldung\n\nDas Queer Café ist ein offener Treff und ein safer space für queere …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -5761,7 +5177,7 @@
     {
       "id": "baby-cafe-5a7aefbc",
       "title": "Baby-Café",
-      "description": "Für Menschen mit Babys in allen Familienkonstellationen Ohne Anmeldung Das Babycafé ist ein offenes Austauschformat für frisch gewordene oder werdende Eltern. Hier …",
+      "description": "Für Menschen mit Babys in allen Familienkonstellationen\n\nOhne Anmeldung\n\nDas Babycafé ist ein offenes Austauschformat für frisch gewordene oder werdende Eltern. Hier …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -5791,7 +5207,7 @@
     {
       "id": "singen-mit-kleinkind-9b665e47",
       "title": "Singen mit Kleinkind",
-      "description": "Für Erwachsene mit Kleinkindern von 1-2 Jahren Wir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Es gibt klingendes Spielzeug und Percussion-Instrumente. Noten und Texte sind vorhanden, bringt aber gerne eure Liedideen mit.",
+      "description": "Für Erwachsene mit Kleinkindern von 1-2 Jahren\n\nWir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Es gibt klingendes Spielzeug und Percussion-Instrumente. Noten und Texte sind vorhanden, bringt aber gerne eure Liedideen mit.\n\n\u003c!-- /...",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -5909,7 +5325,7 @@
     {
       "id": "aus-der-tonne-f942254d",
       "title": "Aus der Tonne",
-      "description": "Ein Upcycling- und Kreativangebot für Kinder ab 4 Jahren und Bezugspersonen Ohne Anmeldung Holt euren Müll, Rammsch und Schrott aus der Tonne! Gemeinsam machen wir …",
+      "description": "Ein Upcycling- und Kreativangebot für Kinder ab 4 Jahren und Bezugspersonen\n\nOhne Anmeldung\n\nHolt euren Müll, Rammsch und Schrott aus der Tonne! Gemeinsam machen wir …",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -5939,7 +5355,7 @@
     {
       "id": "offene-beratung-c200292c",
       "title": "Offene Beratung",
-      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen Mit oder ohne Anmeldung Du hast eine Frage, ein Problem oder ein Anliegen, …",
+      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -6080,40 +5496,9 @@
       "cancelled": false
     },
     {
-      "id": "after-work-im-peter-edel-2e7651f7",
-      "title": "AFTER WORK im PETER EDEL präsentiert VIDEODOME",
-      "description": "Beginn \u0026 Einlass: 18:00 Uhr\nTickets: 11,34 Euro - Online \u0026 beim Ticketshop vor Ort (inkl. VVK-Gebühr) | 15 Euro (Abendkasse)\n\nUnbestuhlt Keine Sitzplatzgarantie",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-17",
-      "startTime": "18:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 11.34
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/after-work-party/",
-      "image": "https://www.peteredel.de/media/2564/video-dome-thumbnail.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "elternraum-959f8b56",
       "title": "ElternRaum",
-      "description": "Dein Raum für Austausch, Entlastung und neue Impulse im Familienalltag ​ Mit oder ohne Anmeldung ElternRaum ist eine …",
+      "description": "Dein Raum für Austausch, Entlastung und neue Impulse im Familienalltag\n\nMit oder ohne Anmeldung\n\nElternRaum ist eine …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -6174,7 +5559,7 @@
     {
       "id": "schwangerengruppe-3f49f4bd",
       "title": "Schwangerengruppe",
-      "description": "Austausch und Impulse für alle schwangere Menschen Mit Anmeldung Kostenfrei Die Schwangerengruppe bietet …",
+      "description": "Austausch und Impulse für alle schwangere Menschen\n\nMit Anmeldung\n\nKostenfrei\n\nDie Schwangerengruppe bietet …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -6418,7 +5803,7 @@
     {
       "id": "singen-mit-baby-8f07e464",
       "title": "Singen mit Baby",
-      "description": "Für Erwachsene mit Babys von 0-12 Monaten Wir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und Texte sind vorhanden, eure eigenen Lied-Ideen …",
+      "description": "Für Erwachsene mit Babys von 0-12 Monaten\n\nWir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und Texte sind vorhanden, eure eigenen Lied-Ideen …",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -6448,7 +5833,7 @@
     {
       "id": "singen-mit-baby-edf598f4",
       "title": "Singen mit Baby",
-      "description": "Für Erwachsene mit Babys von 0-12 Monaten Wir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und Texte sind vorhanden, eure eigenen Lied-Ideen …",
+      "description": "Für Erwachsene mit Babys von 0-12 Monaten\n\nWir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und Texte sind vorhanden, eure eigenen Lied-Ideen …",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -6478,7 +5863,7 @@
     {
       "id": "kita-sprechstunde-044c0a9c",
       "title": "Kita-Sprechstunde",
-      "description": "Für alle Menschen mit Fragen und Sorgen rund um Kita, Eingewöhnung und Einschulung Mit Anmeldung Ihr habt Sorgen oder Unsicherheiten rund um das Thema …",
+      "description": "Für alle Menschen mit Fragen und Sorgen rund um Kita, Eingewöhnung und Einschulung\n\nMit Anmeldung\n\nIhr habt Sorgen oder Unsicherheiten rund um das Thema …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -6600,7 +5985,7 @@
     {
       "id": "kreative-holzwerkstatt-eaa0a707",
       "title": "Kreative Holzwerkstatt",
-      "description": "für Kinder (ab 4 Jahren) mit Eltern Ob Sägen, Feilen, Hämmern oder Schleifen…in der kreativen Holzwerkstatt können Familien das Material Holz entdecken, Formen finden und gestalten. Unter pädagogischer Anleitung könnt ihr kleine oder auch größere Objekte bauen. Als Familie könnt ihr entweder gemeinsam werkeln, oder Bezugspersonen begleiten und unterstützen ihre Kinder bei der Umsetzung ihrer Ideen. Im Vordergrund steht die Freude am Ausprobieren. Auch andere Materialen wie zum Beispiel Stoff und Farbe dürfen ergänzend zum Einsatz kommen. Dabei entstehen überraschende Werke wie Roboter, Raketen, Lolis oder Fantasiewesen.",
+      "description": "für Kinder (ab 4 Jahren) mit Eltern\n\nOb Sägen, Feilen, Hämmern oder Schleifen…in der kreativen Holzwerkstatt können Familien das Material Holz entdecken, Formen finden und gestalten.\n\nUnter pädagogischer Anleitung könnt ihr kleine oder auch größere Objekte bauen. Als Familie könnt ihr entweder gemeinsam werkeln, oder Bezugspersonen begleiten und unterstützen ihre Kinder bei der Umsetzung ihrer Ideen. Im Vordergrund steht die Freude am Ausprobieren.\n\nAuch andere Materialen wie zum Beispiel Stoff und Farbe dürfen ergänzend zum Einsatz kommen.\n\nDabei entstehen überraschende Werke wie Roboter, Raketen, Lolis oder Fantasiewesen.",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -7056,37 +6441,6 @@
       "cancelled": false
     },
     {
-      "id": "berlin-winter-hop-10695b0a",
-      "title": "Berlin Winter Hop",
-      "description": "Winter Ball 2026\n\n🎄 SATURDAY PARTY \u0026 TASTER – THE WINTER BALL 🎷✨\nOur last big swing event before the winter break. Let’s make it unforgettable! Get ready for a spectacular Saturday night of Lindy Hop, live swing music and festive dancing at the beautiful Peter Edel Ballroom! We’re bringing some international swing magic to our local dance floor: THE BIG FIVE – live as a SEPTET! Seven fantastic musicians, plenty of energy to keep you dancing all night long. Whether you're an experienced Swing Dancer or just discovering the joy of swing, come join us for a night full of music, movement and good vibes!\n\n🎶 THE EVENING PROGRAMME\n20:00–21:00 | Lindy Hop Taster Classes Intermediate Lindy Hop (Saal) Beginner Lindy Hop (Small room) A perfect way to get warmed up!\n21:00 | DJ Music\n21:30–01:00 | LIVE MUSIC 🎺 The Big Five – Live Septet!\n\n🏆 SPECIAL COMPETITION – TO BE ANNOUNCED! 💃\n\nAFTERNOON WORKSHOP\nWe're planning a special Lindy Hop workshop in the afternoon! More details coming soon. Workshop tickets are already available separately – book your spot now! Bring your dancing shoes, bring your friends and let's swing into the holidays! ❤️\n\nEinlass: 20:00 Uhr\nBeginn: 20:00 Uhr (Taster) | 21:00 …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-19",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 25
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/",
-      "image": "https://www.peteredel.de/media/2741/winter-hop-high.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "jazz-am-helmholzplatz-das-lustige-69e8f76d",
       "title": "Jazz am Helmholzplatz: Das Lustige Komponistinnen Quartett",
       "description": "Das Lustige Komponistinnen Quartett | Was passiert, wenn vergessene Komponistinnen auf ein Jazzquartett treffen?",
@@ -7209,37 +6563,6 @@
       "cancelled": false
     },
     {
-      "id": "klassische-adventsmatinee-mit-yannick-ra-f6ba833f",
-      "title": "Klassische Adventsmatinée - mit Yannick Rafalimanana",
-      "description": "Vorfestliche Klänge mit Flügel und Violine\n\nEin Konzertvormittag der Extraklasse: Der Pianist Yannick Rafalimanana, dem Publikum vor Ort bereits bestens durch sein beliebtes Format „Yannicks Salon“ bekannt, geht gemeinsam mit der renommierten Violinistin Skaistė Dikšaitytė auf die große Bühne. Als feste Kammermusikpartner widmen sich die beiden klassischen Meisterwerken mit großer Sensibilität und Eleganz.\n\nSkaistė Dikšaitytė konzertiert weltweit auf den bedeutendsten Podien – von der Berliner Philharmonie über die Elbphilharmonie Hamburg bis hin zur New Yorker Carnegie Hall und der Suntory Hall in Tokio. Auch Yannick Rafalimanana ist international gefragt und gastiert regelmäßig in der Berliner Philharmonie, sowohl als Solist als auch mit dem von Mitgliedern der Berliner Philharmoniker gegründeten Pangaea Trio Berlin .\n\nDas Zusammenspiel dieser beiden hochkarätigen Musiker:innen schafft eine warme, festliche Atmosphäre, die die tiefe Verbundenheit des Duos spürbar macht. Um den Adventssonntag entspannt einzuläuten, lädt bereits ab dem Einlass um 10 Uhr ein gastronomisches Angebot zum gemütlichen Einstimmen ein, bevor um 11 Uhr die ersten Töne erklingen.\n\nEinlass: 10:00 Uhr …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-20",
-      "startTime": "11:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 19
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/",
-      "image": "https://www.peteredel.de/media/2740/test.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "soft-opening-763241fc",
       "title": "SOFT OPENING",
       "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
@@ -7294,37 +6617,6 @@
       "source": "kino-toni",
       "sources": [
         "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "rudelsingen-das-original-aus-muenster-90fb2f90",
-      "title": "Rudelsingen - Das Original aus Münster [AUSVERKAUFT!]",
-      "description": "Das RUDELSINGEN in Weißensee mit Rolf Gundelach und Martin Hunger geht mit neuem Programm weiter! Wir singen gemeinsam über 2 Stunden gemeinsam die größten RUDELSINGEN Hits von gestern bis heute!\n\nWir singen im Stehen - es gibt einige Sitzplätze die hier reserviert werden können.\n\nEinlass: 15:00 Uhr\nBeginn: 16:00 Uhr\nTickets: Ausverkauft - vielen Dank! Es wird keine Abendkasse eröffnet.\nPräsentiert von: Rudelsingen - Das Original aus Münster\n\nTeilbestuhlt Freie Platzwahl",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-20",
-      "startTime": "16:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/",
-      "image": "https://www.peteredel.de/media/2397/peter-edel-rudelsingen.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -7458,7 +6750,7 @@
     {
       "id": "babysprechstunde-a76eced2",
       "title": "Babysprechstunde",
-      "description": "Für Familien mit Babys und Kleinkindern bis 1,5 Jahre Mit Anmeldung Euer Baby schreit sehr viel oder schläft sehr wenig?​",
+      "description": "Für Familien mit Babys und Kleinkindern bis 1,5 Jahre\n\nMit Anmeldung\n\nEuer Baby schreit sehr viel oder schläft sehr wenig?\n\n\u003c!...",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -7518,7 +6810,7 @@
     {
       "id": "offene-beratung-e78a7843",
       "title": "Offene Beratung",
-      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen Mit oder ohne Anmeldung Du hast eine Frage, ein Problem oder ein Anliegen, …",
+      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -7548,7 +6840,7 @@
     {
       "id": "unser-dorf-435ac081",
       "title": "Unser Dorf",
-      "description": "Austauschgruppe für Eltern und Bezugspersonen von Babys, die viel Begleitung brauchen Ohne Anmeldung Dein Baby weint viel, schläft schlecht oder lässt sich schwer …",
+      "description": "Austauschgruppe für Eltern und Bezugspersonen von Babys, die viel Begleitung brauchen\n\nOhne Anmeldung\n\nDein Baby weint viel, schläft schlecht oder lässt sich schwer …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -7609,7 +6901,7 @@
     {
       "id": "baby-massage-kurs-9f58f569",
       "title": "Baby-Massage-Kurs",
-      "description": "Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten Mit Anmeldung Im Baby-Massage-Kurs lernen Bezugspersonen mit Kindern im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …",
+      "description": "Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten\n\nMit Anmeldung\n\nIm Baby-Massage-Kurs lernen Bezugspersonen mit Kindern im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -7639,7 +6931,7 @@
     {
       "id": "kreative-holzwerkstatt-49a87e96",
       "title": "Kreative Holzwerkstatt",
-      "description": "Für Kinder ab 4 Jahren in Begleitung einer erwachsenen Person Ohne Anmeldung Kosten : Solidarische Materialkostenspende 1-5€",
+      "description": "Für Kinder ab 4 Jahren in Begleitung einer erwachsenen Person\n\nOhne Anmeldung\n\nKosten : Solidarische Materialkostenspende 1-5€\n\n\u003c!-- wp:paragraph ...",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -7669,7 +6961,7 @@
     {
       "id": "strick-cafe-399be558",
       "title": "Strick-Café",
-      "description": "Für alle, die Freude am Stricken haben Ohne Anmeldung Hast du Freude am Stricken und suchst Gleichgesinnte? Liegt bei dir zu Hause vielleicht ein angefangenes …",
+      "description": "Für alle, die Freude am Stricken haben\n\nOhne Anmeldung\n\nHast du Freude am Stricken und suchst Gleichgesinnte? Liegt bei dir zu Hause vielleicht ein angefangenes …",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -7837,37 +7129,6 @@
       "cancelled": false
     },
     {
-      "id": "defa-filmkueche-klubgespraech-im-peter-40df0f23",
-      "title": "DEFA-Filmküche - Klubgespräch im PETER EDEL",
-      "description": "Paul Werner Wagner im Gespräch mit Ursula Werner\n\nUrsula Werner wuchs in Berlin-Prenzlauer Berg auf. Nach ihrem Studium an der Staatlichen Schauspielschule Berlin führte sie ihr erste Engagements an das Landestheater Halle (Saale), wo sie u. a. 1970 als Gretchen mit Kurt Böwe als Faust in Goethes Faust auftrat. Von 1974 bis 2009 war Ursula Werner festes Ensemblemitglied des Maxim-Gorki-Theater in Berlin. Bei der DEFA bleibt besonders ihre Rolle in dem Film Ein irrer Duft von frischem Heu (1977) in Erinnerung.\n\nUrsula Werner spielte 2008 die Hauptrolle in Andreas Dresens Wolke 9. Sie verkörperte eine Frau, die mit Ende 60 ihren älteren Ehemann für einen noch älteren Mann verlässt. Der Film zeigt, dass Liebe und Sex im Alter nicht einfach so aufhören. Für diese außergewöhnliche Leistung erhielt sie 2009 den Deutschen Filmpreis für die beste weibliche Hauptrolle. 2014 erschien ihre Autobiografie im Verlag Das Neue Berlin unter dem Titel Immer geht’s weiter. Bis heute steht Ursula Werner vor der Kamera.\n\nEinlass: 18:00 Uhr\nBeginn: 19:00 Uhr\nTickets: 13,50 Euro (inkl. VVK-Gebühr) - online und beim Ticketshop vor Ort erhältlich! | Abendkasse: 15 Euro\n\nBestuhlt Freie Platzwahl",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-21",
-      "startTime": "19:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 13.5
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/",
-      "image": "https://www.peteredel.de/media/2727/defa-ursula-werner-peter-edel.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "kurzfilmtag-flip-001-berlin-indie-42d4518b",
       "title": "Kurzfilmtag Flip #001: Berlin Indie Animation Serie – Unabhängige Animationen aus aller Welt",
       "description": "Die Auftaktveranstaltung der neuen Berliner Filmreihe flip präsentiert eine facettenreiche Auswahl unabhängiger, künstlerischer und experimenteller Animationsfilme aus Ägypten, Brasilien, Bulgarien, China, Großbritannien, Österreich, der Schweiz, der Türkei und Belgien.",
@@ -7962,7 +7223,7 @@
     {
       "id": "pilates-mit-baby-6e8cfdaf",
       "title": "Pilates mit Baby",
-      "description": "Mit Anmeldung , es gibt noch freie Plätze! Bringe Deinen Körper in Bewegung und kräftige Deine Muskulatur, besonders die von Beckenboden, Bauch und Rücken.",
+      "description": "Mit Anmeldung , es gibt noch freie Plätze!\n\nBringe Deinen Körper in Bewegung und kräftige Deine Muskulatur, besonders die von Beckenboden, Bauch und Rücken.\n\n\u003c...",
       "category": "Sport",
       "categories": [
         "Sport"
@@ -8051,7 +7312,7 @@
     {
       "id": "bewegungsbaustelle-ab98ca28",
       "title": "Bewegungsbaustelle",
-      "description": "Offenes Bewegungsangebot für Kinder von 1 bis 3 Jahren mit Bezugspersonen Ohne Anmeldung Jeden Dienstag bauen wir eine kleine Bewegungsbaustelle auf, die euch zur freien Nutzung zur …",
+      "description": "Offenes Bewegungsangebot für Kinder von 1 bis 3 Jahren mit Bezugspersonen\n\nOhne Anmeldung\n\nJeden Dienstag bauen wir eine kleine Bewegungsbaustelle auf, die euch zur freien Nutzung zur …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -8169,7 +7430,7 @@
     {
       "id": "hatha-yoga-55c534e3",
       "title": "Hatha Yoga",
-      "description": "Mit Anmeldung Schön, dass du da bist und Lust hast Yoga zu praktizieren. Meine Stunden legen den Fokus auf Ausrichtung, Körperbewusstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarbeit), Meditation und Mantras, um die Reise …",
+      "description": "Mit Anmeldung\n\nSchön, dass du da bist und Lust hast Yoga zu praktizieren. Meine Stunden legen den Fokus auf Ausrichtung, Körperbewusstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarbeit), Meditation und Mantras, um die Reise …",
       "category": "Sport",
       "categories": [
         "Sport"
@@ -8317,7 +7578,7 @@
     {
       "id": "krabbelgruppe-764124b8",
       "title": "Krabbelgruppe",
-      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren Ohne Anmeldung In der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
+      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren\n\nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
       "category": "Sport",
       "categories": [
         "Sport"
@@ -8347,7 +7608,7 @@
     {
       "id": "krabbelgruppe-1d7a11e3",
       "title": "Krabbelgruppe",
-      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren Ohne Anmeldung In der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
+      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren\n\nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
       "category": "Sport",
       "categories": [
         "Sport"
@@ -8408,7 +7669,7 @@
     {
       "id": "telefon-beratung-e4329b4e",
       "title": "Telefon-Beratung",
-      "description": "Für alle die vor Herausforderungen stehen und sich Unterstützung wünschen Mit oder ohne Anmeldung Du hast eine Frage, ein Problem oder ein Anliegen, …",
+      "description": "Für alle die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -8464,7 +7725,7 @@
     {
       "id": "queer-cafe-1335eb8c",
       "title": "Queer Café",
-      "description": "Für queere Menschen in Familien und in Familienplanung Ohne Anmeldung Das Queer Café ist ein offener Treff und ein safer space für queere …",
+      "description": "Für queere Menschen in Familien und in Familienplanung\n\nOhne Anmeldung\n\nDas Queer Café ist ein offener Treff und ein safer space für queere …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -8617,7 +7878,7 @@
     {
       "id": "baby-cafe-99f16b80",
       "title": "Baby-Café",
-      "description": "Für Menschen mit Babys in allen Familienkonstellationen Ohne Anmeldung Das Babycafé ist ein offenes Austauschformat für frisch gewordene oder werdende Eltern. Hier …",
+      "description": "Für Menschen mit Babys in allen Familienkonstellationen\n\nOhne Anmeldung\n\nDas Babycafé ist ein offenes Austauschformat für frisch gewordene oder werdende Eltern. Hier …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -8647,7 +7908,7 @@
     {
       "id": "singen-mit-kleinkind-64bb9f77",
       "title": "Singen mit Kleinkind",
-      "description": "Für Erwachsene mit Kleinkindern von 1-2 Jahren Wir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Es gibt klingendes Spielzeug und Percussion-Instrumente. Noten und Texte sind vorhanden, bringt aber gerne eure Liedideen mit.",
+      "description": "Für Erwachsene mit Kleinkindern von 1-2 Jahren\n\nWir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Es gibt klingendes Spielzeug und Percussion-Instrumente. Noten und Texte sind vorhanden, bringt aber gerne eure Liedideen mit.\n\n\u003c!-- /...",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -8708,7 +7969,7 @@
     {
       "id": "aus-der-tonne-4f4da5ae",
       "title": "Aus der Tonne",
-      "description": "Ein Upcycling- und Kreativangebot für Kinder ab 4 Jahren und Bezugspersonen Ohne Anmeldung Holt euren Müll, Rammsch und Schrott aus der Tonne! Gemeinsam machen wir …",
+      "description": "Ein Upcycling- und Kreativangebot für Kinder ab 4 Jahren und Bezugspersonen\n\nOhne Anmeldung\n\nHolt euren Müll, Rammsch und Schrott aus der Tonne! Gemeinsam machen wir …",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -8738,7 +7999,7 @@
     {
       "id": "offene-beratung-bd6c750d",
       "title": "Offene Beratung",
-      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen Mit oder ohne Anmeldung Du hast eine Frage, ein Problem oder ein Anliegen, …",
+      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -8768,7 +8029,7 @@
     {
       "id": "schwangerengruppe-7731087c",
       "title": "Schwangerengruppe",
-      "description": "Austausch und Impulse für alle schwangere Menschen Mit Anmeldung Kostenfrei Die Schwangerengruppe bietet …",
+      "description": "Austausch und Impulse für alle schwangere Menschen\n\nMit Anmeldung\n\nKostenfrei\n\nDie Schwangerengruppe bietet …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -8828,7 +8089,7 @@
     {
       "id": "singen-mit-baby-73c31e2a",
       "title": "Singen mit Baby",
-      "description": "Für Erwachsene mit Babys von 0-12 Monaten Wir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und Texte sind vorhanden, eure eigenen Lied-Ideen …",
+      "description": "Für Erwachsene mit Babys von 0-12 Monaten\n\nWir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und Texte sind vorhanden, eure eigenen Lied-Ideen …",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -8858,7 +8119,7 @@
     {
       "id": "singen-mit-baby-f2d9224e",
       "title": "Singen mit Baby",
-      "description": "Für Erwachsene mit Babys von 0-12 Monaten Wir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und Texte sind vorhanden, eure eigenen Lied-Ideen …",
+      "description": "Für Erwachsene mit Babys von 0-12 Monaten\n\nWir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und Texte sind vorhanden, eure eigenen Lied-Ideen …",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -8888,7 +8149,7 @@
     {
       "id": "kita-sprechstunde-67cce3d9",
       "title": "Kita-Sprechstunde",
-      "description": "Für alle Menschen mit Fragen und Sorgen rund um Kita, Eingewöhnung und Einschulung Mit Anmeldung Ihr habt Sorgen oder Unsicherheiten rund um das Thema …",
+      "description": "Für alle Menschen mit Fragen und Sorgen rund um Kita, Eingewöhnung und Einschulung\n\nMit Anmeldung\n\nIhr habt Sorgen oder Unsicherheiten rund um das Thema …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -8980,7 +8241,7 @@
     {
       "id": "kreative-holzwerkstatt-2458b196",
       "title": "Kreative Holzwerkstatt",
-      "description": "für Kinder (ab 4 Jahren) mit Eltern Ob Sägen, Feilen, Hämmern oder Schleifen…in der kreativen Holzwerkstatt können Familien das Material Holz entdecken, Formen finden und gestalten. Unter pädagogischer Anleitung könnt ihr kleine oder auch größere Objekte bauen. Als Familie könnt ihr entweder gemeinsam werkeln, oder Bezugspersonen begleiten und unterstützen ihre Kinder bei der Umsetzung ihrer Ideen. Im Vordergrund steht die Freude am Ausprobieren. Auch andere Materialen wie zum Beispiel Stoff und Farbe dürfen ergänzend zum Einsatz kommen. Dabei entstehen überraschende Werke wie Roboter, Raketen, Lolis oder Fantasiewesen.",
+      "description": "für Kinder (ab 4 Jahren) mit Eltern\n\nOb Sägen, Feilen, Hämmern oder Schleifen…in der kreativen Holzwerkstatt können Familien das Material Holz entdecken, Formen finden und gestalten.\n\nUnter pädagogischer Anleitung könnt ihr kleine oder auch größere Objekte bauen. Als Familie könnt ihr entweder gemeinsam werkeln, oder Bezugspersonen begleiten und unterstützen ihre Kinder bei der Umsetzung ihrer Ideen. Im Vordergrund steht die Freude am Ausprobieren.\n\nAuch andere Materialen wie zum Beispiel Stoff und Farbe dürfen ergänzend zum Einsatz kommen.\n\nDabei entstehen überraschende Werke wie Roboter, Raketen, Lolis oder Fantasiewesen.",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -9439,37 +8700,6 @@
       "cancelled": true
     },
     {
-      "id": "sonntagsschoen-f0d4246c",
-      "title": "SONNTAGSSCHÖN",
-      "description": "Indie \u0026 Wave Tanzcafé - mit DJane Clärchen \u0026 DJ Iron Henning\n\nBeginn \u0026 Einlass: 16:00 Uhr\nTickets: 10 Euro - Online \u0026 beim Ticketshop vor Ort (inkl. VVK-Gebühr) | 10 Euro (Abendkasse)\n\nUnbestuhlt Keine Sitzplatzgarantie",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-27",
-      "startTime": "16:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 10
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/sonntagsschoen/",
-      "image": "https://www.peteredel.de/media/2606/peter-edel-sonntagsscho-n-1.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "nur-getraeumt-a34489a7",
       "title": "Nur geträumt",
       "description": "F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toledano | DF | 1985, ein Vorort von Paris: Bei Familie Dayan herrscht der ganz normale Wahnsinn.",
@@ -9565,7 +8795,7 @@
     {
       "id": "babysprechstunde-b8cdd30d",
       "title": "Babysprechstunde",
-      "description": "Für Familien mit Babys und Kleinkindern bis 1,5 Jahre Mit Anmeldung Euer Baby schreit sehr viel oder schläft sehr wenig?​",
+      "description": "Für Familien mit Babys und Kleinkindern bis 1,5 Jahre\n\nMit Anmeldung\n\nEuer Baby schreit sehr viel oder schläft sehr wenig?\n\n\u003c!...",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -9625,7 +8855,7 @@
     {
       "id": "offene-beratung-9e86d6b4",
       "title": "Offene Beratung",
-      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen Mit oder ohne Anmeldung Du hast eine Frage, ein Problem oder ein Anliegen, …",
+      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -9712,7 +8942,7 @@
     {
       "id": "baby-massage-kurs-b581672b",
       "title": "Baby-Massage-Kurs",
-      "description": "Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten Mit Anmeldung Im Baby-Massage-Kurs lernen Bezugspersonen mit Kindern im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …",
+      "description": "Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten\n\nMit Anmeldung\n\nIm Baby-Massage-Kurs lernen Bezugspersonen mit Kindern im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -9742,7 +8972,7 @@
     {
       "id": "kreative-holzwerkstatt-0f7b9d41",
       "title": "Kreative Holzwerkstatt",
-      "description": "Für Kinder ab 4 Jahren in Begleitung einer erwachsenen Person Ohne Anmeldung Kosten : Solidarische Materialkostenspende 1-5€",
+      "description": "Für Kinder ab 4 Jahren in Begleitung einer erwachsenen Person\n\nOhne Anmeldung\n\nKosten : Solidarische Materialkostenspende 1-5€\n\n\u003c!-- wp:paragraph ...",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -9772,7 +9002,7 @@
     {
       "id": "strick-cafe-bf6a9cdf",
       "title": "Strick-Café",
-      "description": "Für alle, die Freude am Stricken haben Ohne Anmeldung Hast du Freude am Stricken und suchst Gleichgesinnte? Liegt bei dir zu Hause vielleicht ein angefangenes …",
+      "description": "Für alle, die Freude am Stricken haben\n\nOhne Anmeldung\n\nHast du Freude am Stricken und suchst Gleichgesinnte? Liegt bei dir zu Hause vielleicht ein angefangenes …",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -9951,7 +9181,7 @@
     {
       "id": "pilates-mit-baby-68b433c2",
       "title": "Pilates mit Baby",
-      "description": "Mit Anmeldung , es gibt noch freie Plätze! Bringe Deinen Körper in Bewegung und kräftige Deine Muskulatur, besonders die von Beckenboden, Bauch und Rücken.",
+      "description": "Mit Anmeldung , es gibt noch freie Plätze!\n\nBringe Deinen Körper in Bewegung und kräftige Deine Muskulatur, besonders die von Beckenboden, Bauch und Rücken.\n\n\u003c...",
       "category": "Sport",
       "categories": [
         "Sport"
@@ -10040,7 +9270,7 @@
     {
       "id": "bewegungsbaustelle-4fbee64c",
       "title": "Bewegungsbaustelle",
-      "description": "Offenes Bewegungsangebot für Kinder von 1 bis 3 Jahren mit Bezugspersonen Ohne Anmeldung Jeden Dienstag bauen wir eine kleine Bewegungsbaustelle auf, die euch zur freien Nutzung zur …",
+      "description": "Offenes Bewegungsangebot für Kinder von 1 bis 3 Jahren mit Bezugspersonen\n\nOhne Anmeldung\n\nJeden Dienstag bauen wir eine kleine Bewegungsbaustelle auf, die euch zur freien Nutzung zur …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -10158,7 +9388,7 @@
     {
       "id": "hatha-yoga-2ee2a1e2",
       "title": "Hatha Yoga",
-      "description": "Mit Anmeldung Schön, dass du da bist und Lust hast Yoga zu praktizieren. Meine Stunden legen den Fokus auf Ausrichtung, Körperbewusstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarbeit), Meditation und Mantras, um die Reise …",
+      "description": "Mit Anmeldung\n\nSchön, dass du da bist und Lust hast Yoga zu praktizieren. Meine Stunden legen den Fokus auf Ausrichtung, Körperbewusstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarbeit), Meditation und Mantras, um die Reise …",
       "category": "Sport",
       "categories": [
         "Sport"
@@ -10335,40 +9565,9 @@
       "cancelled": false
     },
     {
-      "id": "kinderphilharmonie-klassik-fuer-kleine-1-cc8544bd",
-      "title": "KINDERPHILHARMONIE - Klassik für Kleine (1-3 Jahre)",
-      "description": "Der Winterwald und die verlorene Melodie\n\nDurch Musikvermittlung und interaktives Storytelling entdecken die Kinder die zauberhafte Klangwelt des Winterwaldes ❄️🌲.\nDabei begegnen sie verschiedenen Musikstilen – von Jazz und Klassik über Improvisation bis hin zu fernöstlichen Klängen aus Japan und China. Gemeinsam mit Johannes und Nina geht es auf eine winterliche Entdeckungstour, bei der Geige und Cello geheimnisvolle Geschichten erzählen, verschneite Landschaften zum Klingen bringen und die Fantasie auf eine musikalische Reise schicken.\n\n🎻✨ Kommt vorbei und genießt ein buntes Kinderkonzert mit wundervollen Klängen dieser zwei Streichinstrumente!\n\n🎻 Mit: Johannes und Nina\n🎶 Für: Familien, die sich nach einem verschneiten und winterlichen Waldspaziergang sehnen Generelle Infos: Wir bitten zu beachten, dass sich dieses Konzert an Kleinkinder (1-3 Jahre) richtet. Geschwisterkinder sind natürlich erlaubt. Ihr nehmt auf Teppichen und Matten Platz, bringt gern für eure Kinder Stoppersocken mit.\n\nEinlass: 09:45 Uhr\nBeginn: 10:00 Uhr\nPräsentiert von: Kinderphilharmonie\nTickets: 14,50 Euro (inkl. VVK-Gebühr) - online über den Veranstalter erhältlich! | Kein Tageskassenverkauf\n\nTeilbestuhlt …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-30",
-      "startTime": "10:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 14.5
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://stagedates.com/events/der-winterwald-und-die-verlorene-melodie-bildungs-und-kulturzentrum-peter-edel-20261230-4HVgg/checkout/products?promoterId=175abf37-78ea-46d3-a74a-8a6ced671793\u0026embedded=true",
-      "image": "https://www.peteredel.de/media/2742/kinderphilharmonie-dez-1.png",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "krabbelgruppe-243b0415",
       "title": "Krabbelgruppe",
-      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren Ohne Anmeldung In der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
+      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren\n\nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
       "category": "Sport",
       "categories": [
         "Sport"
@@ -10398,7 +9597,7 @@
     {
       "id": "krabbelgruppe-baf688d4",
       "title": "Krabbelgruppe",
-      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren Ohne Anmeldung In der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
+      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren\n\nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
       "category": "Sport",
       "categories": [
         "Sport"
@@ -10457,102 +9656,9 @@
       "cancelled": false
     },
     {
-      "id": "kinderphilharmonie-klassik-fuer-kleine-3-e1b36f47",
-      "title": "KINDERPHILHARMONIE - Klassik für Kleine (3-7 Jahre)",
-      "description": "Der Winterwald und die verlorene Melodie\n\nDurch Musikvermittlung und interaktives Storytelling entdecken die Kinder die zauberhafte Klangwelt des Winterwaldes ❄️🌲.\nDabei begegnen sie verschiedenen Musikstilen – von Jazz und Klassik über Improvisation bis hin zu fernöstlichen Klängen aus Japan und China. Gemeinsam mit Johannes und Nina geht es auf eine winterliche Entdeckungstour, bei der Geige und Cello geheimnisvolle Geschichten erzählen, verschneite Landschaften zum Klingen bringen und die Fantasie auf eine musikalische Reise schicken.\n\n🎻✨ Kommt vorbei und genießt ein buntes Kinderkonzert mit wundervollen Klängen dieser zwei Streichinstrumente!\n\n🎻 Mit: Johannes und Nina\n🎶 Für: Familien, die sich nach einem verschneiten und winterlichen Waldspaziergang sehnen Generelle Infos: Wir bitten zu beachten, dass sich dieses Konzert an Kleinkinder (3-7 Jahre) richtet. Geschwisterkinder sind natürlich erlaubt. Ihr nehmt auf Teppichen und Matten Platz, bringt gern für eure Kinder Stoppersocken mit.\n\nEinlass: 11:00 Uhr\nBeginn: 11:15 Uhr\nPräsentiert von: Kinderphilharmonie\nTickets: 14,50 Euro (inkl. VVK-Gebühr) - online über den Veranstalter erhältlich! | Kein Tageskassenverkauf\n\nTeilbestuhlt …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-30",
-      "startTime": "11:15",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 14.5
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://stagedates.com/events/der-winterwald-und-die-verlorene-melodie-bildungs-und-kulturzentrum-peter-edel-20261230-Qa6ad/checkout/products?promoterId=175abf37-78ea-46d3-a74a-8a6ced671793\u0026embedded=true",
-      "image": "https://www.peteredel.de/media/2744/kinderphilharmonie-dez-2.png",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "kinderphilharmonie-klassik-fuer-kleine-1-fd7e72d3",
-      "title": "KINDERPHILHARMONIE - Klassik für Kleine (1-3 Jahre)",
-      "description": "Der Winterwald und die verlorene Melodie\n\nDurch Musikvermittlung und interaktives Storytelling entdecken die Kinder die zauberhafte Klangwelt des Winterwaldes ❄️🌲.\nDabei begegnen sie verschiedenen Musikstilen – von Jazz und Klassik über Improvisation bis hin zu fernöstlichen Klängen aus Japan und China. Gemeinsam mit Johannes und Nina geht es auf eine winterliche Entdeckungstour, bei der Geige und Cello geheimnisvolle Geschichten erzählen, verschneite Landschaften zum Klingen bringen und die Fantasie auf eine musikalische Reise schicken.\n\n🎻✨ Kommt vorbei und genießt ein buntes Kinderkonzert mit wundervollen Klängen dieser zwei Streichinstrumente!\n\n🎻 Mit: Johannes und Nina\n🎶 Für: Familien, die sich nach einem verschneiten und winterlichen Waldspaziergang sehnen Generelle Infos: Wir bitten zu beachten, dass sich dieses Konzert an Kleinkinder (1-3 Jahre) richtet. Geschwisterkinder sind natürlich erlaubt. Ihr nehmt auf Teppichen und Matten Platz, bringt gern für eure Kinder Stoppersocken mit.\n\nEinlass: 12:15 Uhr\nBeginn: 12:30 Uhr\nPräsentiert von: Kinderphilharmonie\nTickets: 14,50 Euro (inkl. VVK-Gebühr) - online über den Veranstalter erhältlich! | Kein Tageskassenverkauf\n\nTeilbestuhlt …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-30",
-      "startTime": "12:30",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 14.5
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://stagedates.com/events/der-winterwald-und-die-verlorene-melodie-bildungs-und-kulturzentrum-peter-edel-20261230-QFwxI?promoterId=175abf37-78ea-46d3-a74a-8a6ced671793\u0026embedded=true?promoterId=175abf37-78ea-46d3-a74a-8a6ced671793\u0026embedded=true",
-      "image": "https://www.peteredel.de/media/2748/kinderphilharmonie-dez-0.png",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "kinderphilharmonie-klassik-fuer-kleine-0-569cfe79",
-      "title": "KINDERPHILHARMONIE - Klassik für Kleine (0-18 Monate)",
-      "description": "Mit Glitzerswing ins neue Jahr\n\nKommt mit auf eine funkelnde Zeitreise ins Berlin der 20er Jahre! Zum Ausklang des Jahres holen die vier Sängerinnen von Gretchens Antwort den Glanz der Goldenen Zwanziger zurück: Glitzerkleider, Federboas, Swing und Charleston. Ganz ohne Instrumente, nur mit ihren Stimmen, zaubern sie eine ganze Jazzband auf die Bühne. Sie singen Lieder der Comedian Harmonists und moderne Popsongs, die klingen, als kämen sie direkt aus einem Berliner Tanzsaal von damals. Da wird geschnipst, gewippt und mitgeswingt, bis die Füße nicht mehr stillhalten können. Ein glitzerndes Fest voller Stimmen, Rhythmus und Lebensfreude. Der perfekte Abschied vom alten Jahr!\n\n🎤 Mit Gretchens Antwort: Liza John und Jessica Jorgas (Mezzosopran), Laura Altmann (Sopran) und Anne Stabler (Alt)\n🎶 Für: Familien und alle, die Lust haben, mit uns ins neue Jahr zu swingen\n\nGenerelle Infos: Wir bitten zu beachten, dass sich dieses Konzert an Babies (0-18 Monate) richtet. Geschwisterkinder sind natürlich erlaubt. Ihr nehmt auf Teppichen und Matten Platz, bringt gern für eure Kinder Stoppersocken mit.\n\nEinlass: 13:45 Uhr\nBeginn: 14:00 Uhr\nPräsentiert von: Kinderphilharmonie\nTickets: 14,50 Euro …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-30",
-      "startTime": "14:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 14.5
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://stagedates.com/events/mit-glitzerswing-ins-neue-jahr-bildungs-und-kulturzentrum-peter-edel-20261230-DHFlE/checkout/products?promoterId=175abf37-78ea-46d3-a74a-8a6ced671793\u0026embedded=true",
-      "image": "https://www.peteredel.de/media/2745/kinderphilharmonie-dez-3.png",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "telefon-beratung-e8b23eb1",
       "title": "Telefon-Beratung",
-      "description": "Für alle die vor Herausforderungen stehen und sich Unterstützung wünschen Mit oder ohne Anmeldung Du hast eine Frage, ein Problem oder ein Anliegen, …",
+      "description": "Für alle die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -10577,68 +9683,6 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "kinderphilharmonie-klassik-fuer-kleine-1-d44ac86c",
-      "title": "KINDERPHILHARMONIE - Klassik für Kleine (1-3 Jahre)",
-      "description": "Mit Glitzerswing ins neue Jahr\n\nKommt mit auf eine funkelnde Zeitreise ins Berlin der 20er Jahre! Zum Ausklang des Jahres holen die vier Sängerinnen von Gretchens Antwort den Glanz der Goldenen Zwanziger zurück: Glitzerkleider, Federboas, Swing und Charleston. Ganz ohne Instrumente, nur mit ihren Stimmen, zaubern sie eine ganze Jazzband auf die Bühne. Sie singen Lieder der Comedian Harmonists und moderne Popsongs, die klingen, als kämen sie direkt aus einem Berliner Tanzsaal von damals. Da wird geschnipst, gewippt und mitgeswingt, bis die Füße nicht mehr stillhalten können. Ein glitzerndes Fest voller Stimmen, Rhythmus und Lebensfreude. Der perfekte Abschied vom alten Jahr!\n\n🎤 Mit Gretchens Antwort: Liza John und Jessica Jorgas (Mezzosopran), Laura Altmann (Sopran) und Anne Stabler (Alt)\n🎶 Für: Familien und alle, die Lust haben, mit uns ins neue Jahr zu swingen\n\nGenerelle Infos: Wir bitten zu beachten, dass sich dieses Konzert an Kleinkinder (1-3 Jahre) richtet. Geschwisterkinder sind natürlich erlaubt. Ihr nehmt auf Teppichen und Matten Platz, bringt gern für eure Kinder Stoppersocken mit.\n\nEinlass: 04:45 Uhr\nBeginn: 15:00 Uhr\nPräsentiert von: Kinderphilharmonie\nTickets: 14,50 …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-30",
-      "startTime": "15:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 14.5
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://stagedates.com/events/mit-glitzerswing-ins-neue-jahr-bildungs-und-kulturzentrum-peter-edel-20261230-j8oUS/checkout/products?promoterId=175abf37-78ea-46d3-a74a-8a6ced671793\u0026embedded=true",
-      "image": "https://www.peteredel.de/media/2746/kinderphilharmonie-dez-4.png",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "kinderphilharmonie-klassik-fuer-kleine-3-2415880a",
-      "title": "KINDERPHILHARMONIE - Klassik für Kleine (3-7 Jahre)",
-      "description": "Mit Glitzerswing ins neue Jahr\n\nKommt mit auf eine funkelnde Zeitreise ins Berlin der 20er Jahre! Zum Ausklang des Jahres holen die vier Sängerinnen von Gretchens Antwort den Glanz der Goldenen Zwanziger zurück: Glitzerkleider, Federboas, Swing und Charleston. Ganz ohne Instrumente, nur mit ihren Stimmen, zaubern sie eine ganze Jazzband auf die Bühne. Sie singen Lieder der Comedian Harmonists und moderne Popsongs, die klingen, als kämen sie direkt aus einem Berliner Tanzsaal von damals. Da wird geschnipst, gewippt und mitgeswingt, bis die Füße nicht mehr stillhalten können. Ein glitzerndes Fest voller Stimmen, Rhythmus und Lebensfreude. Der perfekte Abschied vom alten Jahr!\n\n🎤 Mit Gretchens Antwort: Liza John und Jessica Jorgas (Mezzosopran), Laura Altmann (Sopran) und Anne Stabler (Alt)\n🎶 Für: Familien und alle, die Lust haben, mit uns ins neue Jahr zu swingen\n\nGenerelle Infos: Wir bitten zu beachten, dass sich dieses Konzert an Kleinkinder (3-7 Jahre) richtet. Geschwisterkinder sind natürlich erlaubt. Ihr nehmt auf Teppichen und Matten Platz, bringt gern für eure Kinder Stoppersocken mit.\n\nEinlass: 16:00 Uhr\nBeginn: 16:15 Uhr\nPräsentiert von: Kinderphilharmonie\nTickets: 14,50 …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-30",
-      "startTime": "16:15",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 14.5
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://stagedates.com/events/mit-glitzerswing-ins-neue-jahr-bildungs-und-kulturzentrum-peter-edel-20261230-aQnVW?promoterId=175abf37-78ea-46d3-a74a-8a6ced671793\u0026embedded=true",
-      "image": "https://www.peteredel.de/media/2747/kinderphilharmonie-dez-5.png",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -10675,7 +9719,7 @@
     {
       "id": "queer-cafe-7dd7345f",
       "title": "Queer Café",
-      "description": "Für queere Menschen in Familien und in Familienplanung Ohne Anmeldung Das Queer Café ist ein offener Treff und ein safer space für queere …",
+      "description": "Für queere Menschen in Familien und in Familienplanung\n\nOhne Anmeldung\n\nDas Queer Café ist ein offener Treff und ein safer space für queere …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -10700,37 +9744,6 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "kinderphilharmonie-klassik-fuer-kleine-1-e55f1587",
-      "title": "KINDERPHILHARMONIE - Klassik für Kleine (1-3 Jahre)",
-      "description": "Mit Glitzerswing ins neue Jahr\n\nKommt mit auf eine funkelnde Zeitreise ins Berlin der 20er Jahre! Zum Ausklang des Jahres holen die vier Sängerinnen von Gretchens Antwort den Glanz der Goldenen Zwanziger zurück: Glitzerkleider, Federboas, Swing und Charleston. Ganz ohne Instrumente, nur mit ihren Stimmen, zaubern sie eine ganze Jazzband auf die Bühne. Sie singen Lieder der Comedian Harmonists und moderne Popsongs, die klingen, als kämen sie direkt aus einem Berliner Tanzsaal von damals. Da wird geschnipst, gewippt und mitgeswingt, bis die Füße nicht mehr stillhalten können. Ein glitzerndes Fest voller Stimmen, Rhythmus und Lebensfreude. Der perfekte Abschied vom alten Jahr!\n\n🎤 Mit Gretchens Antwort: Liza John und Jessica Jorgas (Mezzosopran), Laura Altmann (Sopran) und Anne Stabler (Alt)\n🎶 Für: Familien und alle, die Lust haben, mit uns ins neue Jahr zu swingen\n\nGenerelle Infos: Wir bitten zu beachten, dass sich dieses Konzert an Kleinkinder (1-3 Jahre) richtet. Geschwisterkinder sind natürlich erlaubt. Ihr nehmt auf Teppichen und Matten Platz, bringt gern für eure Kinder Stoppersocken mit.\n\nEinlass: 16:00 Uhr\nBeginn: 17:15 Uhr\nPräsentiert von: Kinderphilharmonie\nTickets: 14,50 …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-30",
-      "startTime": "17:15",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 14.5
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://stagedates.com/events/mit-glitzerswing-ins-neue-jahr-bildungs-und-kulturzentrum-peter-edel-20261230-sSLIR/checkout/products?promoterId=175abf37-78ea-46d3-a74a-8a6ced671793\u0026embedded=true",
-      "image": "https://www.peteredel.de/media/2746/kinderphilharmonie-dez-4.png",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -10890,7 +9903,7 @@
     {
       "id": "baby-cafe-c0769fc2",
       "title": "Baby-Café",
-      "description": "Für Menschen mit Babys in allen Familienkonstellationen Ohne Anmeldung Das Babycafé ist ein offenes Austauschformat für frisch gewordene oder werdende Eltern. Hier …",
+      "description": "Für Menschen mit Babys in allen Familienkonstellationen\n\nOhne Anmeldung\n\nDas Babycafé ist ein offenes Austauschformat für frisch gewordene oder werdende Eltern. Hier …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -10920,7 +9933,7 @@
     {
       "id": "singen-mit-kleinkind-b4caa3e5",
       "title": "Singen mit Kleinkind",
-      "description": "Für Erwachsene mit Kleinkindern von 1-2 Jahren Wir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Es gibt klingendes Spielzeug und Percussion-Instrumente. Noten und Texte sind vorhanden, bringt aber gerne eure Liedideen mit.",
+      "description": "Für Erwachsene mit Kleinkindern von 1-2 Jahren\n\nWir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Es gibt klingendes Spielzeug und Percussion-Instrumente. Noten und Texte sind vorhanden, bringt aber gerne eure Liedideen mit.\n\n\u003c!-- /...",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -10981,7 +9994,7 @@
     {
       "id": "aus-der-tonne-971b68ef",
       "title": "Aus der Tonne",
-      "description": "Ein Upcycling- und Kreativangebot für Kinder ab 4 Jahren und Bezugspersonen Ohne Anmeldung Holt euren Müll, Rammsch und Schrott aus der Tonne! Gemeinsam machen wir …",
+      "description": "Ein Upcycling- und Kreativangebot für Kinder ab 4 Jahren und Bezugspersonen\n\nOhne Anmeldung\n\nHolt euren Müll, Rammsch und Schrott aus der Tonne! Gemeinsam machen wir …",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -11011,7 +10024,7 @@
     {
       "id": "offene-beratung-65c16f44",
       "title": "Offene Beratung",
-      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen Mit oder ohne Anmeldung Du hast eine Frage, ein Problem oder ein Anliegen, …",
+      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -11103,7 +10116,7 @@
     {
       "id": "schwangerengruppe-663c2b0e",
       "title": "Schwangerengruppe",
-      "description": "Austausch und Impulse für alle schwangere Menschen Mit Anmeldung Kostenfrei Die Schwangerengruppe bietet …",
+      "description": "Austausch und Impulse für alle schwangere Menschen\n\nMit Anmeldung\n\nKostenfrei\n\nDie Schwangerengruppe bietet …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -11287,7 +10300,7 @@
     {
       "id": "singen-mit-baby-0e2052a5",
       "title": "Singen mit Baby",
-      "description": "Für Erwachsene mit Babys von 0-12 Monaten Wir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und Texte sind vorhanden, eure eigenen Lied-Ideen …",
+      "description": "Für Erwachsene mit Babys von 0-12 Monaten\n\nWir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und Texte sind vorhanden, eure eigenen Lied-Ideen …",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -11317,7 +10330,7 @@
     {
       "id": "singen-mit-baby-18081511",
       "title": "Singen mit Baby",
-      "description": "Für Erwachsene mit Babys von 0-12 Monaten Wir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und Texte sind vorhanden, eure eigenen Lied-Ideen …",
+      "description": "Für Erwachsene mit Babys von 0-12 Monaten\n\nWir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und Texte sind vorhanden, eure eigenen Lied-Ideen …",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -11347,7 +10360,7 @@
     {
       "id": "kita-sprechstunde-ce3b1608",
       "title": "Kita-Sprechstunde",
-      "description": "Für alle Menschen mit Fragen und Sorgen rund um Kita, Eingewöhnung und Einschulung Mit Anmeldung Ihr habt Sorgen oder Unsicherheiten rund um das Thema …",
+      "description": "Für alle Menschen mit Fragen und Sorgen rund um Kita, Eingewöhnung und Einschulung\n\nMit Anmeldung\n\nIhr habt Sorgen oder Unsicherheiten rund um das Thema …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -11408,7 +10421,7 @@
     {
       "id": "kreative-holzwerkstatt-613e7972",
       "title": "Kreative Holzwerkstatt",
-      "description": "für Kinder (ab 4 Jahren) mit Eltern Ob Sägen, Feilen, Hämmern oder Schleifen…in der kreativen Holzwerkstatt können Familien das Material Holz entdecken, Formen finden und gestalten. Unter pädagogischer Anleitung könnt ihr kleine oder auch größere Objekte bauen. Als Familie könnt ihr entweder gemeinsam werkeln, oder Bezugspersonen begleiten und unterstützen ihre Kinder bei der Umsetzung ihrer Ideen. Im Vordergrund steht die Freude am Ausprobieren. Auch andere Materialen wie zum Beispiel Stoff und Farbe dürfen ergänzend zum Einsatz kommen. Dabei entstehen überraschende Werke wie Roboter, Raketen, Lolis oder Fantasiewesen.",
+      "description": "für Kinder (ab 4 Jahren) mit Eltern\n\nOb Sägen, Feilen, Hämmern oder Schleifen…in der kreativen Holzwerkstatt können Familien das Material Holz entdecken, Formen finden und gestalten.\n\nUnter pädagogischer Anleitung könnt ihr kleine oder auch größere Objekte bauen. Als Familie könnt ihr entweder gemeinsam werkeln, oder Bezugspersonen begleiten und unterstützen ihre Kinder bei der Umsetzung ihrer Ideen. Im Vordergrund steht die Freude am Ausprobieren.\n\nAuch andere Materialen wie zum Beispiel Stoff und Farbe dürfen ergänzend zum Einsatz kommen.\n\nDabei entstehen überraschende Werke wie Roboter, Raketen, Lolis oder Fantasiewesen.",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -11652,7 +10665,7 @@
     {
       "id": "babysprechstunde-c648988e",
       "title": "Babysprechstunde",
-      "description": "Für Familien mit Babys und Kleinkindern bis 1,5 Jahre Mit Anmeldung Euer Baby schreit sehr viel oder schläft sehr wenig?​",
+      "description": "Für Familien mit Babys und Kleinkindern bis 1,5 Jahre\n\nMit Anmeldung\n\nEuer Baby schreit sehr viel oder schläft sehr wenig?\n\n\u003c!...",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -11712,7 +10725,7 @@
     {
       "id": "offene-beratung-887c6f51",
       "title": "Offene Beratung",
-      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen Mit oder ohne Anmeldung Du hast eine Frage, ein Problem oder ein Anliegen, …",
+      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -11773,7 +10786,7 @@
     {
       "id": "unser-dorf-62093237",
       "title": "Unser Dorf",
-      "description": "Austauschgruppe für Eltern und Bezugspersonen von Babys, die viel Begleitung brauchen Ohne Anmeldung Dein Baby weint viel, schläft schlecht oder lässt sich schwer …",
+      "description": "Austauschgruppe für Eltern und Bezugspersonen von Babys, die viel Begleitung brauchen\n\nOhne Anmeldung\n\nDein Baby weint viel, schläft schlecht oder lässt sich schwer …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -11896,7 +10909,7 @@
     {
       "id": "baby-massage-kurs-b9be29b4",
       "title": "Baby-Massage-Kurs",
-      "description": "Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten Mit Anmeldung Im Baby-Massage-Kurs lernen Bezugspersonen mit Kindern im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …",
+      "description": "Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten\n\nMit Anmeldung\n\nIm Baby-Massage-Kurs lernen Bezugspersonen mit Kindern im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -11926,7 +10939,7 @@
     {
       "id": "kreative-holzwerkstatt-3c6b2795",
       "title": "Kreative Holzwerkstatt",
-      "description": "Für Kinder ab 4 Jahren in Begleitung einer erwachsenen Person Ohne Anmeldung Kosten : Solidarische Materialkostenspende 1-5€",
+      "description": "Für Kinder ab 4 Jahren in Begleitung einer erwachsenen Person\n\nOhne Anmeldung\n\nKosten : Solidarische Materialkostenspende 1-5€\n\n\u003c!-- wp:paragraph ...",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -11956,7 +10969,7 @@
     {
       "id": "strick-cafe-6947d21e",
       "title": "Strick-Café",
-      "description": "Für alle, die Freude am Stricken haben Ohne Anmeldung Hast du Freude am Stricken und suchst Gleichgesinnte? Liegt bei dir zu Hause vielleicht ein angefangenes …",
+      "description": "Für alle, die Freude am Stricken haben\n\nOhne Anmeldung\n\nHast du Freude am Stricken und suchst Gleichgesinnte? Liegt bei dir zu Hause vielleicht ein angefangenes …",
       "category": "Kultur",
       "categories": [
         "Kultur"
@@ -12068,7 +11081,7 @@
     {
       "id": "pilates-mit-baby-be904ec3",
       "title": "Pilates mit Baby",
-      "description": "Mit Anmeldung , es gibt noch freie Plätze! Bringe Deinen Körper in Bewegung und kräftige Deine Muskulatur, besonders die von Beckenboden, Bauch und Rücken.",
+      "description": "Mit Anmeldung , es gibt noch freie Plätze!\n\nBringe Deinen Körper in Bewegung und kräftige Deine Muskulatur, besonders die von Beckenboden, Bauch und Rücken.\n\n\u003c...",
       "category": "Sport",
       "categories": [
         "Sport"
@@ -12157,7 +11170,7 @@
     {
       "id": "bewegungsbaustelle-b5c47b8b",
       "title": "Bewegungsbaustelle",
-      "description": "Offenes Bewegungsangebot für Kinder von 1 bis 3 Jahren mit Bezugspersonen Ohne Anmeldung Jeden Dienstag bauen wir eine kleine Bewegungsbaustelle auf, die euch zur freien Nutzung zur …",
+      "description": "Offenes Bewegungsangebot für Kinder von 1 bis 3 Jahren mit Bezugspersonen\n\nOhne Anmeldung\n\nJeden Dienstag bauen wir eine kleine Bewegungsbaustelle auf, die euch zur freien Nutzung zur …",
       "category": "Beratung",
       "categories": [
         "Beratung"
@@ -12306,7 +11319,7 @@
     {
       "id": "hatha-yoga-2c664bbe",
       "title": "Hatha Yoga",
-      "description": "Mit Anmeldung Schön, dass du da bist und Lust hast Yoga zu praktizieren. Meine Stunden legen den Fokus auf Ausrichtung, Körperbewusstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarbeit), Meditation und Mantras, um die Reise …",
+      "description": "Mit Anmeldung\n\nSchön, dass du da bist und Lust hast Yoga zu praktizieren. Meine Stunden legen den Fokus auf Ausrichtung, Körperbewusstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarbeit), Meditation und Mantras, um die Reise …",
       "category": "Sport",
       "categories": [
         "Sport"
@@ -12416,6 +11429,127 @@
       "cancelled": false
     },
     {
+      "id": "krabbelgruppe-a371f617",
+      "title": "Krabbelgruppe",
+      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren\n\nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
+      "category": "Sport",
+      "categories": [
+        "Sport"
+      ],
+      "date": "2027-01-06",
+      "startTime": "10:00",
+      "endTime": "10:45",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kinder-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1799229600",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "krabbelgruppe-58ebe86b",
+      "title": "Krabbelgruppe",
+      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren\n\nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
+      "category": "Sport",
+      "categories": [
+        "Sport"
+      ],
+      "date": "2027-01-06",
+      "startTime": "11:00",
+      "endTime": "11:45",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kinder-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1799233200",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "soft-opening-3bb02744",
+      "title": "SOFT OPENING",
+      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2027-01-06",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2027-01-06/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "telefon-beratung-2290df1d",
+      "title": "Telefon-Beratung",
+      "description": "Für alle die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
+      "category": "Beratung",
+      "categories": [
+        "Beratung"
+      ],
+      "date": "2027-01-06",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/sprechstunde-familienrecht-2/?wcs_timestamp=1799244000",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
       "id": "gemeinsam-stricken-2f405397",
       "title": "Gemeinsam Stricken",
       "description": "Wir treffen uns in der Bibliothek, um gemeinsam zu Stricken! Das Angebot richtet sich an *alle Altersgruppen*, für Anfänger_innen und Fortgeschrittene.\n\nGerne können eigene Materialien mitgebracht werden, ein Grundstock zum Einstieg ist vorhanden.\n\nWir Stricken in der KreativLounge in der 1. Etage\n\n*Anmeldung erwünscht* unter (030) 90295-3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=253708",
@@ -12470,6 +11604,36 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "queer-cafe-93e9ae6a",
+      "title": "Queer Café",
+      "description": "Für queere Menschen in Familien und in Familienplanung\n\nOhne Anmeldung\n\nDas Queer Café ist ein offener Treff und ein safer space für queere …",
+      "category": "Beratung",
+      "categories": [
+        "Beratung"
+      ],
+      "date": "2027-01-06",
+      "startTime": "16:30",
+      "endTime": "18:00",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Café, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/queer-cafe/?wcs_timestamp=1799253010",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
       "cancelled": false
     },
     {
@@ -13456,37 +12620,6 @@
       "cancelled": false
     },
     {
-      "id": "michael-curse-kurth-aaae7cb1",
-      "title": "MICHAEL CURSE KURTH",
-      "description": "BAD MEDIATORS CLUB - LIVE\n\nMit seinem neuen Buch lädt Bestsellerautor, Rapper, Coach und Buddhist Michael „Curse“ Kurth dazu ein, Meditation von einer anderen Seite kennenzulernen: undogmatisch, alltagstauglich und ohne Esoterik-Kitsch. Denn die gute Nachricht ist: Wir alle sind Bad Meditators. Und genau darin liegt der Schlüssel. Auf seiner Buchtour bringt Curse die Gedanken und Impulse seines Buches live auf die Bühne. Es geht um innere Unruhe, kreisende Gedanken und den Anspruch, immer alles richtig machen zu müssen – aber auch um die Frage, wie wir im Alltag mehr Klarheit, Gelassenheit und einen anderen Umgang mit uns selbst finden können. Mit Humor, persönlichen Einblicken und praktischen Perspektiven zeigt Curse, warum Meditation weder Perfektion noch besondere Fähigkeiten voraussetzt und wie sie auch dann funktionieren kann, wenn der Kopf mal wieder macht, was er will. Musikalisch begleitet wird der Abend von DJ Kool GQ. Dazu kommen ausgewählte Gäste, die in den jeweiligen Städten eigene Perspektiven und Impulse einbringen und jede Station der Tour zu einem besonderen Erlebnis machen. So wird der Bad Meditators Club mehr als eine klassische Lesung: ein Abend zwischen Buch …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2027-01-18",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 39.5
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/",
-      "image": "https://www.peteredel.de/media/2736/werwerpng.png",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-8ad16947",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
       "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
@@ -14028,37 +13161,6 @@
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "talkshow-woher-wohin-veronika-fischer-a323da44",
-      "title": "Talkshow \"Woher Wohin - Veronika Fischer persönlich\" [ZUSATZTERMIN]",
-      "description": "moderiert von Kai Suttner\n\nSie stand als Leadsängerin von Panta Rhei auf der Bühne und startete 1974 mit Veronika Fischer \u0026 Band kometenhaft durch, überzeugte mit musikalischer Vielseitigkeit und großer, unverwechselbarer Stimme. Mit Liedern wie „Dass ich eine Schneeflocke wär“ und „Auf der Wiese“ lieferte sie den Soundtrack für eine ganze Generation. Sie war ein Star in der DDR und ist eine Künstlerin mit Haltung, die sich nie verbiegen ließ. Als dies im Osten immer schwieriger wurde, weil sie sich zunehmend durch stattliche Zwänge und Repressalien eingeengt sah, entschloss sie sich 1981, die Heimat zu verlassen und in der BRD neue Wege zu suchen.\n\nSie veröffentliche sechs erfolgreiche Platten, musste aber auch hier feststellen, dass Kunst und Erfolg geschäftlichen Regeln unterliegen. Zerrieben zwischen dem Vorwurf, ihr Land und ihre Fans verlassen zu haben, und dem Gefühl, als Politikum herhalten zu müssen, wurde sie nach den Mauerfall von ihrem Publikum mit offenen Armen empfangen und konnte an ihre früheren Erfolge anknüpfen. Bis heute gehört sie unbestritten zu den ganz großen deutschsprachigen Interpretinnen.\n\nEinlass: 19:00 Uhr\nBeginn: 20:00 Uhr\nTickets: Ab 27,00 Euro …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2027-01-24",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 27
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/",
-      "image": "https://www.peteredel.de/media/2750/veronikafischer.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -14878,30 +13980,58 @@
       "cancelled": false
     },
     {
-      "id": "yannicks-salon-meisterwerke-der-kammermu-2158c92d",
-      "title": "Yannicks Salon - Meisterwerke der Kammermusik",
-      "description": "Mit Yannick Rafalimanana\n\nDer mehrfach ausgezeichnete Pianist Yannick Rafalimanana lädt zu einem außergewöhnlichen Klavierquartett-Abend in seinen Musiksalon ein. Mit der renommierten Geigerin Viviane Hagner und dem Cellisten Mikayel Hakhnazaryan kehren zwei geschätzte Gäste zurück. Seine Premiere feiert der irische Bratschist Martin Moriarty. Viviane Hagner konzertiert weltweit mit den bedeutendsten Orchestern und wurde kürzlich mit dem Bundesverdienstkreuz ausgezeichnet. Martin Moriarty zählt zu Irlands führenden Streichern. Mikayel Hakhnazaryan ist Cellist des Kuss Quartetts, Solocellist des Münchner Kammerorchesters und regelmäßiger Gast bei den Berliner Philharmonikern. Yannick Rafalimanana gastiert international auf bedeutenden Podien, als Solist in der Berliner Philharmonie sowie mit dem Pangaea Trio Berlin.\n\nEinlass: 18:30 Uhr\nBeginn: 19:30 Uhr\nTickets: 19,62 Euro Normalpreis / 32,04 Euro Supporterpreis (inkl. VVK-Gebühr) - online und beim Ticketshop vor Ort erhältlich! | Abendkasse: 23 Euro\n\nBestuhlt Freie Platzwahl",
-      "category": "Kultur",
+      "id": "kinderbauernhof-knirpsenfarm-geoeffnet-2da7fe76",
+      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
+      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
+      "category": "Natur",
       "categories": [
-        "Kultur"
+        "Natur"
       ],
-      "date": "2027-02-10",
-      "startTime": "19:30",
-      "endTime": "",
+      "date": "2027-02-05",
+      "startTime": "09:00",
+      "endTime": "16:30",
       "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
+        "name": "Kinderbauernhof Knirpsenfarm",
+        "address": "Malchower Chaussee 2, 13051 Berlin"
       },
       "price": {
-        "free": false,
-        "amount": 19.62
+        "free": true,
+        "amount": null
       },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/yannicks-salon/",
-      "image": "https://www.peteredel.de/media/1577/yannick.jpg",
-      "source": "peter-edel",
+      "organizer": "Malchower Grashüpfer e.V.",
+      "url": "https://knirpsenfarm-berlin.de/",
+      "source": "inbox",
       "sources": [
-        "peter-edel"
+        "inbox"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "wochenmarkt-antonplatz-12196e0d",
+      "title": "Wochenmarkt Antonplatz",
+      "description": "Wochenmarkt auf dem Antonplatz, dienstags und freitags. An Feiertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter bestätigt).",
+      "category": "Markt",
+      "categories": [
+        "Markt"
+      ],
+      "date": "2027-02-05",
+      "startTime": "09:00",
+      "endTime": "18:00",
+      "location": {
+        "name": "Wochenmarkt Antonplatz",
+        "address": "Antonplatz, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "url": "https://www.openstreetmap.org/node/12356318726",
+      "source": "inbox",
+      "sources": [
+        "inbox"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -15063,37 +14193,6 @@
       "cancelled": false
     },
     {
-      "id": "fil-lieder-of-the-world-99f9e4a2",
-      "title": "FIL - \"Lieder of the world\"",
-      "description": "ZUSATZSHOW!\n\nThe World! Allen Unkenrufen zum Trotz scheint das immer noch der geilste Ort zu sein. Ich meine, schaut Euch um: die Bäume! Der Himmel! Die Jelbi-Mobilitätsstation in der Schönhauser Allee! Naturgemachtes und vom Mensch Erdachtes reichen sich die Pranken und das Ergebnis ist: the World. Wo ließe es sich besser aushalten?\n\nWeltbewohner FiL nimmt uns in seiner neuen und besten Show mit auf einen Streifzug durch diese kecke Ecke. Er singt von den Wundern der World, erklärt die Zusammenhänge, stellt uns seine Freunde Jesus und Satan vor und verhilft uns scheinbar ganz nebenbei zu der Erkenntnis, dass wir selbst auch ein Teil der World sind. Und zwar der wichtigste Teil. FIRST World sind wir, Digga. So gipfelt dieser Abend in einer Celebration of Ourselves. Orgiastisch, mitreißend und fulminant. Ist das alles noch witzig? Nein. Humor ist eine Krücke. Lachen ist das Lied der Schwachen. Als erster Komiker der Welt überwindet FiL hier sich selbst und wird pure Energie.\n\nEinlass: 19:00 Uhr\nBeginn: 20:00 Uhr\nTickets: 27,00 Euro (inkl. VVK-Gebühr) - online und beim Ticketshop vor Ort erhältlich! | Abendkasse: 32,00\n\nBestuhlt Freie Platzwahl",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2027-02-20",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 27
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/",
-      "image": "https://www.peteredel.de/media/2738/fil.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "ballet-of-lights-cinderella-472d9abc",
       "title": "Ballet of Lights: Cinderella",
       "description": "Das klassische Märchen trifft auf modernes Ballett – mit leuchtenden Kostümen, beeindruckender Lichtinszenierung und einer Show, die Magie neu definiert. Cinderella als strahlende Ballettshow neu interpretiert zur Musik der größten klassischen Komponist:innen!",
@@ -15149,254 +14248,6 @@
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "rudelsingen-das-original-aus-muenster-2a33bc59",
-      "title": "Rudelsingen - Das Original aus Münster",
-      "description": "Mit Rolf Gundelach und Martin Hunger\n\nDas RUDELSINGEN in Weißensee mit Rolf Gundelach und Martin Hunger geht mit neuem Programm weiter! Wir singen gemeinsam über 2 Stunden gemeinsam die größten RUDELSINGEN Hits von gestern bis heute!\n\nWir singen im Stehen – vorne gibt es nummerierte Sitzplätze, die Du Dir im Saalplan direkt aussuchen kannst. Rollstuhlplätze mit einem Platz für die Begleitperson findest du in der zweiten und vierten Reihe. Sitzplätze gibt es nur im Vorverkauf – an der Abendkasse gibt es nur noch Stehplätze.\n\nEinlass: 18:30 Uhr\nBeginn: 19:30 Uhr\nPräsentiert von: Rudelsingen - Das Original aus Münster\nTickets: 17 Euro (erm.) / 19 Euro (regulär) inkl. VVK-Gebühr - nur über den Veranstalter Rudelsingen erhältlich! | Abendkasse: 22 Euro\n\nTeilbestuhlt Freie Platzwahl",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2027-02-23",
-      "startTime": "19:30",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 17
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/",
-      "image": "https://www.peteredel.de/media/2397/peter-edel-rudelsingen.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "neu-zeit-dr-neu-trifft-6bf41f6f",
-      "title": "Neu-Zeit: Dr. Neu trifft Gabriele Gysi",
-      "description": "Verschoben vom 08.12.2026 auf 24.02.2027\n\nGabriele Gysi , die große Schwester des Politikers und Publizisten Gregor Gysi,ist eine ostdeutsche Schauspielerin, Regisseurin und Autorin. Die Volksbühne ist ihre künstlerische Heimat.\n\nFrau Gysi ist auch eine unbequeme politische Stimme im Hintergrund: Sie reflektiert ungeschminkt über die DDR und übt Kritik an den zeitgenössischen politischen Verhältnissen, bei denen andere lieber Schweigen. Und derweil gibt es viel, sehr vieles anzusprechen in der Politik, in der Außen- sowie der Innenpolitik: Krieg und Frieden, Demokratie versus Autokratie sind die aktuellen Themen, die uns bewegen und bewegen sollten. Frau Gysis letztes Werk lautet: „Die Nacht, als Soldaten Verkehrspolizisten wurden“, erschienen 2025 im Westend Verlag. Darin arbeitet sie die deutsch-deutsche Geschichte auf, ein Rückblick auf die DDR und was aus dem vereinten Deutschland wurde. „Der Fall Ulrike Guerot – Versuche einer öffentlichen Hinrichtung“, erschienen 2024 im Westend Verlag. In diesem Buch beschreibt Frau Gysi den Skandal um die Politikwissenschaftlerin Prof. Dr. Ulrike Guerot.\n\nÜber Ihre politischen Ansichten und Analysen in Zeiten von Krieg und Krisen und über …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2027-02-24",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/",
-      "image": "https://www.peteredel.de/media/2737/ggysi.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "erika-vikman-a67055ce",
-      "title": "ERIKA VIKMAN",
-      "description": "ICH KOMME EUROPE\n\nKnown for her electric stage presence, Erika Vikman is a force to be reckoned with. Eurovision and the success of her empowering anthem ICH KOMME brought her widespread international recognition and a growing fanbase across Europe. Following Eurovision, Vikman continued her success with international live shows. Erika has performed abroad at the Swedish QX Gala and with a few concerts, including performances in Stockholm, Amsterdam and sold-out London alongside touring in Finland. These were the artist's first own concerts outside of Finland. Her latest release Adam \u0026 Steve arrived in the beginning of May and was a tribute to the queer community that has supported Vikman throughout her career. The new single was preceded by her English-language debut FATHER (I Will Never Confess), released in February, which was Vikman's first original release since winning the Finnish Uuden Musiikin Kilpailu (UMK) and securing a strong 11th-place finish in the Grand final of the Eurovision Song Contest. Erika Vikman is one of Finland’s brightest stars and a trailblazer in feminist pop. Vikman has redefined the modern pop diva with a bold image that has captivated an …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2027-03-08",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 33.7
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/",
-      "image": "https://www.peteredel.de/media/2671/erika_europa_20271080x1350.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "klavierfest-berlin-weissensee-2027-klavi-bc29224a",
-      "title": "Klavierfest Berlin-Weißensee 2027 - Klavierabend",
-      "description": "Von hier in die Weite - Schubert in der Zeit | Mit Eri Mantani\n\nIn Franz Schuberts Musik gibt es immer wieder jene schwer in Worte zu fassenden Momente. Sie zeigen sich in seiner großen Gesanglichkeit, in leise zum Ausdruck gebrachten inneren Empfindungen und in überraschenden harmonischen Wendungen.\n\nEine besondere Faszination liegt jedoch auch in den unaufhörlich weiterfließenden Klangfolgen und in seinem ganz eigenen Umgang mit musikalischer Zeit. Gerade in seinen späten Klavierwerken wird diese besondere Qualität deutlich spürbar. Sich auf diesen beinahe meditativen Klangraum einzulassen, ist ein wesentlicher Schlüssel, um die großen zeitlichen Dimensionen dieser Musik zu erfahren.\n\nIn diesem Konzert wird auch Musik von Schuberts „älterem Kollegen“ Ludwig van Beethoven erklingen. Durch den bewussten Kontrast zwischen den beiden Komponisten werden ihre unterschiedlichen musikalischen Welten noch klarer erfahrbar und ermöglichen einen tieferen Zugang zu ihrer jeweils eigenen musikalischen Sprache.\n\nDas Programm führt von Schuberts lyrisch-improvisatorischer Klangwelt der Vier Impromptus D 935 über Beethovens dramatische Welt der „Appassionata-Sonate“ zurück zu Schubert und …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2027-03-12",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/",
-      "image": "https://www.peteredel.de/media/2710/eri-mantani.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "klavierfest-berlin-weissensee-2027-famil-365b8ed9",
-      "title": "Klavierfest Berlin-Weißensee 2027 - Familienkonzert",
-      "description": "Schubertiade für Kinder – ein musikalisches Erkundungstheater durch Franz Schuberts Leben und seine Musik | Mit Judith Rauwald (Sprecherin) \u0026 Johannes Meyerhöfer (Klavier)\n\nWie klingt eigentlich ein Gefühl? Warum fühlen wir etwas, wenn Töne erklingen? Und was hat ein junger Komponist aus Wien damit zu tun?\n\nFranz Schubert war ein Komponist, der Gefühle direkt in Musik verwandelte. Als Pionier der romantischen Musik ließ er in seinen über 600 Liedern und Klavierwerken Freude, Angst, Sehnsucht und Traurigkeit als Musik erklingen, die bis heute berührt.\n\nIn diesem Familienkonzert nehmen wir - Judith Rauwald und Johannes Meyerhöfer - Kinder und Erwachsene mit auf eine Reise durch Schuberts kurzes, aber unglaublich reiches Leben. Wir erzählen von dem kleinen Franz, der Musik wie Atmen lernte. Wir wandern mit ihm durch Wälder und Wiesen, erleben seine Freundschaften bei den berühmten Schubertiaden und spüren, wie unterschiedlich Musik klingen kann.\n\nDas Familienkonzert ist als Erkundungstheater gestaltet: Kinder und Erwachsene sind eingeladen, selbst zu wandern, zu lauschen, Gefühle zu benennen und gemeinsam in Schuberts Welt einzutauchen.\n\nEmpfohlen für Kinder ab 7 Jahren und …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2027-03-13",
-      "startTime": "14:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/",
-      "image": "https://www.peteredel.de/media/2711/eri-mantani-und-angelika-laule-dimmling.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "klavierfest-berlin-weissensee-2027-liede-2fa32e40",
-      "title": "Klavierfest Berlin-Weißensee 2027 - Liederabend",
-      "description": "Zwischen Wort und Klang - Abendröte reimagined | Mit Lars Conrad (Bariton) \u0026 Daniel Prinz (Klavier)\n\nEin wichtiger Schritt in Franz Schuberts Entwicklung hin zu seinen späteren Liederzyklen wird häufig übersehen. Lange bevor er die „Schöne Müllerin“ komponierte, inspirierte ihn eine Gedichtsammlung von Friedrich von Schlegel dazu, mehrere Gedichte daraus zu vertonen. Über einen Zeitraum von vier Jahren komponierte Schubert insgesamt 11 der 22 Gedichte aus diesem Buch.\n\nMit „Abendröte reimagined“ greift das Liedduo Conrad/Prinz (Lars Conrad und Daniel Prinz) diesen wenig bekannten Werkkomplex auf und verbinden Schuberts Lieder aus „Abendröte“ mit weiteren Liedern des Komponisten.\n\nDie beiden Musiker schreiben dazu:\n\nMit „Abendröte reimagined“ möchten wir den Versuch wagen, diesen scheinbar „gescheiterten“ Zyklus mit anderen Liedern von Franz Schubert zu neuem Leben zu erwecken. Im Anblick der Abenddämmerung öffnet sich hier ein Raum, in dem Gedanken über Vergänglichkeit, Sehnsüchte und Transzendenz ein Zuhause finden.\n\nLars Conrad und Daniel Prinz zählen zu einer jungen, vielversprechenden Generation von Liedinterpreten. Als Bariton und Liedpianist verbindet sie eine langjährige …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2027-03-13",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/",
-      "image": "https://www.peteredel.de/media/2712/katharina-treutler.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "klavierfest-berlin-weissensee-2027-vortr-f2986cf5",
-      "title": "Klavierfest Berlin-Weißensee 2027 - Vortragskonzert",
-      "description": "Schubert und Beethoven – zwei Romantiker? | Mit Florian Wilkes\n\nFür Franz Schubert war Ludwig van Beethoven ein bewundertes Vorbild und ein hochverehrter Wegbereiter. Beide verbrachten ihre Jahre im selben musikalischen Zentrum, Wien, und hinterließen Werke, die bis heute zum Kern des klassischen Repertoires gehören – von Klaviermusik und Kammermusik bis hin zur Sinfonie.\n\nIn diesem Konzert widmet sich Florian Wilkes anhand zweier ihrer bekanntesten Werke – Schuberts „Unvollendeter“ Sinfonie in der Bearbeitung für Klavier und Beethovens „Mondscheinsonate“ – den Gemeinsamkeiten und Besonderheiten ihrer musikalischen Sprache.\n\nWie lässt sich der in der Wiener Klassik entwickelte musikalische Stil in ihren Werken tatsächlich hören? Und waren beide vielleicht bereits auf dem Weg zur Romantik, noch bevor diese Epoche überhaupt begonnen hatte?\n\nBegeben Sie sich mit Florian Wilkes auf eine musikalische Zeitreise zu zwei großen Komponisten, die im Gespräch von Wort und Musik lebendig wird.\n\nEinlass: 10:00 Uhr\nBeginn: 11:00 Uhr\nPräsentiert von: Klavierfest Berlin-Weißensee\nTickets: Eintritt frei! Voranmeldung online ab 16. November über den Veranstalter Klavierfest Berlin-Weißensee …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2027-03-14",
-      "startTime": "11:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/",
-      "image": "https://www.peteredel.de/media/2713/nikolas-jeroma.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "klavierfest-berlin-weissensee-2027-klavi-c7403ff3",
-      "title": "Klavierfest Berlin-Weißensee 2027 - Klavierabend",
-      "description": "Wo die Geschichte neu beginnt - Die schöne Müllerin | Mit Sergei Redkin (Klavier)\n\nWie fühlt es sich an, sich zu verlieben? Und was passiert, wenn diese Liebe nicht erwidert wird?\n\nFranz Schuberts berühmter Liederzyklus „Die schöne Müllerin“ nach Gedichten von Wilhelm Müller ist weit mehr als ein bloßes Lied über den Liebeskummer eines jungen Müllergesellen. Er erzählt ein ganzes Liebesdrama – vom Augenblick des Verliebens über die Hochstimmung und die Erwartungen einer jungen Liebe, über Eifersucht und Enttäuschung bis hin zur Verzweiflung und schließlich zum Entschluss, den Tod zu wählen.\n\nEinige Lieder des Zyklus wurden bereits von Franz Liszt für Klavier bearbeitet. In diesem Konzert erleben wir jedoch die vollständige Fassung aller 20 Lieder in einer eigenen Bearbeitung für Klavier solo durch den Pianisten Sergei Redkin, die ganz neue klangliche Möglichkeiten eröffnet.\n\nRedkin gehört zu den international ausgezeichneten Pianisten seiner Generation: Bei zwei der weltweit renommiertesten internationalen Klavierwettbewerbe, dem Königin-Elisabeth-Wettbewerb und dem Internationalen Tschaikowski-Wettbewerb, erhielt er 2021 den 2. bzw. 2015 die Bronzemedaille. Zugleich ist er ein …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2027-03-14",
-      "startTime": "17:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/",
-      "image": "https://www.peteredel.de/media/2714/florian-noack.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -15490,37 +14341,6 @@
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "sinatra-the-swingin-ladies-7d139d5b",
-      "title": "Sinatra \u0026 The Swingin' Ladies",
-      "description": "Die schönsten Duette\n\nRoger Pabst \u0026 Orchestra präsentieren\n\nSINATRA \u0026 The Swingin` Ladies | Die schönsten Duette\n\nFür die Saison 2027/28 haben sich Roger Pabst und seine Gesangspartnerinnen etwas ganz Besonderes einfallen lassen: Die Hits von Frankie Boy im Duett! Sinatra hat im Laufe seiner jahrzehntelangen Karriere oft und gern mit den grössten Sängerinnen des amerikanischen Entertainments gearbeitet-Ella Fitzgerald, Peggy Lee, Natalie Cole, Aretha Franklin, Liza Minelli, Barbra Streisand...und natürlich mit seiner Tochter Nancy! Freuen Sie sich auf eine abwechslungsreiches und humorvolles Programm- There`s No Business Like Showbusiness!\n\nEinlass: 19:00 Uhr\nBeginn: 20:00 Uhr\nTickets: Ab 35 Euro (inkl. VVK-Gebühr) - online und beim Ticketshop vor Ort erhältlich! | Abendkasse: Ab 39 Euro\n\nBestuhlt Mit Sitzplatzreservierung",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2027-04-03",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 35
-      },
-      "organizer": "Bildungs- und Kulturzentrum Peter Edel",
-      "url": "https://www.peteredel.de/events/",
-      "image": "https://www.peteredel.de/media/2724/sinatra-small.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
