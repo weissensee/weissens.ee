@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T09:37:21.718782465Z",
+  "generatedAt": "2026-12-08T22:02:06.103075051Z",
   "events": [
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-e18a2d44",
@@ -213,36 +213,6 @@
       "cancelled": false
     },
     {
-      "id": "alte-liebe-9f02387e",
-      "title": "Alte Liebe",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-08",
-      "startTime": "13:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/alte-liebe",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "kiezspaziergaenge-in-weissensee-e9f34ed8",
       "title": "Kiezspaziergänge in Weißensee",
       "description": "Gemeinsam statt allein unterwegs sein! Bei unseren Spaziergängen entdecken wir Weißensee, genießen die frische Luft und bleiben gemeinsam in Bewegung. In entspannter Atmosphäre ist Zeit für nette Gespräche, neue Begegnungen und kleine Entdeckungen im Kiez. Wer mag, kann den Nachmittag anschließend ab 16 Uhr bei Kaffee und Kuchen im Kiezcafé ausklingen lassen.\n\nWann: Jeden Dienstag, 14:30–15:30/15:45 Uhr\nTreffpunkt: 14:15 Uhr im Garten des Stadtteilzentrums\nOhne Anmeldung – einfach vorbeikommen!",
@@ -274,36 +244,6 @@
       "cancelled": false
     },
     {
-      "id": "wie-verhext-1b3dc99c",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-08",
-      "startTime": "14:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "geschichten-kiste-2db23758",
       "title": "Geschichten-Kiste",
       "description": "Jeden Dienstag um 15 Uhr öffnen wir unsere Geschichten-Kiste für euch!\nEinfach hinsetzen, lauschen und schöne Illustrationen anschauen.\nWir freuen uns auf euch!\n\nFür Kinder. Keine Anmeldung nötig\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=270517",
@@ -323,36 +263,6 @@
       "source": "wolfdietrich-schnurre-bibliothek",
       "sources": [
         "wolfdietrich-schnurre-bibliothek"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "der-frechste-troll-der-welt-64218dee",
-      "title": "Der frechste Troll der Welt",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-08",
-      "startTime": "15:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/der-frechste-troll-der-welt",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -453,36 +363,6 @@
       "cancelled": false
     },
     {
-      "id": "emil-und-die-detektive-ed92080c",
-      "title": "Emil und die Detektive",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-08",
-      "startTime": "17:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/emil-und-die-detektive-2026",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "la-bola-negra-4c825d3e",
       "title": "La bola negra",
       "description": "ES/F 2026 | 155 min | Spielfilm | R: Javier Ambrossi | Javier Calvo | DF + OmU | Drei Leben, drei miteinander verwobene Schicksale, ein gemeinsames Erbe: Die Jahre 1932, 1937 und 2017 umspannend",
@@ -507,67 +387,6 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-ba5eb565",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-08",
-      "startTime": "17:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "delphis-orakel-x-tristano-d456359b",
-      "title": "Delphis Orakel x TRISTANO",
-      "description": "Der Elektro-Funk Kosmonaut TRISTANO gibt sich die Ehre für unser Dezember-Orakel. Eingängige Hooks mit Retro-Flair: Tristanos Live-Auftritte bringen die Tanzfläche zum Glühen, wenn analoge Instrumente zu elektronischen Beats eine energiegeladene Jam-Session entfachen.",
-      "category": "Theater",
-      "categories": [
-        "Theater"
-      ],
-      "date": "2026-12-08",
-      "startTime": "18:00",
-      "endTime": "",
-      "location": {
-        "name": "Theater im Delphi",
-        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Theater im Delphi",
-      "url": "https://theater-im-delphi.de/programm/index.php?prod=569",
-      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/tristano2.jpg",
-      "source": "theater-im-delphi",
-      "sources": [
-        "theater-im-delphi"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -655,66 +474,6 @@
       "source": "wolfdietrich-schnurre-bibliothek",
       "sources": [
         "wolfdietrich-schnurre-bibliothek"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "vaterland-8f48167b",
-      "title": "Vaterland",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-08",
-      "startTime": "19:15",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/vaterland",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wild-horse-nine-omu-aff28247",
-      "title": "Wild Horse Nine (OmU)",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-08",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wild-horse-nine",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -8922,6 +8681,37 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "heiligabend-im-fair-cafe-weissensee-cf2e7314",
+      "title": "Heiligabend im Fair.Café Weißensee",
+      "description": "Am 24. Dezember von 14 bis 16 Uhr laden wir Dich zu einem gemütlichen Nachmittag mit Musik, Kaffee und Zeit zum Plaudern ein. Für Speis und Trank ist gesorgt. Alles ist für Dich kostenlos. Ob du allein kommst oder jemanden mitbringst – wir freuen uns auf dich!\n\nAuch an Heiligabend nehmen wir gerettete Lebensmittel an und geben sie weiter. Wenn Du Lust hast mitzuhelfen, melde Dich gerne unter info@frei-zeit-haus.de an.\n\nEine Anmeldung ist willkommen, aber kein Muss.\n\nEine gemeinsame Veranstaltung der Initiative Faires.Pankow und des Stadtteilzentrums Weißensee.",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2026-12-24",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/webiste.png",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
