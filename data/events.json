@@ -1,696 +1,6 @@
 {
-  "generatedAt": "2026-12-09T09:18:47.911969846Z",
+  "generatedAt": "2026-12-10T02:16:47.121760053Z",
   "events": [
-    {
-      "id": "kinderbauernhof-knirpsenfarm-geoeffnet-355628f3",
-      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
-      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
-      "category": "Natur",
-      "categories": [
-        "Natur"
-      ],
-      "date": "2026-12-09",
-      "startTime": "09:00",
-      "endTime": "16:30",
-      "location": {
-        "name": "Kinderbauernhof Knirpsenfarm",
-        "address": "Malchower Chaussee 2, 13051 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Malchower Grashüpfer e.V.",
-      "url": "https://knirpsenfarm-berlin.de/",
-      "source": "inbox",
-      "sources": [
-        "inbox"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "krabbelgruppe-b22b6b38",
-      "title": "Krabbelgruppe",
-      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren\n\nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
-      "category": "Sport",
-      "categories": [
-        "Sport"
-      ],
-      "date": "2026-12-09",
-      "startTime": "10:00",
-      "endTime": "10:45",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kinder-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1796810400",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "krabbelgruppe-cb10cc7f",
-      "title": "Krabbelgruppe",
-      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren\n\nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
-      "category": "Sport",
-      "categories": [
-        "Sport"
-      ],
-      "date": "2026-12-09",
-      "startTime": "11:00",
-      "endTime": "11:45",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kinder-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1796814000",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "soft-opening-71b49092",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-09",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-09/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-6f8f0681",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-09",
-      "startTime": "12:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "der-frechste-troll-der-welt-585b550f",
-      "title": "Der frechste Troll der Welt",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-09",
-      "startTime": "13:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/der-frechste-troll-der-welt",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "telefon-beratung-6e47ae18",
-      "title": "Telefon-Beratung",
-      "description": "Für alle die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-09",
-      "startTime": "14:00",
-      "endTime": "15:00",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/sprechstunde-familienrecht-2/?wcs_timestamp=1796824800",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-9e673e20",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-09",
-      "startTime": "14:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "emil-und-die-detektive-8909a461",
-      "title": "Emil und die Detektive",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-09",
-      "startTime": "15:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/emil-und-die-detektive-2026",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "mandala-zeichnen-kreativitaet-und-entspa-d424d647",
-      "title": "Mandala zeichnen – Kreativität und Entspannung",
-      "description": "In diesem Workshop entdecken Jugendliche ab 12 Jahren und Erwachsene die faszinierende Welt des Mandalazeichnens. Schritt für Schritt werden die Grundlagen vermittelt, sodass eigene Mandalas und kreative Muster entstehen können. Dabei sind der Fantasie keine Grenzen gesetzt!\n\nDas Zeichnen bietet nicht nur Raum für Kreativität, sondern auch eine kleine Auszeit vom Alltag. Durch das konzentrierte Gestalten kannst du zur Ruhe kommen, den Moment bewusst wahrnehmen und ganz im Hier und Jetzt sein.\n\nWann: Mittwochs, 16:00–17:30 Uhr\nFür wen: Jugendliche ab 12 Jahren und Erwachsene\nKosten: 10 € pro Person und Termin\nBitte mitbringen: Bleistift, Fineliner, Lineal, Geodreieck (oder Dreieck mit Winkelmesser) und Zirkel.\nAnmeldung unter: k_bode@gmx.de\nKursleitung: Katja Bode",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-09",
-      "startTime": "16:00",
-      "endTime": "17:30",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 10
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/website_+_nebenan.de_mandala.jpg",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "repair-cafe-537dd175",
-      "title": "Repair-Café",
-      "description": "*Hilfe zur Selbsthilfe bei der Reparatur kleiner Haushaltsgeräte*\nWer technische und handwerkliche Fähigkeiten hat, kann sie weitergeben – wer sie nicht hat, kann sich das Wissen der Expert_innen zunutze machen. Reparieren macht Spaß und ist oft einfacher, als man denkt! In lockerer Atmosphäre heißt es wieder gemeinsam Tüfteln, Reparieren oder sein Wissen weitergeben – darum geht es beim Repair-Café.\n\nWir helfen Ihnen das Problem zu finden und das defekte Gerät zu reparieren.\n\nDas Angebot richtet sich an alle Altersgruppen\n\n*Anmeldung erwünscht* unter (030) 90295-3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=267133",
-      "category": "",
-      "date": "2026-12-09",
-      "startTime": "16:00",
-      "endTime": "",
-      "location": {
-        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtbibliothek Pankow",
-      "url": "https://weissens.ee/#repair-cafe-537dd175",
-      "source": "wolfdietrich-schnurre-bibliothek",
-      "sources": [
-        "wolfdietrich-schnurre-bibliothek"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "queer-cafe-37a2f666",
-      "title": "Queer Café",
-      "description": "Für queere Menschen in Familien und in Familienplanung\n\nOhne Anmeldung\n\nDas Queer Café ist ein offener Treff und ein safer space für queere …",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-09",
-      "startTime": "16:30",
-      "endTime": "18:00",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Café, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/queer-cafe/?wcs_timestamp=1796833810",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "buchclub-9e334c8c",
-      "title": "BuchClub",
-      "description": "Monatlicher Literaturkreis in entspannter Atmosphäre\n\n*Bitte melden Sie sich an* unter (030) 90295-3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=241990",
-      "category": "",
-      "date": "2026-12-09",
-      "startTime": "17:00",
-      "endTime": "",
-      "location": {
-        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtbibliothek Pankow",
-      "url": "https://weissens.ee/#buchclub-9e334c8c",
-      "source": "wolfdietrich-schnurre-bibliothek",
-      "sources": [
-        "wolfdietrich-schnurre-bibliothek"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "einar-schleef-ich-habe-kein-33938b7b",
-      "title": "Einar Schleef – Ich habe kein Deutschland gefunden",
-      "description": "D 2026 | 93 min | Dokumentarfilm | R: Sandra Prechtel | Einar Schleef war Theatermacher, Bühnenbildner, Schriftsteller, Fotograf, Maler und Filmemacher.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-09",
-      "startTime": "17:00",
-      "endTime": "19:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/einar-schleef-ich-habe-kein-deutschland-gefunden/2026-12-09/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/Einar-Schleef_Foto-Boris-Klinge_copyright.Filmgalerie451.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-15f2d31c",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-09",
-      "startTime": "17:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "atelierkurs-acrylmalen-malen-mit-malte-3d0ef066",
-      "title": "ATELIERKURS ACRYLMALEN – Malen mit Malte Hagen",
-      "description": "Jeden Mittwoch | 18 – 20:15 Uhr | 5 Termine: 160 Euro | Atelierkurs „Malen mit Acrylfarben“, figurativ, experimentell, abstrakt, alle Levels mit Malte Hagen",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-09",
-      "startTime": "18:00",
-      "endTime": "20:15",
-      "location": {
-        "name": "ATELIER Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/atelierkurs-acrylmalen-malen-mit-malte-hagen-2/2026-12-09/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/01/Acrylmalen.png",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "kleidertausch-fuer-frauen-6c7c6569",
-      "title": "Kleidertausch für Frauen",
-      "description": "Du hast Kleidung, Schmuck oder Accessoires im Schrank, die du nicht mehr trägst, die aber viel zu schade zum Wegwerfen sind? Dann mach mit bei unserer Kleidertauschbörse nur für Frauen!\n\nSchenke deinen aussortierten Lieblingsstücken ein neues Zuhause und entdecke selbst tolle neue Schätze. Ganz ohne Geld auszugeben, kannst du deinen Kleiderschrank auffrischen und gleichzeitig etwas für die Nachhaltigkeit tun.\n\nBei uns stehen Nachhaltigkeit, Gemeinschaft und die Freude am Teilen im Mittelpunkt.\n\nEine Spende ist herzlich willkommen! Mit deinem freiwilligen Beitrag unterstützt du unsere Veranstaltung und hilfst dabei, solche Aktionen auch in Zukunft möglich zu machen.\n\nKomm vorbei, bring deine Schrankhüter mit und lass dich überraschen!\n\nWir freuen uns auf dich!",
-      "category": "Nachbarschaft",
-      "categories": [
-        "Nachbarschaft"
-      ],
-      "date": "2026-12-09",
-      "startTime": "18:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/191126_kleidertausch_f%C3%BCr_frauen_webseite.png",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "toni-filmclub-wege-in-die-370f5b1d",
-      "title": "Toni Filmclub: Wege in die Nacht",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-09",
-      "startTime": "18:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wege-in-die-nacht",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "ein-bus-voller-leben-310ee264",
-      "title": "Ein Bus voller Leben",
-      "description": "Andrés (Dani Rovira) ist Musiklehrer in Madrid und träumt noch immer davon, selbst auf der Bühne zu stehen.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-09",
-      "startTime": "18:45",
-      "endTime": "21:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/ein-bus-voller-leben/2026-12-09/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Ein-Bus-voller-Leben_Foto-David-Herranz_copyright.2026_24-Bilder-Film-GmbH.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "heimsuchung-eine-jahrhundertgeschichte-f2e15818",
-      "title": "Heimsuchung - Eine Jahrhundertgeschichte",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-09",
-      "startTime": "19:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/heimsuchung",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "donna-the-show-fa0a3dcc",
-      "title": "Donna The Show",
-      "description": "Entstanden aus dem Drang, etwas Wagemutiges und Experimentelles auf die Bühne zu bringen, lässt Donna The Show das Revue-Theater des 20. Jahrhundert in einer ungefilterten, sinnlichen und experimentierfreudigen Form neu aufleben.",
-      "category": "Theater",
-      "categories": [
-        "Theater"
-      ],
-      "date": "2026-12-09",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Theater im Delphi",
-        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Theater im Delphi",
-      "url": "https://theater-im-delphi.de/programm/index.php?prod=557",
-      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/DonnaTheShow_Neu_Credit_TheaBarnwell.JPG",
-      "source": "theater-im-delphi",
-      "sources": [
-        "theater-im-delphi"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "la-bola-negra-4e3200d4",
-      "title": "La bola negra",
-      "description": "ES/F 2026 | 155 min | Spielfilm | R: Javier Ambrossi | Javier Calvo | DF + OmU | Drei Leben, drei miteinander verwobene Schicksale, ein gemeinsames Erbe: Die Jahre 1932, 1937 und 2017 umspannend",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-09",
-      "startTime": "20:30",
-      "endTime": "22:30",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/la-bola-negra/2026-12-09/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/La-bola-negra_copyright.Pandora-Filmverleih.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wild-horse-nine-e5349ae6",
-      "title": "Wild Horse Nine",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-09",
-      "startTime": "20:45",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wild-horse-nine",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-9d923f7b",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
@@ -782,6 +92,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-c222eeed",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2026-12-10",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-10/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "offenes-atelier-malen-nach-sound-6b62080c",
       "title": "Offenes Atelier, Malen nach Sound",
       "description": "Dienstag: 11-14 Uhr | Donnerstag: 11-14 Uhr | Durch Sounds ausgelöste seelische Regungen erkennen und visuell auf Papier artikulieren.",
@@ -813,37 +154,6 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-1a4b2668",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-10",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-10/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "lieblingsmenschen-e6a0899e",
       "title": "Lieblingsmenschen",
       "description": "",
@@ -863,7 +173,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -1157,7 +467,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -1309,7 +619,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -1592,6 +902,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-f10f15dd",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2026-12-11",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-11/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kita-sprechstunde-d00e1537",
       "title": "Kita-Sprechstunde",
       "description": "Für alle Menschen mit Fragen und Sorgen rund um Kita, Eingewöhnung und Einschulung\n\nMit Anmeldung\n\nIhr habt Sorgen oder Unsicherheiten rund um das Thema …",
@@ -1622,37 +963,6 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-02675349",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-11",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-11/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "lieblingsmenschen-a91397c1",
       "title": "Lieblingsmenschen",
       "description": "",
@@ -1672,7 +982,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -1848,7 +1158,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -1970,7 +1280,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -2183,7 +1493,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -2194,9 +1504,9 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-725e4e83",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "id": "kalimba-rambazimba-4755549c",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
       "category": "Kunst",
       "categories": [
         "Kunst"
@@ -2213,7 +1523,7 @@
         "amount": null
       },
       "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-12/",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-12/",
       "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
       "source": "brotfabrik",
       "sources": [
@@ -2278,37 +1588,6 @@
       "source": "kino-toni",
       "sources": [
         "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "elvis-club-berlin-e-v-f3575ded",
-      "title": "Elvis Club Berlin e.V.",
-      "description": "Weihnachtsfeier - Der Club und seine Mitglieder setzen sich dafür ein, dass Elvis Presley – seine Musik und Filme – nicht in Vergessenheit geraten. Monatliche Clubtreffen, Vorstellung und Austausch von verschiedenen Neuerscheinungen, Büchern, DVD’s u. a.\n\nInformation: www.elvisclubberlin.de",
-      "category": "Nachbarschaft",
-      "categories": [
-        "Nachbarschaft"
-      ],
-      "date": "2026-12-12",
-      "startTime": "14:00",
-      "endTime": "22:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/elvis_pixabay.jpg_6750619c4ccab5.39938145.jpeg",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2458,6 +1737,7 @@
       },
       "organizer": "Brotfabrik Berlin",
       "url": "https://brotfabrik-berlin.de/veranstaltung/das-improvisionaere-weihnachts-mitmach-maerchen/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/improskids.png",
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
@@ -2487,7 +1767,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -2578,7 +1858,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -2760,7 +2040,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -2771,9 +2051,9 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-04f9e9d9",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "id": "kalimba-rambazimba-e5366d8a",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
       "category": "Kunst",
       "categories": [
         "Kunst"
@@ -2790,7 +2070,7 @@
         "amount": null
       },
       "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-13/",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-13/",
       "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
       "source": "brotfabrik",
       "sources": [
@@ -3065,7 +2345,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -3218,7 +2498,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -3473,9 +2753,9 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-de872ade",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "id": "kalimba-rambazimba-3bca2f40",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
       "category": "Kunst",
       "categories": [
         "Kunst"
@@ -3492,7 +2772,7 @@
         "amount": null
       },
       "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-14/",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-14/",
       "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
       "source": "brotfabrik",
       "sources": [
@@ -3611,7 +2891,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -3905,7 +3185,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -4248,6 +3528,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-631e61e7",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2026-12-15",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-15/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "offenes-atelier-malen-nach-sound-9f1636b9",
       "title": "Offenes Atelier, Malen nach Sound",
       "description": "Dienstag: 11-14 Uhr | Donnerstag: 11-14 Uhr | Durch Sounds ausgelöste seelische Regungen erkennen und visuell auf Papier artikulieren.",
@@ -4269,37 +3580,6 @@
       "organizer": "Brotfabrik Berlin",
       "url": "https://brotfabrik-berlin.de/veranstaltung/offenes-atelier-malen-nach-sound-2/2026-12-15/",
       "image": "https://brotfabrik-berlin.de/wp-content/uploads/2025/09/malen-nach-sound.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "soft-opening-0a5cd9f1",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-15",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-15/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
@@ -4539,7 +3819,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -4845,6 +4125,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-c43ee0a7",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2026-12-16",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-16/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "krabbelgruppe-bc5cd9dd",
       "title": "Krabbelgruppe",
       "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren\n\nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
@@ -4875,37 +4186,6 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-43c7b6a0",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-16",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-16/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "lieblingsmenschen-32a73af5",
       "title": "Lieblingsmenschen",
       "description": "",
@@ -4925,7 +4205,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -5052,6 +4332,37 @@
       "cancelled": false
     },
     {
+      "id": "mandala-zeichnen-kreativitaet-und-entspa-26df1376",
+      "title": "Mandala zeichnen – Kreativität und Entspannung",
+      "description": "In diesem Workshop entdecken Jugendliche ab 12 Jahren und Erwachsene die faszinierende Welt des Mandalazeichnens. Schritt für Schritt werden die Grundlagen vermittelt, sodass eigene Mandalas und kreative Muster entstehen können. Dabei sind der Fantasie keine Grenzen gesetzt!\n\nDas Zeichnen bietet nicht nur Raum für Kreativität, sondern auch eine kleine Auszeit vom Alltag. Durch das konzentrierte Gestalten kannst du zur Ruhe kommen, den Moment bewusst wahrnehmen und ganz im Hier und Jetzt sein.\n\nWann: Mittwochs, 16:00–17:30 Uhr\nFür wen: Jugendliche ab 12 Jahren und Erwachsene\nKosten: 10 € pro Person und Termin\nBitte mitbringen: Bleistift, Fineliner, Lineal, Geodreieck (oder Dreieck mit Winkelmesser) und Zirkel.\nAnmeldung unter: k_bode@gmx.de\nKursleitung: Katja Bode",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2026-12-16",
+      "startTime": "16:00",
+      "endTime": "17:30",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 10
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/website_+_nebenan.de_mandala.jpg",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "weihnachtsfeier-fuer-vereinsmitglieder-e-629b2072",
       "title": "Weihnachtsfeier für Vereinsmitglieder, Ehrenamtliche und Kursleitende",
       "description": "Gemeinsam wollen wir das Jahr ausklingen lassen und zusammen einen gemütlichen und feierlichen Nachmittag verbringen.\nKosten: Spende\nAnmeldung: 030.92 79 94 63 oder info@frei-zeit-haus.de",
@@ -5163,7 +4474,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -5478,6 +4789,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-51d11315",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2026-12-17",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-17/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "offenes-atelier-malen-nach-sound-9819b9a7",
       "title": "Offenes Atelier, Malen nach Sound",
       "description": "Dienstag: 11-14 Uhr | Donnerstag: 11-14 Uhr | Durch Sounds ausgelöste seelische Regungen erkennen und visuell auf Papier artikulieren.",
@@ -5499,37 +4841,6 @@
       "organizer": "Brotfabrik Berlin",
       "url": "https://brotfabrik-berlin.de/veranstaltung/offenes-atelier-malen-nach-sound-2/2026-12-17/",
       "image": "https://brotfabrik-berlin.de/wp-content/uploads/2025/09/malen-nach-sound.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "soft-opening-6e13b713",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-17",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-17/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
@@ -6104,6 +5415,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-ac61904e",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2026-12-18",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-18/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kita-sprechstunde-044c0a9c",
       "title": "Kita-Sprechstunde",
       "description": "Für alle Menschen mit Fragen und Sorgen rund um Kita, Eingewöhnung und Einschulung\n\nMit Anmeldung\n\nIhr habt Sorgen oder Unsicherheiten rund um das Thema …",
@@ -6131,68 +5473,6 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "soft-opening-333b0a77",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-18",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-18/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "blutspende-des-drk-6259b034",
-      "title": "Blutspende des DRK",
-      "description": "Blutspendeaktion des DRK-Blutspendedienstes.\nAnmeldung: www.drk-blutspende.de",
-      "category": "Blutspende",
-      "categories": [
-        "Nachbarschaft"
-      ],
-      "date": "2026-12-18",
-      "startTime": "13:30",
-      "endTime": "18:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/drk._667d2ed8884ae7.88525127.png",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -6498,9 +5778,9 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-f96498ba",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "id": "kalimba-rambazimba-27486c69",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
       "category": "Kunst",
       "categories": [
         "Kunst"
@@ -6517,7 +5797,7 @@
         "amount": null
       },
       "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-19/",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-19/",
       "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
       "source": "brotfabrik",
       "sources": [
@@ -6806,9 +6086,9 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-763241fc",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "id": "kalimba-rambazimba-bb8261b6",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
       "category": "Kunst",
       "categories": [
         "Kunst"
@@ -6825,7 +6105,7 @@
         "amount": null
       },
       "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-20/",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-20/",
       "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
       "source": "brotfabrik",
       "sources": [
@@ -7141,9 +6421,9 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-0203ad91",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "id": "kalimba-rambazimba-3b592765",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
       "category": "Kunst",
       "categories": [
         "Kunst"
@@ -7160,7 +6440,7 @@
         "amount": null
       },
       "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-21/",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-21/",
       "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
       "source": "brotfabrik",
       "sources": [
@@ -7613,9 +6893,9 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-659f61e4",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "id": "kalimba-rambazimba-e98e5c32",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
       "category": "Kunst",
       "categories": [
         "Kunst"
@@ -7632,7 +6912,7 @@
         "amount": null
       },
       "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-22/",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-22/",
       "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
       "source": "brotfabrik",
       "sources": [
@@ -7879,6 +7159,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-94a5a94a",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2026-12-23",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-23/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "krabbelgruppe-1d7a11e3",
       "title": "Krabbelgruppe",
       "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren\n\nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
@@ -7906,37 +7217,6 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "soft-opening-b81b9bcc",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-23",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-23/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -8206,37 +7486,6 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "soft-opening-fa7bb6d9",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-24",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-24/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -8541,37 +7790,6 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-0d25405f",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-25",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-25/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "das-land-in-dem-ich-4f415fa5",
       "title": "Das Land, in dem ich geboren bin",
       "description": "D 2001 | 77 min | Dokumentarfilm | R: Marc Becker | Hansi Breier | OmU | Ein Film über Rumänien, über den Osten und den Westen, über Gott und die Welt, über zwei Mönche und vier Rumänen.",
@@ -8756,9 +7974,9 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-60bd3ada",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "id": "kalimba-rambazimba-d22b29e9",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
       "category": "Kunst",
       "categories": [
         "Kunst"
@@ -8775,7 +7993,7 @@
         "amount": null
       },
       "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-26/",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-26/",
       "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
       "source": "brotfabrik",
       "sources": [
@@ -8971,9 +8189,9 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-d0393dae",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "id": "kalimba-rambazimba-f76a209e",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
       "category": "Kunst",
       "categories": [
         "Kunst"
@@ -8990,7 +8208,7 @@
         "amount": null
       },
       "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-27/",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-27/",
       "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
       "source": "brotfabrik",
       "sources": [
@@ -9247,9 +8465,9 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-74c92d4e",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "id": "kalimba-rambazimba-31a3a5c9",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
       "category": "Kunst",
       "categories": [
         "Kunst"
@@ -9266,7 +8484,7 @@
         "amount": null
       },
       "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-28/",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-28/",
       "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
       "source": "brotfabrik",
       "sources": [
@@ -9662,9 +8880,9 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-77fcdbe7",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "id": "kalimba-rambazimba-566f9634",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
       "category": "Kunst",
       "categories": [
         "Kunst"
@@ -9681,7 +8899,7 @@
         "amount": null
       },
       "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-29/",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-29/",
       "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
       "source": "brotfabrik",
       "sources": [
@@ -9959,6 +9177,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-3e0183e3",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2026-12-30",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-30/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "krabbelgruppe-baf688d4",
       "title": "Krabbelgruppe",
       "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren\n\nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
@@ -9986,37 +9235,6 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "soft-opening-be875158",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-30",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-30/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -10325,9 +9543,9 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-d1f6c3a7",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "id": "kalimba-rambazimba-5eda8c1a",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
       "category": "Kunst",
       "categories": [
         "Kunst"
@@ -10344,7 +9562,7 @@
         "amount": null
       },
       "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2026-12-31/",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-31/",
       "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
       "source": "brotfabrik",
       "sources": [
@@ -10782,6 +10000,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-ba65feb2",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2027-01-01",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-01/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kita-sprechstunde-ce3b1608",
       "title": "Kita-Sprechstunde",
       "description": "Für alle Menschen mit Fragen und Sorgen rund um Kita, Eingewöhnung und Einschulung\n\nMit Anmeldung\n\nIhr habt Sorgen oder Unsicherheiten rund um das Thema …",
@@ -10809,37 +10058,6 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "soft-opening-570ea2da",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2027-01-01",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2027-01-01/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -10903,9 +10121,9 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-57cb94a4",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "id": "kalimba-rambazimba-9bdeae85",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
       "category": "Kunst",
       "categories": [
         "Kunst"
@@ -10922,7 +10140,7 @@
         "amount": null
       },
       "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2027-01-02/",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-02/",
       "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
       "source": "brotfabrik",
       "sources": [
@@ -11025,9 +10243,9 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-d761a653",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "id": "kalimba-rambazimba-37387281",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
       "category": "Kunst",
       "categories": [
         "Kunst"
@@ -11044,7 +10262,7 @@
         "amount": null
       },
       "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2027-01-03/",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-03/",
       "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
       "source": "brotfabrik",
       "sources": [
@@ -11238,9 +10456,9 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-31b0000f",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "id": "kalimba-rambazimba-8426fc5e",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
       "category": "Kunst",
       "categories": [
         "Kunst"
@@ -11257,7 +10475,7 @@
         "amount": null
       },
       "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2027-01-04/",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-04/",
       "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
       "source": "brotfabrik",
       "sources": [
@@ -11622,9 +10840,9 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-dc77c3bc",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "id": "kalimba-rambazimba-60d04daf",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
       "category": "Kunst",
       "categories": [
         "Kunst"
@@ -11641,7 +10859,7 @@
         "amount": null
       },
       "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2027-01-05/",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-05/",
       "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
       "source": "brotfabrik",
       "sources": [
@@ -11883,6 +11101,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-87658100",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2027-01-06",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-06/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "krabbelgruppe-58ebe86b",
       "title": "Krabbelgruppe",
       "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren\n\nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
@@ -11910,37 +11159,6 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "soft-opening-3bb02744",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2027-01-06",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2027-01-06/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -12151,9 +11369,9 @@
       "cancelled": false
     },
     {
-      "id": "soft-opening-1ae04ed3",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
+      "id": "kalimba-rambazimba-ce6cf573",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
       "category": "Kunst",
       "categories": [
         "Kunst"
@@ -12170,7 +11388,7 @@
         "amount": null
       },
       "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2027-01-07/",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-07/",
       "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
       "source": "brotfabrik",
       "sources": [
@@ -12360,6 +11578,36 @@
       "cancelled": false
     },
     {
+      "id": "groundcontrol-to-major-tom-neujahreskonz-0640f9b4",
+      "title": "Groundcontrol to Major Tom // Neujahreskonzert der Band Komponistenviertel",
+      "description": "Zum ersten Mal spielt die Band, die tatsächlich dort gegründet wurde, wo Gounod, Bizet und Schönberg in Weißensee zuhause sind, in der Brotfabrik an der Weißenseer Spitze",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-01-07",
+      "startTime": "20:00",
+      "endTime": "22:00",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 18
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/groundcontrol-to-major-tom-neujahreskonzert-der-band-komponistenviertel/",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-58e674ab",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
       "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
@@ -12479,6 +11727,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-50df5bb2",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2027-01-08",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-08/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kita-sprechstunde-62211434",
       "title": "Kita-Sprechstunde",
       "description": "Für alle Menschen mit Fragen und Sorgen rund um Kita, Eingewöhnung und Einschulung\n\nMit Anmeldung\n\nIhr habt Sorgen oder Unsicherheiten rund um das Thema …",
@@ -12506,37 +11785,6 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "soft-opening-ee06eef1",
-      "title": "SOFT OPENING",
-      "description": "3.12.26 | 14 – 20 Uhr\nGeräusche. Töne. Klänge. Malerei | Inklusives Soundprojekt der BrotfabrikGalerie 2024 – 2026 | Abschlusspräsentation | 3. Dezember 2026 – 10. Januar 2027",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2027-01-08",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/soft-opening/2027-01-08/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -12570,6 +11818,67 @@
       "cancelled": false
     },
     {
+      "id": "elvis-club-berlin-e-v-7da22547",
+      "title": "Elvis Club Berlin e.V.",
+      "description": "Der Club und seine Mitglieder setzen sich dafür ein, dass Elvis Presley – seine Musik und Filme – nicht in Vergessenheit geraten. Monatliche Clubtreffen, Vorstellung und Austausch von verschiedenen Neuerscheinungen, Büchern, DVD’s u. a. Gäste sind bei freiem Eintritt willkommen. Im Saal (OG).\n\nInformation: www.elvisclubberlin.de",
+      "category": "Nachbarschaft",
+      "categories": [
+        "Nachbarschaft"
+      ],
+      "date": "2027-01-08",
+      "startTime": "17:00",
+      "endTime": "22:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/elvis_pixabay.jpg_6750619c4ccab5.39938145.jpeg",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "anna-margolina-trio-praesentiert-vom-071ca65c",
+      "title": "ANNA MARGOLINA TRIO präsentiert vom Jazz am Helmholzplatz",
+      "description": "Anna Margolina – vocalsArseny Rykov – pianoPaul Kleber – bassDas Ensemble um Sängerin Anna Margolina bringt die Ästhetik des Great American Songbook mit Eigenkompositionen ihres neuen Albums „Song Of A Girl“ zusammen",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-01-08",
+      "startTime": "20:00",
+      "endTime": "22:00",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 12
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/anna-margolina-trio-praesentiert-vom-jazz-am-helmholzplatz/",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-8c4e5c34",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
       "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.",
@@ -12600,6 +11909,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-dc90608a",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2027-01-09",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-09/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "savoy-satellites-all-stars-feat-25da683e",
       "title": "SAVOY SATELLITES – All Stars feat. Emil Wahlgren",
       "description": "Eskapismus für Feinschmecker: Auf der Bühne stehen die All Stars, sieben Musiker, die gemeinsam mit dem Sänger Emil Wahlgren die Musik von Count Basie, Fats Waller und anderen zum Leben erwecken. Mit Tanzeinführung von Swing Patrol Berlin und DJ Sets mit DJ VibeKey",
@@ -12624,6 +11964,67 @@
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "gazelle-417ce9fd",
+      "title": "Gazelle",
+      "description": "USA 2025 | 100 min | Spielfilm | R: Nadir Sarıbacak, Samy Pioneer | OmU | Der türkische Musiklehrer Yakup hat in New York Asyl beantragt – getrennt von seiner Frau und seiner kleinen Tochter, die in der Heimat unter Beobachtung stehen.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-09",
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/gazelle/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Gazelle_copyright.Roaring-Cat-Films.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "trio-san-tropez-praesentiert-von-b74527ab",
+      "title": "TRIO SAN TROPEZ präsentiert von Jazz am Helmholzplatz",
+      "description": "Julia Czerniawska – violin | Almut Schlichting – bariton sax | Sven Hinse – bass | Das Trio Saint Tropez taucht tief in die Welt des französischen Jazz \u0026 Swing ein – von Django Reinhardt\nbis Boris Vian.",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-01-09",
+      "startTime": "20:00",
+      "endTime": "22:00",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 12
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/trio-san-tropez-praesentiert-von-jazz-am-helmholzplatz/",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -13131,7 +12532,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -13741,6 +13142,37 @@
       "cancelled": false
     },
     {
+      "id": "blutspende-des-drk-7ab850d8",
+      "title": "Blutspende des DRK",
+      "description": "Blutspendeaktion des DRK-Blutspendedienstes.\nAnmeldung: www.drk-blutspende.de",
+      "category": "Blutspende",
+      "categories": [
+        "Nachbarschaft"
+      ],
+      "date": "2027-01-22",
+      "startTime": "14:00",
+      "endTime": "18:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/drk._667d2ed8884ae7.88525127.png",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-2c18e9b4",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
       "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.",
@@ -13886,6 +13318,37 @@
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "tanztee-fuer-alle-bb4756e6",
+      "title": "Tanztee für alle",
+      "description": "Tanz und Unterhaltung bei Kaffee, Kuchen und Live-Musik.\nAnsprechpartnerin: Petra Mollnow\nKostenbeteiligung: 7€ / 6€ zzgl. Kaffee und Kuchen\nAnmeldung: 030.92 79 94 63 (Büro)",
+      "category": "Tanz",
+      "categories": [
+        "Tanz"
+      ],
+      "date": "2027-01-24",
+      "startTime": "16:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/tanztee.jpg_657b2a73ac60d3.56919573.jpeg",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -14199,6 +13662,36 @@
       "cancelled": false
     },
     {
+      "id": "toni-filmclub-erinnern-an-herrmann-a17a4ebd",
+      "title": "Toni Filmclub: Erinnern an Herrmann Zschoche - Bürgschaft für ein Jahr",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-27",
+      "startTime": "18:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/programm/",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-ac70a078",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
       "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
@@ -14226,6 +13719,37 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "mit-der-freizeithaus-wandergruppe-unterw-77a70d5f",
+      "title": "Mit der FreiZeitHaus-Wandergruppe unterwegs!",
+      "description": "S Lichtenrade nach Großziethen Etappe 22\n\nTreffpunkt:\n9:20 Uhr S Gesundbrunnen\n10:00 Uhr S Lichtenrade\n\nWir treffen uns um 10 Uhr am S-Bahnhof Lichtenrade und wandern von dort gemeinsam Richtung Großziethen. Die Strecke ist etwa 5,3 km lang.\n\nBitte denkt an festes Schuhwerk und bei Bedarf an eine kleine Rucksackverpflegung. Am Ziel gibt es die Möglichkeit, beim Bäcker, im Netto oder in Rudow in einem Restaurant den Ausflug gemeinsam ausklingen zu lassen.\n\nAnmeldung bei Volkmar Borkow unter Tel. 0172 429 14 14",
+      "category": "Nachbarschaft",
+      "categories": [
+        "Nachbarschaft"
+      ],
+      "date": "2027-01-28",
+      "startTime": "10:00",
+      "endTime": "",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/261022_freizeithauswandergruppe._6acdd11f173b95.25747661.png",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -14307,6 +13831,37 @@
       "source": "inbox",
       "sources": [
         "inbox"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "quizabend-im-stadtteilzentrum-4facea27",
+      "title": "Quizabend im Stadtteilzentrum",
+      "description": "Sie sind voller nützlicher oder auch weniger nützlicher Informationen und haben Spaß daran? Wir auch! Kommen Sie und genießen das Rennen um das passende Wissen. Teams von 3 bis 6 Personen können sich im freundlichen Wettbewerb mit anderen messen. Sie können als ganzes Team oder als Einzelperson teilnehmen und sich mit anderen zusammenschließen. Der Spaß und die Schnelligkeit zählen!\nAnmeldung: Honeck21@gmail.com\nKosten: 3 € /Termin",
+      "category": "Spielen",
+      "categories": [
+        "Spielen"
+      ],
+      "date": "2027-01-29",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 3
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/quiz-abend-pixabay.png",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -14882,6 +14437,114 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "kinderbauernhof-knirpsenfarm-geoeffnet-da7283d5",
+      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
+      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
+      "category": "Natur",
+      "categories": [
+        "Natur"
+      ],
+      "date": "2027-02-08",
+      "startTime": "09:00",
+      "endTime": "16:30",
+      "location": {
+        "name": "Kinderbauernhof Knirpsenfarm",
+        "address": "Malchower Chaussee 2, 13051 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Malchower Grashüpfer e.V.",
+      "url": "https://knirpsenfarm-berlin.de/",
+      "source": "inbox",
+      "sources": [
+        "inbox"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "digital-zebra-2912157a",
+      "title": "Digital-Zebra",
+      "description": "Probleme mit dem Smartphone, dem Internet oder mit digitalen Formularen?\nDann kommen Sie zum Digital-Zebra!\nIch unterstütze Sie ohne Voranmeldung und kostenfrei.\n\nMeine Servicezeiten in der Wolfdietrich-Schnurre-Bibliothek:\n\n*jeden Donnerstag* von 13.00 - 16.00 Uhr\n*jeden 2. und 4. Montag* von 13.00 - 16.00 Uhr\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=294835",
+      "category": "",
+      "date": "2027-02-08",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "location": {
+        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtbibliothek Pankow",
+      "url": "https://weissens.ee/#digital-zebra-2912157a",
+      "source": "wolfdietrich-schnurre-bibliothek",
+      "sources": [
+        "wolfdietrich-schnurre-bibliothek"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "coding-co-1f76e9d2",
+      "title": "Coding \u0026 Co.",
+      "description": "MINT-Workshops in der Bibliothek für Kinder - die Altersempfehlung richtet sich je nach Thema\n\n*Bitte meldet euch an*unter (030) 90295 3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow. berlin.de\n\nDie nächsten Termine:\n\n*14.12. BlueBots*\nab 6 Jahre\n*21.12. Osmo*\nab 6 Jahre\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=270247",
+      "category": "",
+      "date": "2027-02-08",
+      "startTime": "16:00",
+      "endTime": "",
+      "location": {
+        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtbibliothek Pankow",
+      "url": "https://weissens.ee/#coding-co-1f76e9d2",
+      "source": "wolfdietrich-schnurre-bibliothek",
+      "sources": [
+        "wolfdietrich-schnurre-bibliothek"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kamishibai-erzaehltheater-9da34940",
+      "title": "Kamishibai Erzähltheater",
+      "description": "Immer montags (außer in den Sommerferien) um 16:30 in der Kinderbibliothek am Podest\nWir haben viele spannende und lustige Geschichten für neugierige Kinder parat - abwechselnd auf Deutsch (jeden 1. und 3. Montag des Monats) und *auch mehrsprachig* (jeden 2. und 4. Montag des Monats)\n\nEine Anmeldung ist nicht nötig, kommt einfach vorbei - wir freuen uns auf euch!\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=241924",
+      "category": "",
+      "date": "2027-02-08",
+      "startTime": "16:30",
+      "endTime": "",
+      "location": {
+        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtbibliothek Pankow",
+      "url": "https://weissens.ee/#kamishibai-erzaehltheater-9da34940",
+      "source": "wolfdietrich-schnurre-bibliothek",
+      "sources": [
+        "wolfdietrich-schnurre-bibliothek"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
