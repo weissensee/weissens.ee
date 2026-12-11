@@ -1,517 +1,6 @@
 {
-  "generatedAt": "2026-12-10T21:54:03.681299385Z",
+  "generatedAt": "2026-12-11T13:25:52.167577154Z",
   "events": [
-    {
-      "id": "kinderbauernhof-knirpsenfarm-geoeffnet-9d923f7b",
-      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
-      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
-      "category": "Natur",
-      "categories": [
-        "Natur"
-      ],
-      "date": "2026-12-10",
-      "startTime": "09:00",
-      "endTime": "16:30",
-      "location": {
-        "name": "Kinderbauernhof Knirpsenfarm",
-        "address": "Malchower Chaussee 2, 13051 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Malchower Grashüpfer e.V.",
-      "url": "https://knirpsenfarm-berlin.de/",
-      "source": "inbox",
-      "sources": [
-        "inbox"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "baby-cafe-c298e39a",
-      "title": "Baby-Café",
-      "description": "Für Menschen mit Babys in allen Familienkonstellationen\n\nOhne Anmeldung\n\nDas Babycafé ist ein offenes Austauschformat für frisch gewordene oder werdende Eltern. Hier …",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-10",
-      "startTime": "10:00",
-      "endTime": "11:30",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Café, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/baby-cafe/?wcs_timestamp=1796896800",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "singen-mit-kleinkind-1af77f8e",
-      "title": "Singen mit Kleinkind",
-      "description": "Für Erwachsene mit Kleinkindern von 1-2 Jahren\n\nWir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Es gibt klingendes Spielzeug und Percussion-Instrumente. Noten und Texte sind vorhanden, bringt aber gerne eure Liedideen mit.\n\n\u003c!-- /...",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-10",
-      "startTime": "10:00",
-      "endTime": "10:30",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/singen-klingen-2-2/?wcs_timestamp=1796896830",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "kalimba-rambazimba-c222eeed",
-      "title": "KALIMBA RAMBAZIMBA!",
-      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-10",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-10/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "offenes-atelier-malen-nach-sound-6b62080c",
-      "title": "Offenes Atelier, Malen nach Sound",
-      "description": "Dienstag: 11-14 Uhr | Donnerstag: 11-14 Uhr | Durch Sounds ausgelöste seelische Regungen erkennen und visuell auf Papier artikulieren.",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-10",
-      "startTime": "11:00",
-      "endTime": "14:00",
-      "location": {
-        "name": "ATELIER Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/offenes-atelier-malen-nach-sound-2/2026-12-10/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2025/09/malen-nach-sound.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "digital-zebra-c271545e",
-      "title": "Digital-Zebra",
-      "description": "Probleme mit dem Smartphone, dem Internet oder mit digitalen Formularen?\nDann kommen Sie zum Digital-Zebra!\nIch unterstütze Sie ohne Voranmeldung und kostenfrei.\n\nMeine Servicezeiten in der Wolfdietrich-Schnurre-Bibliothek:\n\n*jeden Donnerstag* von 13.00 - 16.00 Uhr\n*jeden 2. und 4. Montag* von 13.00 - 16.00 Uhr\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=294835",
-      "category": "",
-      "date": "2026-12-10",
-      "startTime": "13:00",
-      "endTime": "16:00",
-      "location": {
-        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtbibliothek Pankow",
-      "url": "https://weissens.ee/#digital-zebra-c271545e",
-      "source": "wolfdietrich-schnurre-bibliothek",
-      "sources": [
-        "wolfdietrich-schnurre-bibliothek"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "initiative-faires-pankow-73b7ad7b",
-      "title": "Initiative Faires.Pankow",
-      "description": "Der Faire.Donnerstag ist ein neues wöchentliches Nachbarschaftsprojekt im Stadtteilzentrum Weißensee, das ökologische Nachhaltigkeit, soziale Teilhabe und gemeinschaftliches Handeln verbindet.\nImmer donnerstags wird das Haus zum Treffpunkt für alle, die teilen, helfen, tauschen oder einfach beisammen sein möchten.\n\nDas Herzstück ist das Fair.Café – immer von 14 bis 17 Uhr . Hier gibt es kostenlosen Kaffee, gerettete Lebensmittel, nette Gespräche und Raum für neue Ideen – ganz ohne Konsumzwang und Kostendruck, getragen vom Engagement Nachbarschaftsinitiative Faires.Pankow. Bringt gerne (Stoff)-Tüten, Dosen und andere lebensmittelsichere Behälter mit, um die geretteten Lebensmittel sicher zu transportieren. Achtung: Die geretteten Lebensmittel sind möglicherweise schon vor dem Ende der Veranstaltung vergriffen, je nach Menge und Rückfrage. Beginn der Ausgabe ist um 14 Uhr.\n\nIm Anschluss an das Fair.Café finden wechselnde Workshops, Aktionen und Veranstaltungen rund um Nachhaltigkeit, Reparatur, Upcycling oder Nachbarschaftsprojekte statt. Hier können sich alle einbringen, mitmachen oder selbst etwas auf die Beine stellen. Wie mitmachen? Komm vorbei – mit deiner Idee! Ob beim …",
-      "category": "Beratung",
-      "categories": [
-        "Nachbarschaft"
-      ],
-      "date": "2026-12-10",
-      "startTime": "14:00",
-      "endTime": "17:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/faircafe%CC%81.png",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "aus-der-tonne-76b5d75a",
-      "title": "Aus der Tonne",
-      "description": "Ein Upcycling- und Kreativangebot für Kinder ab 4 Jahren und Bezugspersonen\n\nOhne Anmeldung\n\nHolt euren Müll, Rammsch und Schrott aus der Tonne! Gemeinsam machen wir …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-10",
-      "startTime": "16:00",
-      "endTime": "17:30",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Kreativwerkstatt (Untergeschoss), Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/sprechstunde-familienrecht/?wcs_timestamp=1796918400",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "kartenspiel-kanasta-d1745a8d",
-      "title": "Kartenspiel Kanasta",
-      "description": "Lust auf eine gemütliche Runde Kanasta?\nDann seid ihr herzlich eingeladen, mit uns Karten zu spielen! Freut euch auf spannende Spielrunden, nette Gespräche und gesellige Stunden in angenehmer Atmosphäre.\nJeden 2. Donnerstag im Monat\nUm 16:00 Uhr\nWir freuen uns auf euch!\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=297269",
-      "category": "",
-      "date": "2026-12-10",
-      "startTime": "16:00",
-      "endTime": "",
-      "location": {
-        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtbibliothek Pankow",
-      "url": "https://weissens.ee/#kartenspiel-kanasta-d1745a8d",
-      "source": "wolfdietrich-schnurre-bibliothek",
-      "sources": [
-        "wolfdietrich-schnurre-bibliothek"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "offene-beratung-782e131e",
-      "title": "Offene Beratung",
-      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-10",
-      "startTime": "16:00",
-      "endTime": "17:00",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/offene-beratung/?wcs_timestamp=1796918400",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "im-umkreis-des-paradieses-9ad56c43",
-      "title": "Im Umkreis des Paradieses",
-      "description": "D 2026 | 121 min | Dokumentarfilm | R: Yulia Lokshina | OmU | »Im Umkreis des Paradieses« kreist um eine Siedlung europäischer Aussteiger in einer der ärmsten Gegenden Paraguays.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-10",
-      "startTime": "17:00",
-      "endTime": "19:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/im-umkreis-des-paradieses/2026-12-10/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Im-Umkreis-des-Paradieses_copyright.Across-Nations.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "schwangerengruppe-4f6a4fc8",
-      "title": "Schwangerengruppe",
-      "description": "Austausch und Impulse für alle schwangere Menschen\n\nMit Anmeldung\n\nKostenfrei\n\nDie Schwangerengruppe bietet …",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-10",
-      "startTime": "18:00",
-      "endTime": "19:00",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/schwangerengruppe/?wcs_timestamp=1796925600",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": true
-    },
-    {
-      "id": "morgen-vor-langer-zeit-91bff3fb",
-      "title": "Morgen vor langer Zeit",
-      "description": "D 2026 | 91 min | Spielfilm | R: Luise Donschen | Während der deutschen Wiedervereinigung 1990 verliert die 50-jährige Patty erst ihren Job und dann ihre Freundin Jelena.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-10",
-      "startTime": "19:15",
-      "endTime": "21:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/morgen-vor-langer-zeit/2026-12-10/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Morgen-vor-langer-Zeit_copyright.Grandfilm.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "jake-xerxes-fussell-704e9cab",
-      "title": "Jake Xerxes Fussell",
-      "description": "Jake Xerxes Fussell hat sich als begeisterter Zuhörer und nachdenklicher Interpret einer Vielzahl sogenannter Folksongs etabliert, die er liebevoll aus seinem persönlichen Fundus an Lieblingsstücken zusammenstellt.",
-      "category": "Theater",
-      "categories": [
-        "Theater"
-      ],
-      "date": "2026-12-10",
-      "startTime": "19:30",
-      "endTime": "",
-      "location": {
-        "name": "Theater im Delphi",
-        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Theater im Delphi",
-      "url": "https://theater-im-delphi.de/programm/index.php?prod=519",
-      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/JXF_Berlin_4x5.jpg",
-      "source": "theater-im-delphi",
-      "sources": [
-        "theater-im-delphi"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "originalausgabe-10-die-lesereihe-der-5eecbd02",
-      "title": "Originalausgabe #10 – Die Lesereihe der Autorenschule Schreibhain: Winterausgabe",
-      "description": "Zum nunmehr zehnten Mal lädt die Berliner Autorenschule Schreibhain zur »Originalausgabe« in die Brotfabrik ein.",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-10",
-      "startTime": "19:30",
-      "endTime": "21:30",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 8
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/originalausgabe-10-die-lesereihe-der-autorenschule-schreibhain-winterausgabe/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Originalausgabe10.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "lea-streisand-trifft-andreas-dresen-63830e7a",
-      "title": "Lea Streisand trifft Andreas Dresen",
-      "description": "Diesmal begrüßt die Radioeins-Kolumnistin und Autorin Lea Streisand einen der bekanntesten deutschen Filmregisseure: Andreas Dresen.",
-      "category": "Theater",
-      "categories": [
-        "Theater"
-      ],
-      "date": "2026-12-10",
-      "startTime": "20:00",
-      "endTime": "22:00",
-      "location": {
-        "name": "BÜHNE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 12
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/lea-streisand-trifft-andreas-dresen/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Leastreisand.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "schoene-seelen-b6d3e8ba",
-      "title": "Schöne Seelen",
-      "description": "Sommer 1996. Der ewig jugendliche Tagelöhner Freddy, hangelt sich von einem Gelegenheitsjob zum nächsten.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-10",
-      "startTime": "21:00",
-      "endTime": "23:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/schoene-seelen-2/2026-12-10/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Schoene-Seelen_copyright.Camino-Filmverleih.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-362ccae4",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
@@ -720,66 +209,6 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "lieblingsmenschen-a91397c1",
-      "title": "Lieblingsmenschen",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-11",
-      "startTime": "12:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/lieblingsmenschen",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-2d94fc48",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-11",
-      "startTime": "13:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -1955,37 +1384,6 @@
       "source": "kino-toni",
       "sources": [
         "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "sozialer-troedelmarkt-a4cba44d",
-      "title": "Sozialer Trödelmarkt",
-      "description": "Besuchen Sie den Trödelmarkt des Bildungsvereins und unterstützen Sie Menschen mit Fluchtgeschichte. Bei schönem Wetter findet der Markt im Garten statt, bei Regen im Haus.\nK osten: 5 € zzgl. 5 € aus dem Verkaufserlös\nVeranstalter: Bildungsverein am Kreuzpfuhl e.V.\nAnmeldung/Infos: info@bv-kreuzpfuhl.de",
-      "category": "Markt",
-      "categories": [
-        "Markt"
-      ],
-      "date": "2026-12-13",
-      "startTime": "15:00",
-      "endTime": "18:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 5
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/festeimstz._66e1505133ea74.47490236.png",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4637,6 +4035,37 @@
       "cancelled": false
     },
     {
+      "id": "initiative-faires-pankow-4da9548e",
+      "title": "Initiative Faires.Pankow",
+      "description": "Der Faire.Donnerstag ist ein neues wöchentliches Nachbarschaftsprojekt im Stadtteilzentrum Weißensee, das ökologische Nachhaltigkeit, soziale Teilhabe und gemeinschaftliches Handeln verbindet.\nImmer donnerstags wird das Haus zum Treffpunkt für alle, die teilen, helfen, tauschen oder einfach beisammen sein möchten.\n\nDas Herzstück ist das Fair.Café – immer von 14 bis 17 Uhr . Hier gibt es kostenlosen Kaffee, gerettete Lebensmittel, nette Gespräche und Raum für neue Ideen – ganz ohne Konsumzwang und Kostendruck, getragen vom Engagement Nachbarschaftsinitiative Faires.Pankow. Bringt gerne (Stoff)-Tüten, Dosen und andere lebensmittelsichere Behälter mit, um die geretteten Lebensmittel sicher zu transportieren. Achtung: Die geretteten Lebensmittel sind möglicherweise schon vor dem Ende der Veranstaltung vergriffen, je nach Menge und Rückfrage. Beginn der Ausgabe ist um 14 Uhr.\n\nIm Anschluss an das Fair.Café finden wechselnde Workshops, Aktionen und Veranstaltungen rund um Nachhaltigkeit, Reparatur, Upcycling oder Nachbarschaftsprojekte statt. Hier können sich alle einbringen, mitmachen oder selbst etwas auf die Beine stellen. Wie mitmachen? Komm vorbei – mit deiner Idee! Ob beim …",
+      "category": "Beratung",
+      "categories": [
+        "Nachbarschaft"
+      ],
+      "date": "2026-12-17",
+      "startTime": "14:00",
+      "endTime": "17:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/faircafe%CC%81.png",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "aus-der-tonne-f942254d",
       "title": "Aus der Tonne",
       "description": "Ein Upcycling- und Kreativangebot für Kinder ab 4 Jahren und Bezugspersonen\n\nOhne Anmeldung\n\nHolt euren Müll, Rammsch und Schrott aus der Tonne! Gemeinsam machen wir …",
@@ -5172,7 +4601,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kalimba-rambazimba-ac61904e",
@@ -11852,6 +11281,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-3c8dacde",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2027-01-10",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-10/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-93782a91",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
       "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
@@ -11927,6 +11387,37 @@
       "source": "wolfdietrich-schnurre-bibliothek",
       "sources": [
         "wolfdietrich-schnurre-bibliothek"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kraeuterwerkstatt-im-stadtteilzentrum-2a573db1",
+      "title": "Kräuterwerkstatt im Stadtteilzentrum",
+      "description": "Die Kräuterpädagogin Claudia Scholz gibt in kleiner Runde ihr Kräuterwissen weiter, z. B. beim Kräuterspaziergang oder bei der Herstellung von Kräuterwasser, Kräutersalz und Reinigungsmittel.\n\nDieses Mal geht es um Winter-Kosmetik: Eine Handcreme und ein Lippenbalsams mit Kräuterextrakten werden hergestellt.\n\nUhrzeit: 16:00-18:00 Uhr im Gartensaal\nKursleiterin: Claudia Scholz, Kräuterpädagogin\nKosten: 15 € einschließlich Material und Snack\nAnmeldung/Kontakt: cla.h.scholz@gmail.com",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-01-11",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 15
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/kr%C3%A4uter_pixabay.jpg_6654518206bdc4.57911534.jpeg",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -13969,6 +13460,37 @@
       "cancelled": false
     },
     {
+      "id": "modenschau-2b957560",
+      "title": "Modenschau",
+      "description": "Die Textilhandlung Uhlig stellt ihrer neuen Kollektion für das Jahr vor.\n\nAnmeldung: keine\nEintritt: 4 Euro (3 Euro)",
+      "category": "Nachbarschaft",
+      "categories": [
+        "Nachbarschaft"
+      ],
+      "date": "2027-02-03",
+      "startTime": "14:30",
+      "endTime": "16:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/modenschau.jpg",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "gemeinsam-stricken-ad307b27",
       "title": "Gemeinsam Stricken",
       "description": "Wir treffen uns in der Bibliothek, um gemeinsam zu Stricken! Das Angebot richtet sich an *alle Altersgruppen*, für Anfänger_innen und Fortgeschrittene.\n\nGerne können eigene Materialien mitgebracht werden, ein Grundstock zum Einstieg ist vorhanden.\n\nWir Stricken in der KreativLounge in der 1. Etage\n\n*Anmeldung erwünscht* unter (030) 90295-3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=253708",
@@ -14282,6 +13804,37 @@
       "cancelled": false
     },
     {
+      "id": "kraeuterwerkstatt-im-stadtteilzentrum-43ca131e",
+      "title": "Kräuterwerkstatt im Stadtteilzentrum",
+      "description": "Die Kräuterpädagogin Claudia Scholz gibt in kleiner Runde ihr Kräuterwissen weiter, z. B. beim Kräuterspaziergang oder bei der Herstellung von Kräuterwasser, Kräutersalz und Reinigungsmittel.\n\nDieses Mal lädt sie zu einem Kiezspaziergang mit Baumbestimmung im Winter um den Weißensee .\n\nTreffpunkt ist am Strandbad bereits 15.15 Uhr.\n\nUhrzeit: 16:00-18:00 Uhr im Gartensaal\nKursleiterin: Claudia Scholz, Kräuterpädagogin\nKosten: 15 € einschließlich Material und Snack\nAnmeldung/Kontakt: cla.h.scholz@gmail.com",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-02-08",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 15
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/kr%C3%A4uter_pixabay.jpg_6654518206bdc4.57911534.jpeg",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kamishibai-erzaehltheater-9da34940",
       "title": "Kamishibai Erzähltheater",
       "description": "Immer montags (außer in den Sommerferien) um 16:30 in der Kinderbibliothek am Podest\nWir haben viele spannende und lustige Geschichten für neugierige Kinder parat - abwechselnd auf Deutsch (jeden 1. und 3. Montag des Monats) und *auch mehrsprachig* (jeden 2. und 4. Montag des Monats)\n\nEine Anmeldung ist nicht nötig, kommt einfach vorbei - wir freuen uns auf euch!\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=241924",
@@ -14298,6 +13851,117 @@
       },
       "organizer": "Stadtbibliothek Pankow",
       "url": "https://weissens.ee/#kamishibai-erzaehltheater-9da34940",
+      "source": "wolfdietrich-schnurre-bibliothek",
+      "sources": [
+        "wolfdietrich-schnurre-bibliothek"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kinderbauernhof-knirpsenfarm-geoeffnet-e66a798c",
+      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
+      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
+      "category": "Natur",
+      "categories": [
+        "Natur"
+      ],
+      "date": "2027-02-09",
+      "startTime": "09:00",
+      "endTime": "16:30",
+      "location": {
+        "name": "Kinderbauernhof Knirpsenfarm",
+        "address": "Malchower Chaussee 2, 13051 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Malchower Grashüpfer e.V.",
+      "url": "https://knirpsenfarm-berlin.de/",
+      "source": "inbox",
+      "sources": [
+        "inbox"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "wochenmarkt-antonplatz-2e6619f3",
+      "title": "Wochenmarkt Antonplatz",
+      "description": "Wochenmarkt auf dem Antonplatz, dienstags und freitags. An Feiertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter bestätigt).",
+      "category": "Markt",
+      "categories": [
+        "Markt"
+      ],
+      "date": "2027-02-09",
+      "startTime": "09:00",
+      "endTime": "18:00",
+      "location": {
+        "name": "Wochenmarkt Antonplatz",
+        "address": "Antonplatz, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "url": "https://www.openstreetmap.org/node/12356318726",
+      "source": "inbox",
+      "sources": [
+        "inbox"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "geschichten-kiste-cfbcf869",
+      "title": "Geschichten-Kiste",
+      "description": "Jeden Dienstag um 15 Uhr öffnen wir unsere Geschichten-Kiste für euch!\nEinfach hinsetzen, lauschen und schöne Illustrationen anschauen.\nWir freuen uns auf euch!\n\nFür Kinder. Keine Anmeldung nötig\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=270517",
+      "category": "",
+      "date": "2027-02-09",
+      "startTime": "15:00",
+      "endTime": "",
+      "location": {
+        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtbibliothek Pankow",
+      "url": "https://weissens.ee/#geschichten-kiste-cfbcf869",
+      "source": "wolfdietrich-schnurre-bibliothek",
+      "sources": [
+        "wolfdietrich-schnurre-bibliothek"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "dialog-in-deutsch-7ca56180",
+      "title": "Dialog in Deutsch",
+      "description": "Wir treffen uns einmal pro Woche eine Stunde *online*, um deutsch zu sprechen. Wir, das sind Teilnehmer_innen aus aller Welt, meist junge Erwachsene, die in Deutschland leben und mehr deutsch sprechen wollen und ein bis zwei Moderator_innen mit Muttersprache Deutsch.\n\nUnsere Gesprächsthemen finden wir spontan während der Stunde, meist Alltagsthemen wie Essen, Reisen, Freizeitaktivitäten, Feiertage etc. Wir wollen ins Sprechen kommen; Ziel ist, dass wir uns verstehen, nicht, dass wir in Grammatik oder Ausdruck perfekt sind.\n\n*Bitte meldet euch an, wenn ihr zum ersten mal mitmachen möchtet:*\nPer Telefon unter (030) 90295-3867 oder per Mail an wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\n*Wir suchen eine zweite Person für die Moderation der Gruppe!*\n\nKannst du gut zuhören und redest gerne mit Leuten? Dann mach mit bei Dialog in Deutsch!\nDu solltest Spaß daran haben, immer wieder mit unterschiedlichen Leuten über Alltagsthemen in einfachen Sätzen zu sprechen und die Gruppe zu moderieren. Du kannst gut zuhören und gehst offen auf die Teilnehmer*innen aus verschiedenen Nationen zu. Dein Ziel ist, sie zum Sprechen zu bringen, du musst nicht selbst viel erzählen.\nKlingt das …",
+      "category": "",
+      "date": "2027-02-09",
+      "startTime": "19:00",
+      "endTime": "",
+      "location": {
+        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtbibliothek Pankow",
+      "url": "https://weissens.ee/#dialog-in-deutsch-7ca56180",
       "source": "wolfdietrich-schnurre-bibliothek",
       "sources": [
         "wolfdietrich-schnurre-bibliothek"
