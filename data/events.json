@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T03:49:58.75930517Z",
+  "generatedAt": "2026-12-13T20:50:33.650563036Z",
   "events": [
     {
       "id": "hansamarkt-troedelmarkt-weissensee-ab7ad6a7",
@@ -62,36 +62,6 @@
       "cancelled": false
     },
     {
-      "id": "lieblingsmenschen-f00752c9",
-      "title": "Lieblingsmenschen",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-13",
-      "startTime": "10:15",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/lieblingsmenschen",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "kalimba-rambazimba-e5366d8a",
       "title": "KALIMBA RAMBAZIMBA!",
       "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
@@ -116,126 +86,6 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-f2ef23fe",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-13",
-      "startTime": "11:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "emil-und-die-detektive-36bd33a0",
-      "title": "Emil und die Detektive",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-13",
-      "startTime": "12:45",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/emil-und-die-detektive-2026",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-ed77b533",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-13",
-      "startTime": "14:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "der-frechste-troll-der-welt-f12609bd",
-      "title": "Der frechste Troll der Welt",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-13",
-      "startTime": "15:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/der-frechste-troll-der-welt",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -336,36 +186,6 @@
       "cancelled": false
     },
     {
-      "id": "lieblingsmenschen-39476fc4",
-      "title": "Lieblingsmenschen",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-13",
-      "startTime": "16:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/lieblingsmenschen",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "morgen-vor-langer-zeit-d157de65",
       "title": "Morgen vor langer Zeit",
       "description": "D 2026 | 91 min | Spielfilm | R: Luise Donschen | Während der deutschen Wiedervereinigung 1990 verliert die 50-jährige Patty erst ihren Job und dann ihre Freundin Jelena.",
@@ -390,36 +210,6 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-9f282d87",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-13",
-      "startTime": "17:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -489,59 +279,30 @@
       "cancelled": false
     },
     {
-      "id": "lieblingsmenschen-733ab98b",
-      "title": "Lieblingsmenschen",
-      "description": "",
-      "category": "Kino",
+      "id": "13-12-26-soliparty-fuer-2ebbc401",
+      "title": "13.12.26 SOLIPARTY FÜR TRIXIEWIZ",
+      "description": "15-20 Uhr, Aula\n\nLeider steht trixiewiz e.V. vor großen Schwierigkeiten, sich nächstes Jahr weiterzufinanzieren. Als queerfeministischer migrantischer Verein sind wir besonders stark von den Kürzungen betroffen. Neben vielen neuen Anträgen, die wir aktuell schreiben, brauchen wir vor allem zeitnah Mittel um zu Überleben. Dazu starten wir eine Crowdfunding-Kampagne – diese beginnt mit dieser Soli-Party. Ihr seid alle herzlich eingeladen, bitte bringt auch so viele FLINTAQ* wie möglich mit!\n\nWir freuen uns, das Jahresende mit euch mit einem Kleidertausch zu feiern und Spenden für trixiewiz e.V. zu sammeln. Wir brauchen dringend eure Unterstützung, um unsere safer spaces zu retten. Tauscht Klamotten, bastelt schmuckt, tanzt mit uns, erlebt eine wundervolle Drag Performance – und vor allem: bringt so viele euerer FLINTAQ* Freund*innen wie möglich mit\n\nDu kannst nicht kommen, möchtest uns aber trotzdem unterstützen?\nhttps://www.trixiewiz.de/safer-spaces-retten-helft-uns-trixiewiz-offen-zu-halten/\n\nWe’re excited to celebrate the end of the year with you on December 13th, from 3–8 pm. As you may have heard, as a queer-feminist migrant organisation, we are among those particularly hard …",
+      "category": "Kultur",
       "categories": [
-        "Kino"
+        "Kultur"
       ],
       "date": "2026-12-13",
-      "startTime": "19:00",
+      "startTime": "20:00",
       "endTime": "",
       "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
+        "name": "KuBiZ Aula",
+        "address": "Bernkasteler Str. 78, 13088 Berlin"
       },
       "price": {
         "free": false,
         "amount": null
       },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/lieblingsmenschen",
-      "source": "kino-toni",
+      "organizer": "KuBiZ Raoul Wallenberg",
+      "url": "https://www.kubiz-wallenberg.de/?p=9299",
+      "image": "https://www.kubiz-wallenberg.de/wp-content/uploads/2026/12/1000091881-722x1024.jpg",
+      "source": "kubiz-wallenberg",
       "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wild-horse-nine-9193c77d",
-      "title": "Wild Horse Nine",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-13",
-      "startTime": "19:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wild-horse-nine",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
+        "kubiz-wallenberg"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
