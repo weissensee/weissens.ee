@@ -1,5 +1,6 @@
 {
-  "generatedAt": "2026-12-14T16:17:43.881638781Z",
+  "format": 1,
+  "generatedAt": "2026-12-14T20:17:50.847882486Z",
   "events": [
     {
       "id": "babysprechstunde-1cfab692",
@@ -430,36 +431,6 @@
       "cancelled": false
     },
     {
-      "id": "wie-verhext-4efd97b7",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-14",
-      "startTime": "17:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "wholetrain-5de3433e",
       "title": "Wholetrain",
       "description": "D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Wholetrain« die Geschichte einer Crew von vier Graffiti-Writern",
@@ -484,66 +455,6 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "heimsuchung-eine-jahrhundertgeschichte-6561b2a8",
-      "title": "Heimsuchung - Eine Jahrhundertgeschichte",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-14",
-      "startTime": "19:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/heimsuchung",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wild-horse-nine-7bb741c3",
-      "title": "Wild Horse Nine",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-14",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wild-horse-nine",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
