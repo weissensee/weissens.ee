@@ -246,8 +246,11 @@
       "description": "Wochenmarkt auf dem Antonplatz.",
       "address": "Antonplatz, 13086 Berlin",
       "lat": 52.54863, "lon": 13.45100,
-      "openingHours": "laut OpenStreetMap Di und Fr 9–18 Uhr (nicht weiter bestätigt)",
-      "match": ["Wochenmarkt Antonplatz"]
+      "openingHours": "Di und Fr 9–18 Uhr, an Feiertagen kein Markt",
+      "match": ["Wochenmarkt Antonplatz"],
+      "origin": {
+        "openingHours": { "name": "OpenStreetMap", "url": "https://www.openstreetmap.org/node/12356318726", "checked": "2026-11-22", "unconfirmed": true }
+      }
     },
     {
       "id": "hansamarkt",
