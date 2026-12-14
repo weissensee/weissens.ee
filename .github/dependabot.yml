@@ -1,13 +1,20 @@
-# Keeps the pinned GitHub Actions up to date (SHA and version comment), as
+# Keeps the pinned GitHub Actions and the openLitfass image up to date, as
 # weekly pull requests. Built into GitHub: no token, no third-party app.
-#
-# cooldown: a new release is proposed only after 7 days, so a compromised
-# release is usually found and pulled before it reaches us.
-#
-# The openLitfass image is not managed here: the instance deliberately
-# follows ghcr.io/schreibtischhelden/openlitfass:latest.
 version: 2
 updates:
+  # The openLitfass image (.github/openlitfass/Dockerfile): version tag and
+  # digest. No cooldown: releases carry the security fixes, and the pull
+  # request is merged by hand after reading the release notes.
+  - package-ecosystem: docker
+    directory: /.github/openlitfass
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: chore
+      include: scope
+
+  # cooldown: a new action release is proposed only after 7 days, so a
+  # compromised release is usually found and pulled before it reaches us.
   - package-ecosystem: github-actions
     directory: /
     schedule:

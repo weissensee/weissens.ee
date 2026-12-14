@@ -10,6 +10,10 @@ name: Update events
 # The image is started with `docker run` on a normal Ubuntu runner rather
 # than as a job container: GitHub's JavaScript actions (checkout) don't run
 # inside Alpine containers.
+#
+# The image never sees a token that can write: the checkout keeps no
+# credentials, .git is hidden from the container, and only the two push
+# steps get the token.
 on:
   schedule:
     - cron: '0 */6 * * *'   # every 6 hours
@@ -23,6 +27,7 @@ on:
       - 'sources/**'
       - 'inbox/**'
       - 'site/**'
+      - '.github/openlitfass/Dockerfile'
       - '.github/workflows/update-events.yml'
 
 permissions:
@@ -34,9 +39,6 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # The openLitfass image. Pin a tag (e.g. :sha-abc1234 or :1.0)
-  # instead of :latest for reproducible runs.
-  IMAGE: ghcr.io/schreibtischhelden/openlitfass:latest
   # weissens.ee nutzt die SEO-Extras (im Kern standardmäßig aus): statische
   # Terminseiten + vorgerenderte Startseite, Sitemap.
   OL_STATIC_PAGES: "true"
@@ -52,8 +54,9 @@ jobs:
     steps:
       # Pinned to a commit SHA: a tag can be moved to other code, and this job
       # can write to the repository. Dependabot updates SHA and comment.
-      # Keeps the token in .git/config on purpose: the commit step pushes.
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 # zizmor: ignore[artipacked]
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       # Keeps the HTTP cache (cache/http) between runs, so unchanged sources
       # can answer 304 Not Modified (https://docs.openlitfass.org/?page=sources#http-cache).
@@ -63,13 +66,25 @@ jobs:
           key: openlitfass-http-cache-${{ github.run_id }}
           restore-keys: openlitfass-http-cache-
 
+      # The image is pinned by version and digest in .github/openlitfass/Dockerfile
+      # (updated by Dependabot). Tagged locally as "openlitfass" for the
+      # steps below.
+      - name: Pull the openLitfass image
+        run: |
+          image=$(sed -n 's/^FROM[[:space:]]*//p' .github/openlitfass/Dockerfile)
+          docker pull "$image"
+          docker tag "$image" openlitfass
+
+      # The tmpfs mount hides .git: the container gets the instance files only.
       - name: Fetch events
-        run: docker run --rm -v "$PWD:/instance" -w /instance --user "$(id -u):$(id -g)" "$IMAGE" fetch .
+        run: docker run --rm -v "$PWD:/instance" --mount type=tmpfs,dst=/instance/.git -w /instance --user "$(id -u):$(id -g)" openlitfass fetch .
 
       - name: Build site
-        run: docker run --rm -v "$PWD:/instance" -w /instance --user "$(id -u):$(id -g)" -e OL_STATIC_PAGES -e OL_SITEMAP_GENERATOR "$IMAGE" build-site -out public .
+        run: docker run --rm -v "$PWD:/instance" --mount type=tmpfs,dst=/instance/.git -w /instance --user "$(id -u):$(id -g)" -e OL_STATIC_PAGES -e OL_SITEMAP_GENERATOR openlitfass build-site -out public .
 
       - name: Commit and push if changed
+        env:
+          TOKEN: ${{ github.token }}
         run: |
           git config user.name "weissens-bot"
           git config user.email "bot@weissens.ee"
@@ -78,15 +93,19 @@ jobs:
             echo "no data changes"
           else
             git commit -m "chore(data): update events data"
-            git push
+            git push "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:refs/heads/${GITHUB_REF_NAME}"
           fi
 
       # The pages branch holds only the built site, as a single commit that
       # is replaced on every run (no history of generated files).
+      # public/ was written by the image: a .git in it (hooks, config) is
+      # removed before git runs there with the token.
       - name: Publish to branch pages
+        env:
+          TOKEN: ${{ github.token }}
         run: |
           cd public
-          rm -f .openlitfass-build
+          rm -rf .git .openlitfass-build
           touch .nojekyll
           echo "$PAGES_DOMAIN" > CNAME
           git init -q -b pages
@@ -94,4 +113,4 @@ jobs:
           git config user.email "bot@weissens.ee"
           git add -A
           git commit -q -m "Site build ${GITHUB_SHA::7} ($(date -u +%Y-%m-%dT%H:%MZ))"
-          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" pages
+          git push -q --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" pages
