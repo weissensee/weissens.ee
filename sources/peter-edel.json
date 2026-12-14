@@ -74,8 +74,8 @@
   "daysAhead": 120,
   "images": true,
   "status": {
-    "lastAttempt": "2026-12-14T12:09:52Z",
+    "lastAttempt": "2026-12-14T16:16:26Z",
     "lastSuccess": "2026-12-06T15:08:05Z",
-    "lastError": "fetch https://www.peteredel.de/events/: unexpected status 404 Not Found"
+    "lastError": "fetch https://www.peteredel.de/events/: Get \"https://www.peteredel.de/events/\": blocked (robots): https://www.peteredel.de/events/: https://www.peteredel.de/robots.txt disallows /events/ for openLitfass"
   }
 }
