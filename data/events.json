@@ -1,497 +1,7 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-14T20:17:50.847882486Z",
+  "generatedAt": "2026-12-15T00:02:17.096835328Z",
   "events": [
-    {
-      "id": "babysprechstunde-1cfab692",
-      "title": "Babysprechstunde",
-      "description": "Für Familien mit Babys und Kleinkindern bis 1,5 Jahre\n\nMit Anmeldung\n\nEuer Baby schreit sehr viel oder schläft sehr wenig?\n\n\u003c!...",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-14",
-      "startTime": "08:00",
-      "endTime": "14:00",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/babysprechstunde/?wcs_timestamp=1797235215",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "kinderbauernhof-knirpsenfarm-geoeffnet-43c7f466",
-      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
-      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
-      "category": "Natur",
-      "categories": [
-        "Natur"
-      ],
-      "date": "2026-12-14",
-      "startTime": "09:00",
-      "endTime": "16:30",
-      "location": {
-        "name": "Kinderbauernhof Knirpsenfarm",
-        "address": "Malchower Chaussee 2, 13051 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Malchower Grashüpfer e.V.",
-      "url": "https://knirpsenfarm-berlin.de/",
-      "source": "inbox",
-      "sources": [
-        "inbox"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "offene-beratung-220ea61d",
-      "title": "Offene Beratung",
-      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-14",
-      "startTime": "09:30",
-      "endTime": "10:30",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/offene-beratung-2/?wcs_timestamp=1797240600",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "indoorspielplatz-0-bis-3-jaehrige-9271b9f1",
-      "title": "Indoorspielplatz (0- bis 3-Jährige)",
-      "description": "Kinder wollen sich bewegen, toben und unter Kindern sein – auch bei schlechtem Wetter oder mal in einem kleinen, geschützten Raum. Unser Indoorspielplatz bietet den Kleinsten die Möglichkeit, sich in geschützter Umgebung auszutoben, zu spielen und neue Freund*innen kennenzulernen. Kommt vorbei und genießt gemeinsam mit euren Kindern eine fröhliche Spielzeit drinnen, warm und wetterunabhängig. Kinderwägen können parkseitig am hinteren Eingang abgestellt und abgeschlossen werden.\nMontag, 10 – 13 Uhr im Bewegungsraum (UG)\nAnmeldung: nicht erforderlich\nKosten: 2 € pro Treffen als Spende erwünscht",
-      "category": "Spielen",
-      "categories": [
-        "Spielen"
-      ],
-      "date": "2026-12-14",
-      "startTime": "10:00",
-      "endTime": "13:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 2
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/winterspielplatz-pexels-goumbik.jpg",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "knusper-knusper-842e41f1",
-      "title": "KNUSPER! KNUSPER!",
-      "description": "Hänsel und Gretel treffen die Weihnachtshexe Befana | Ein winterliches Figurentheater über die Poesie und den Wahnsinn von Weihnachten.",
-      "category": "Theater",
-      "categories": [
-        "Theater"
-      ],
-      "date": "2026-12-14",
-      "startTime": "10:00",
-      "endTime": "12:00",
-      "location": {
-        "name": "BÜHNE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 5
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/knusper-knusper/2026-12-14/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Knusper.png",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "kalimba-rambazimba-3bca2f40",
-      "title": "KALIMBA RAMBAZIMBA!",
-      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-14",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-14/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "mittagstisch-fuer-alle-615fdfec",
-      "title": "Mittagstisch für alle",
-      "description": "Kommen Sie vorbei und genießen Sie eine warme Suppe. Wir laden alle Nachbar*innen zum Mittagstisch ein.\nMontag von 12 - 13.30 Uhr im Saal (OG)\nKostenbeitrag: 1 €, Ermäßigung möglich\nAnmeldung: nicht erforderlich",
-      "category": "Nachbarschaft",
-      "categories": [
-        "Nachbarschaft"
-      ],
-      "date": "2026-12-14",
-      "startTime": "12:00",
-      "endTime": "13:30",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 1
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/mittagstisch.jpg",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "karten-und-brettspiele-fuer-alle-ca215678",
-      "title": "Karten- und Brettspiele für alle",
-      "description": "Wöchentlich findet unser geselliger Spiele-Nachmittag mit Hauscafé im Stadtteilzentrum statt.\nSchauen Sie gerne einfach vorbei, ob allein oder mit anderen Spielern im Gepäck.\nWann: Montag, 13.00 – 18.00 Uhr im Saal\nKosten: 2 € (1,50 €)",
-      "category": "Spielen",
-      "categories": [
-        "Spielen"
-      ],
-      "date": "2026-12-14",
-      "startTime": "13:00",
-      "endTime": "18:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 2
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/senioren._64b0fa38971df1.75369667.png",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "baby-massage-kurs-fdced14e",
-      "title": "Baby-Massage-Kurs",
-      "description": "Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten\n\nMit Anmeldung\n\nIm Baby-Massage-Kurs lernen Bezugspersonen mit Kindern im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-14",
-      "startTime": "14:00",
-      "endTime": "15:00",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/selbstorganisierter-babytreff/?wcs_timestamp=1797256800",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "kreative-holzwerkstatt-e7d4639f",
-      "title": "Kreative Holzwerkstatt",
-      "description": "Für Kinder ab 4 Jahren in Begleitung einer erwachsenen Person\n\nOhne Anmeldung\n\nKosten : Solidarische Materialkostenspende 1-5€\n\n\u003c!-- wp:paragraph ...",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-14",
-      "startTime": "15:00",
-      "endTime": "18:00",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Holzwerkstatt (Untergeschoss), Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/winterliches-werken-und-gestalten/?wcs_timestamp=1797260400",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "strick-cafe-a1283dfa",
-      "title": "Strick-Café",
-      "description": "Für alle, die Freude am Stricken haben\n\nOhne Anmeldung\n\nHast du Freude am Stricken und suchst Gleichgesinnte? Liegt bei dir zu Hause vielleicht ein angefangenes …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-14",
-      "startTime": "15:00",
-      "endTime": "17:00",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Café, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/strickcafe/?wcs_timestamp=1797260400",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "kraeuterwerkstatt-im-stadtteilzentrum-2b70551d",
-      "title": "Kräuterwerkstatt im Stadtteilzentrum",
-      "description": "Die Kräuterpädagogin Claudia Scholz gibt in kleiner Runde ihr Kräuterwissen weiter, z. B. beim Kräuterspaziergang oder bei der Herstellung von Kräuterwasser, Kräutersalz und Reinigungsmittel. Dieses Mal wird ein duftendes Kräuterwasser für Raumduft und Kosmetik destilliert.\nDieses Mal: Wir stellen Räucherkerzen her und genießen Wildfruchtpunsch und Kräuterkekse.\n2. Montag des Monats (außer Juni, Juli und August)\nvon 16:00-18:00 Uhr im Gartensaal\nKursleiterin: Claudia Scholz, Kräuterpädagogin\nKosten: 15 € einschließlich Material und Snack\nAnmeldung/Kontakt: cla.h.scholz@gmail.com",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-14",
-      "startTime": "16:00",
-      "endTime": "18:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 15
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/kr%C3%A4uter_pixabay.jpg_6654518206bdc4.57911534.jpeg",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "inklusiver-musikalischer-salon-56b27d56",
-      "title": "Inklusiver Musikalischer Salon",
-      "description": "",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-14",
-      "startTime": "17:00",
-      "endTime": "19:00",
-      "location": {
-        "name": "Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/inklusiver-musikalischer-salon-2-2-2/2026-12-14/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2025/08/Inklusiver_Musiksalon.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "szenario-a6cdf812",
-      "title": "Szenario",
-      "description": "D 2026 | 90 min | Dokumentarfilm | R: Marie Wilke | Soldaten trainieren den Häuserkampf in der größten militärischen Übungsstadt Europas – mitten in Deutschland.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-14",
-      "startTime": "17:00",
-      "endTime": "19:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/szenario/2026-12-14/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Szenario_copyright.Salzgeber.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wholetrain-5de3433e",
-      "title": "Wholetrain",
-      "description": "D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Wholetrain« die Geschichte einer Crew von vier Graffiti-Writern",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-14",
-      "startTime": "18:45",
-      "endTime": "21:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/wholetrain-2/2026-12-14/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Wholetrain_copyright.Florian-Gaag.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "la-bola-negra-02681c53",
-      "title": "La bola negra",
-      "description": "ES/F 2026 | 155 min | Spielfilm | R: Javier Ambrossi | Javier Calvo | DF + OmU | Drei Leben, drei miteinander verwobene Schicksale, ein gemeinsames Erbe: Die Jahre 1932, 1937 und 2017 umspannend",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-14",
-      "startTime": "20:30",
-      "endTime": "22:30",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/la-bola-negra/2026-12-14/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/La-bola-negra_copyright.Pandora-Filmverleih.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-e24a0b5b",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
@@ -4138,6 +3648,37 @@
       "cancelled": false
     },
     {
+      "id": "indoorspielplatz-0-bis-3-jaehrige-88c342e2",
+      "title": "Indoorspielplatz (0- bis 3-Jährige)",
+      "description": "Kinder wollen sich bewegen, toben und unter Kindern sein – auch bei schlechtem Wetter oder mal in einem kleinen, geschützten Raum. Unser Indoorspielplatz bietet den Kleinsten die Möglichkeit, sich in geschützter Umgebung auszutoben, zu spielen und neue Freund*innen kennenzulernen. Kommt vorbei und genießt gemeinsam mit euren Kindern eine fröhliche Spielzeit drinnen, warm und wetterunabhängig. Kinderwägen können parkseitig am hinteren Eingang abgestellt und abgeschlossen werden.\nMontag, 10 – 13 Uhr im Bewegungsraum (UG)\nAnmeldung: nicht erforderlich\nKosten: 2 € pro Treffen als Spende erwünscht",
+      "category": "Spielen",
+      "categories": [
+        "Spielen"
+      ],
+      "date": "2026-12-21",
+      "startTime": "10:00",
+      "endTime": "13:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 2
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/winterspielplatz-pexels-goumbik.jpg",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "unser-dorf-435ac081",
       "title": "Unser Dorf",
       "description": "Austauschgruppe für Eltern und Bezugspersonen von Babys, die viel Begleitung brauchen\n\nOhne Anmeldung\n\nDein Baby weint viel, schläft schlecht oder lässt sich schwer …",
@@ -4192,6 +3733,68 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "mittagstisch-fuer-alle-3c3a7002",
+      "title": "Mittagstisch für alle",
+      "description": "Kommen Sie vorbei und genießen Sie eine warme Suppe. Wir laden alle Nachbar*innen zum Mittagstisch ein.\nMontag von 12 - 13.30 Uhr im Saal (OG)\nKostenbeitrag: 1 €, Ermäßigung möglich\nAnmeldung: nicht erforderlich",
+      "category": "Nachbarschaft",
+      "categories": [
+        "Nachbarschaft"
+      ],
+      "date": "2026-12-21",
+      "startTime": "12:00",
+      "endTime": "13:30",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 1
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/mittagstisch.jpg",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "karten-und-brettspiele-fuer-alle-ad7766ee",
+      "title": "Karten- und Brettspiele für alle",
+      "description": "Wöchentlich findet unser geselliger Spiele-Nachmittag mit Hauscafé im Stadtteilzentrum statt.\nSchauen Sie gerne einfach vorbei, ob allein oder mit anderen Spielern im Gepäck.\nWann: Montag, 13.00 – 18.00 Uhr im Saal\nKosten: 2 € (1,50 €)",
+      "category": "Spielen",
+      "categories": [
+        "Spielen"
+      ],
+      "date": "2026-12-21",
+      "startTime": "13:00",
+      "endTime": "18:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 2
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/senioren._64b0fa38971df1.75369667.png",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -10809,6 +10412,66 @@
       "cancelled": false
     },
     {
+      "id": "baby-cafe-5f0b3d91",
+      "title": "Baby-Café",
+      "description": "Für Menschen mit Babys in allen Familienkonstellationen\n\nOhne Anmeldung\n\nDas Babycafé ist ein offenes Austauschformat für frisch gewordene oder werdende Eltern. Hier …",
+      "category": "Beratung",
+      "categories": [
+        "Beratung"
+      ],
+      "date": "2027-01-14",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Café, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/baby-cafe/?wcs_timestamp=1799920800",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "singen-mit-kleinkind-bd314194",
+      "title": "Singen mit Kleinkind",
+      "description": "Für Erwachsene mit Kleinkindern von 1-2 Jahren\n\nWir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Es gibt klingendes Spielzeug und Percussion-Instrumente. Noten und Texte sind vorhanden, bringt aber gerne eure Liedideen mit.\n\n\u003c!-- /...",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-01-14",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/singen-klingen-2-2/?wcs_timestamp=1799920830",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
       "id": "feuerschalenmomente-im-garten-824dd752",
       "title": "FEUERSCHALENMOMENTE im Garten",
       "description": "Freut euch auf einen gemütlichen Nachmittag im winterlichen Garten und schöner Begegnungen.\n\nWenn es kalt wird, genießen wir die besondere Atmosphäre am Feuer.\n\nKommt vorbei, verbringt eine schöne gemeinsame Zeit mit uns und lasst uns zusammen die Natur genießen!",
@@ -10837,6 +10500,96 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "aus-der-tonne-25f5a534",
+      "title": "Aus der Tonne",
+      "description": "Ein Upcycling- und Kreativangebot für Kinder ab 4 Jahren und Bezugspersonen\n\nOhne Anmeldung\n\nHolt euren Müll, Rammsch und Schrott aus der Tonne! Gemeinsam machen wir …",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-01-14",
+      "startTime": "16:00",
+      "endTime": "17:30",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Kreativwerkstatt (Untergeschoss), Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/sprechstunde-familienrecht/?wcs_timestamp=1799942400",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "offene-beratung-000e2b70",
+      "title": "Offene Beratung",
+      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
+      "category": "Beratung",
+      "categories": [
+        "Beratung"
+      ],
+      "date": "2027-01-14",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/offene-beratung/?wcs_timestamp=1799942400",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "schwangerengruppe-f7321da5",
+      "title": "Schwangerengruppe",
+      "description": "Austausch und Impulse für alle schwangere Menschen\n\nMit Anmeldung\n\nKostenfrei\n\nDie Schwangerengruppe bietet …",
+      "category": "Beratung",
+      "categories": [
+        "Beratung"
+      ],
+      "date": "2027-01-14",
+      "startTime": "18:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/schwangerengruppe/?wcs_timestamp=1799949600",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
       "cancelled": false
     },
     {
@@ -11469,6 +11222,36 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "spatzenkino-am-wochenende-winterzauber-43ce391f",
+      "title": "Spatzenkino am Wochenende: Winterzauber",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-24",
+      "startTime": "11:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/programm/",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -12772,6 +12555,36 @@
       "cancelled": false
     },
     {
+      "id": "kinderbauernhof-knirpsenfarm-geoeffnet-08d6f895",
+      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
+      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.",
+      "category": "Natur",
+      "categories": [
+        "Natur"
+      ],
+      "date": "2027-02-13",
+      "startTime": "09:00",
+      "endTime": "16:00",
+      "location": {
+        "name": "Kinderbauernhof Knirpsenfarm",
+        "address": "Malchower Chaussee 2, 13051 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Malchower Grashüpfer e.V.",
+      "url": "https://knirpsenfarm-berlin.de/",
+      "source": "inbox",
+      "sources": [
+        "inbox"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
       "id": "donna-the-show-3ef199d8",
       "title": "Donna The Show",
       "description": "Entstanden aus dem Drang, etwas Wagemutiges und Experimentelles auf die Bühne zu bringen, lässt Donna The Show das Revue-Theater des 20. Jahrhundert in einer ungefilterten, sinnlichen und experimentierfreudigen Form neu aufleben.",
@@ -12926,6 +12739,36 @@
       "cancelled": false
     },
     {
+      "id": "spatzenkino-am-wochenende-schneevergnueg-7bd50864",
+      "title": "Spatzenkino am Wochenende: Schneevergnügen",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-02-21",
+      "startTime": "11:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/programm/",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "ballet-of-lights-cinderella-472d9abc",
       "title": "Ballet of Lights: Cinderella",
       "description": "Das klassische Märchen trifft auf modernes Ballett – mit leuchtenden Kostümen, beeindruckender Lichtinszenierung und einer Show, die Magie neu definiert.",
@@ -12981,6 +12824,36 @@
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "spatzenkino-am-wochenende-fruehlingsgefu-4662e089",
+      "title": "Spatzenkino am Wochenende: Frühlingsgefühle",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-03-07",
+      "startTime": "11:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/programm/",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
