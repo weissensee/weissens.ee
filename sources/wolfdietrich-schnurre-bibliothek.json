@@ -10,7 +10,7 @@
     "": "Kultur"
   },
   "status": {
-    "lastAttempt": "2026-12-15T00:02:16Z",
+    "lastAttempt": "2026-12-15T13:40:25Z",
     "lastSuccess": "2026-12-14T12:09:57Z",
     "lastError": "fetch https://www.berlin.de/land/kalender/index.php?ics&v_ort=40313: Get \"https://www.berlin.de/land/kalender/index.php?ics&v_ort=40313\": blocked (auth): https://www.berlin.de/land/kalender/index.php?ics&v_ort=40313: server answered 403 Forbidden; openLitfass does not fetch restricted content"
   }
