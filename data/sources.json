@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-15T13:40:26.214717979Z",
+  "generatedAt": "2026-12-16T08:20:29.092409678Z",
   "sources": [
     {
       "name": "brotfabrik",
       "label": "Brotfabrik",
       "homepage": "https://brotfabrik-berlin.de",
-      "lastSuccess": "2026-12-15T13:40:25Z"
+      "lastSuccess": "2026-12-16T08:20:28Z"
     },
     {
       "name": "familienzentrum-weissensee",
       "label": "Familienzentrum Weißensee",
       "homepage": "https://www.familienzentrum-weissensee.de",
-      "lastSuccess": "2026-12-15T13:40:23Z"
+      "lastSuccess": "2026-12-16T08:20:26Z"
     },
     {
       "name": "freilichtbuehne-weissensee",
       "label": "Freilichtbühne Weißensee",
       "homepage": "https://freilichtbuehne-weissensee.de",
-      "lastSuccess": "2026-12-15T13:40:22Z"
+      "lastSuccess": "2026-12-16T08:20:24Z"
     },
     {
       "name": "hansamarkt",
       "label": "HansaMarkt",
       "homepage": "https://www.hansamarkt.de/",
-      "lastSuccess": "2026-12-15T13:40:19Z"
+      "lastSuccess": "2026-12-16T08:20:21Z"
     },
     {
       "name": "kino-toni",
       "label": "Kino Toni",
       "homepage": "https://kino-toni.de",
-      "lastSuccess": "2026-12-15T13:40:22Z"
+      "lastSuccess": "2026-12-16T08:20:24Z"
     },
     {
       "name": "kubiz-wallenberg",
       "label": "KuBiZ Raoul Wallenberg",
       "homepage": "https://www.kubiz-wallenberg.de",
-      "lastSuccess": "2026-12-15T13:40:26Z"
+      "lastSuccess": "2026-12-16T08:20:29Z"
     },
     {
       "name": "kunsthochschule-weissensee",
       "label": "weißensee kunsthochschule berlin",
       "homepage": "https://kh-berlin.de",
-      "lastSuccess": "2026-12-15T13:40:23Z"
+      "lastSuccess": "2026-12-16T08:20:26Z"
     },
     {
       "name": "peter-edel",
@@ -53,13 +53,13 @@
       "name": "stadtteilzentrum-weissensee",
       "label": "Stadtteilzentrum Weißensee",
       "homepage": "https://www.stz-weissensee.de",
-      "lastSuccess": "2026-12-15T13:40:24Z"
+      "lastSuccess": "2026-12-16T08:20:28Z"
     },
     {
       "name": "theater-im-delphi",
       "label": "Theater im Delphi",
       "homepage": "https://theater-im-delphi.de",
-      "lastSuccess": "2026-12-15T13:40:24Z"
+      "lastSuccess": "2026-12-16T08:20:28Z"
     },
     {
       "name": "wolfdietrich-schnurre-bibliothek",
