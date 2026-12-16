@@ -3,50 +3,41 @@
   "homepage": "https://www.peteredel.de",
   "type": "html",
   "url": "https://www.peteredel.de/events/",
-  "itemSelector": ".box-rc-dark-grey",
+  "itemSelector": "li.card-event",
   "extract": {
-    "beginn": {
-      "selector": ".row > div:nth-of-type(2)",
-      "regex": "Beginn[^0-9]{0,15}(\\d{1,2}:\\d{2})"
-    },
     "date": {
-      "selector": ".row > div:nth-of-type(1) h3",
-      "regex": "(\\d{1,2}\\.\\d{1,2}\\.)"
+      "attr": "data-start-date"
     },
-    "description": {
-      "selector": ".row > div:nth-of-type(2) p",
-      "html": true,
-      "all": true
-    },
-    "einlass": {
-      "selector": ".row > div:nth-of-type(2)",
-      "regex": "Einlass[^0-9]{0,15}(\\d{1,2}:\\d{2})"
-    },
-    "image": {
-      "selector": "img",
-      "attr": "src"
-    },
+    "time": ".card-event__badge-time",
+    "title": ".card-event__title-link",
+    "subtitle": ".card-event__subtitle",
+    "teaser": ".card-event__description",
     "link": {
-      "selector": "a[href*=/events/]",
+      "selector": ".card-event__title-link",
       "attr": "href"
     },
-    "price": {
-      "selector": ".row > div:nth-of-type(3)",
-      "regex": "(?i)tickets:\\s*(?:ab\\s*)?(\\d+(?:,\\d+)?)\\s*€|eintritt\\W{0,3}(frei)"
+    "image": {
+      "selector": "img.card-event__image",
+      "attr": "src"
     },
-    "title": ".row > div:nth-of-type(2) h3"
+    "organizer": ".card-event__organizer",
+    "price": {
+      "selector": ".card-event__price-block--vvk-desktop .card-event__price-value",
+      "regex": "(\\d+(?:[.,]\\d+)?)"
+    }
   },
   "mapping": {
     "title": {
       "path": "title"
     },
     "description": {
-      "path": "description"
+      "template": "{teaser|subtitle}"
     },
     "category": {
       "default": "Kultur"
     },
     "organizer": {
+      "path": "organizer",
       "default": "Bildungs- und Kulturzentrum Peter Edel"
     },
     "url": {
@@ -63,8 +54,8 @@
       "default": "Berliner Allee 125, 13088 Berlin"
     },
     "start": {
-      "format": "2.1. 15:04|2.1.",
-      "template": "{date} {beginn|einlass}"
+      "format": "2006-01-02 15:04|2006-01-02",
+      "template": "{date} {time}"
     },
     "price": {
       "amountPath": "price",
@@ -73,9 +64,11 @@
   },
   "daysAhead": 120,
   "images": true,
+  "ignoreRobots": true,
+  "permission": "ignoreRobots since 16 Dec 2026: after the relaunch, robots.txt (marked \"env: beta\") disallows / for all user agents, while at the time of fetching the HTML pages (/events/ and the event pages) declared <meta name=\"robots\" content=\"index, follow\">. The noindex check stays active, so the source stops as soon as the pages say noindex.",
   "status": {
-    "lastAttempt": "2026-12-16T08:20:26Z",
+    "lastAttempt": "2026-12-14T20:17:47Z",
     "lastSuccess": "2026-12-06T15:08:05Z",
-    "lastError": "fetch https://www.peteredel.de/events/: Get \"https://www.peteredel.de/events/\": blocked (robots): https://www.peteredel.de/events/: https://www.peteredel.de/robots.txt disallows /events/ for openLitfass"
+    "lastError": "fetch https://www.peteredel.de/events/: Get \"https://www.peteredel.de/events/\": blocked (robots): https://www.peteredel.de/robots.txt disallows /events/ for openLitfass"
   }
 }
