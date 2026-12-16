@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-16T13:58:45.071366751Z",
+  "generatedAt": "2026-12-16T20:43:42.350226781Z",
   "events": [
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-d504dcc5",
@@ -154,36 +154,6 @@
       "cancelled": false
     },
     {
-      "id": "der-frechste-troll-der-welt-392b642e",
-      "title": "Der frechste Troll der Welt",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-16",
-      "startTime": "15:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/der-frechste-troll-der-welt",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "mandala-zeichnen-kreativitaet-und-entspa-26df1376",
       "title": "Mandala zeichnen – Kreativität und Entspannung",
       "description": "In diesem Workshop entdecken Jugendliche ab 12 Jahren und Erwachsene die faszinierende Welt des Mandalazeichnens. Schritt für Schritt werden die Grundlagen vermittelt, sodass eigene Mandalas und kreative Muster entstehen können. Dabei sind der Fantasie keine Grenzen gesetzt!\n\nDas Zeichnen bietet nicht nur Raum für Kreativität, sondern auch eine kleine Auszeit vom Alltag. Durch das konzentrierte Gestalten kannst du zur Ruhe kommen, den Moment bewusst wahrnehmen und ganz im Hier und Jetzt sein.\n\nWann: Mittwochs, 16:00–17:30 Uhr\nFür wen: Jugendliche ab 12 Jahren und Erwachsene\nKosten: 10 € pro Person und Termin\nBitte mitbringen: Bleistift, Fineliner, Lineal, Geodreieck (oder Dreieck mit Winkelmesser) und Zirkel.\nAnmeldung unter: k_bode@gmx.de\nKursleitung: Katja Bode",
@@ -307,66 +277,6 @@
       "cancelled": false
     },
     {
-      "id": "lieblingsmenschen-ab87844a",
-      "title": "Lieblingsmenschen",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-16",
-      "startTime": "17:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/lieblingsmenschen",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-adecb496",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-16",
-      "startTime": "17:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "atelierkurs-acrylmalen-malen-mit-malte-74346b7d",
       "title": "ATELIERKURS ACRYLMALEN – Malen mit Malte Hagen",
       "description": "Jeden Mittwoch | 18 – 20:15 Uhr | 5 Termine: 160 Euro | Atelierkurs „Malen mit Acrylfarben“, figurativ, experimentell, abstrakt, alle Levels mit Malte Hagen",
@@ -429,36 +339,6 @@
       "cancelled": false
     },
     {
-      "id": "heimsuchung-eine-jahrhundertgeschichte-8b6bffa2",
-      "title": "Heimsuchung - Eine Jahrhundertgeschichte",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-16",
-      "startTime": "19:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/heimsuchung",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "tiefbohrungen-5d605d01",
       "title": "Tiefbohrungen",
       "description": "Eine exklusive Meisterklasse mit Jörg Widmann für die Stipendiat:innen der Orchesterakademie.",
@@ -483,36 +363,6 @@
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wild-horse-nine-aad280d7",
-      "title": "Wild Horse Nine",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-16",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wild-horse-nine",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4075,37 +3925,6 @@
       "cancelled": false
     },
     {
-      "id": "roma-elastica-9b214656",
-      "title": "Roma Elastica",
-      "description": "F/I 2026 | 107 min | Spielfilm | R: Bertrand Mandico | OmU | Bertrand Mandico (Wild Boys) ist einer der ungewöhnlichsten Filmemacher der Gegenwart. Wer sonst mischt Einflüsse von Fassbinder und Lucio Fulci, Kunst und Camp, Body-Horror und barocken Überfluss",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-22",
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/roma-elastica/2026-12-22/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Roma-Elastica_copyright.Real-Fiction-Filmverleih.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "zwischen-den-welten-b10981dc",
       "title": "Zwischen den Welten",
       "description": "D 2026 | 103 min | Spielfilm | R: Nader Saeivar | Murad lebt mit seiner Frau Leyla und dem gemeinsamen Sohn in Berlin.",
@@ -5652,6 +5471,37 @@
       "cancelled": false
     },
     {
+      "id": "wholetrain-abf827b9",
+      "title": "Wholetrain",
+      "description": "D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Wholetrain« die Geschichte einer Crew von vier Graffiti-Writern",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-27",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/wholetrain-2/2026-12-27/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Wholetrain_copyright.Florian-Gaag.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "entfaellt-tanztee-fuer-alle-9a732824",
       "title": "ENTFÄLLT - Tanztee für alle",
       "description": "Von Oktober bis Dezember entfällt leider unser beliebtes Angebot \"Tanztee für alle\" .\n\nIm Januar geht es wieder weiter- dann wieder mit gesundem Schwung ins neue Jahr!",
@@ -5707,6 +5557,99 @@
       "source": "peter-edel",
       "sources": [
         "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "nur-getraeumt-a34489a7",
+      "title": "Nur geträumt",
+      "description": "F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toledano | DF | 1985, ein Vorort von Paris: Bei Familie Dayan herrscht der ganz normale Wahnsinn.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-27",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-27/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Nur-getrauumt_copyright.Weltkino-Filmverleih.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "folies-die-lust-mit-der-33d58d69",
+      "title": "Folies – Die Lust mit der Liebe",
+      "description": "KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Boulianne | OmU | 16 Jahre, zwei Kinder, ein perfektes Team. Und im Bett? Ist die Luft raus.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-27",
+      "startTime": "19:15",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-liebe/2026-12-27/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Follies_copyright.Filmperlen.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "we-are-all-strangers-dd0e1e37",
+      "title": "We Are All Strangers",
+      "description": "SG 2026 | 157 min | Spielfilm | R: Anthony Chen | OmU | Im heutigen Singapur lebt der 21-jährige Junyang in jugendlicher Leichtigkeit, während sein Vater darum kämpft ihr bescheidenes Leben zusammenzuhalten.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-27",
+      "startTime": "21:15",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/we-are-all-strangers/2026-12-27/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/We-Are-All-Strangers_copyright.Rapid-Eye-Movies.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -5804,6 +5747,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-31a3a5c9",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2026-12-28",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-28/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "baby-massage-kurs-b581672b",
       "title": "Baby-Massage-Kurs",
       "description": "Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten\n\nMit Anmeldung\n\nIm Baby-Massage-Kurs lernen Bezugspersonen mit Kindern im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …",
@@ -5891,6 +5865,99 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "nur-getraeumt-e72fb508",
+      "title": "Nur geträumt",
+      "description": "F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toledano | DF | 1985, ein Vorort von Paris: Bei Familie Dayan herrscht der ganz normale Wahnsinn.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-28",
+      "startTime": "16:30",
+      "endTime": "18:30",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-28/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Nur-getrauumt_copyright.Weltkino-Filmverleih.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "folies-die-lust-mit-der-90129a27",
+      "title": "Folies – Die Lust mit der Liebe",
+      "description": "KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Boulianne | OmU | 16 Jahre, zwei Kinder, ein perfektes Team. Und im Bett? Ist die Luft raus.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-28",
+      "startTime": "18:45",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-liebe/2026-12-28/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Follies_copyright.Filmperlen.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "we-are-all-strangers-6d1eefff",
+      "title": "We Are All Strangers",
+      "description": "SG 2026 | 157 min | Spielfilm | R: Anthony Chen | OmU | Im heutigen Singapur lebt der 21-jährige Junyang in jugendlicher Leichtigkeit, während sein Vater darum kämpft ihr bescheidenes Leben zusammenzuhalten.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-28",
+      "startTime": "20:45",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/we-are-all-strangers/2026-12-28/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/We-Are-All-Strangers_copyright.Rapid-Eye-Movies.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -6043,6 +6110,68 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-566f9634",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2026-12-29",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-29/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "nur-getraeumt-a0f01a02",
+      "title": "Nur geträumt",
+      "description": "F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toledano | DF | 1985, ein Vorort von Paris: Bei Familie Dayan herrscht der ganz normale Wahnsinn.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-29",
+      "startTime": "16:30",
+      "endTime": "18:30",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-29/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Nur-getrauumt_copyright.Weltkino-Filmverleih.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "hatha-yoga-2ee2a1e2",
       "title": "Hatha Yoga",
       "description": "Mit Anmeldung\n\nSchön, dass du da bist und Lust hast Yoga zu praktizieren. Meine Stunden legen den Fokus auf Ausrichtung, Körperbewusstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarbeit), Meditation und Mantras, um die Reise …",
@@ -6070,6 +6199,99 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "folies-die-lust-mit-der-eb37229d",
+      "title": "Folies – Die Lust mit der Liebe",
+      "description": "KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Boulianne | OmU | 16 Jahre, zwei Kinder, ein perfektes Team. Und im Bett? Ist die Luft raus.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-29",
+      "startTime": "18:45",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-liebe/2026-12-29/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Follies_copyright.Filmperlen.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "dinner-for-one-not-the-617fc2ed",
+      "title": "Dinner for One – not the same procedure as last year",
+      "description": "In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer ganz eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr als 25 Jahren!",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2026-12-29",
+      "startTime": "20:30",
+      "endTime": "22:30",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 10
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-procedure-as-last-year-2/2026-12-29/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/brotfabrik-dinnerforone-90.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "we-are-all-strangers-92bb51b9",
+      "title": "We Are All Strangers",
+      "description": "SG 2026 | 157 min | Spielfilm | R: Anthony Chen | OmU | Im heutigen Singapur lebt der 21-jährige Junyang in jugendlicher Leichtigkeit, während sein Vater darum kämpft ihr bescheidenes Leben zusammenzuhalten.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-29",
+      "startTime": "20:45",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/we-are-all-strangers/2026-12-29/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/We-Are-All-Strangers_copyright.Rapid-Eye-Movies.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -6130,6 +6352,37 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "kalimba-rambazimba-3e0183e3",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2026-12-30",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-30/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -6348,6 +6601,37 @@
       "cancelled": false
     },
     {
+      "id": "nur-getraeumt-c16f80f9",
+      "title": "Nur geträumt",
+      "description": "F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toledano | DF | 1985, ein Vorort von Paris: Bei Familie Dayan herrscht der ganz normale Wahnsinn.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-30",
+      "startTime": "16:30",
+      "endTime": "18:30",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-30/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Nur-getrauumt_copyright.Weltkino-Filmverleih.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "queer-cafe-7dd7345f",
       "title": "Queer Café",
       "description": "Für queere Menschen in Familien und in Familienplanung\n\nOhne Anmeldung\n\nDas Queer Café ist ein offener Treff und ein safer space für queere …",
@@ -6402,6 +6686,130 @@
       "source": "peter-edel",
       "sources": [
         "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "folies-die-lust-mit-der-6d468069",
+      "title": "Folies – Die Lust mit der Liebe",
+      "description": "KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Boulianne | OmU | 16 Jahre, zwei Kinder, ein perfektes Team. Und im Bett? Ist die Luft raus.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-30",
+      "startTime": "18:45",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-liebe/2026-12-30/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Follies_copyright.Filmperlen.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "dinner-for-one-not-the-71c9dd24",
+      "title": "Dinner for One – not the same procedure as last year",
+      "description": "In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer ganz eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr als 25 Jahren!",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2026-12-30",
+      "startTime": "19:30",
+      "endTime": "21:30",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 10
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-procedure-as-last-year-2/2026-12-30/1/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/brotfabrik-dinnerforone-90.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "dinner-for-one-not-the-18982ce7",
+      "title": "Dinner for One – not the same procedure as last year",
+      "description": "In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer ganz eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr als 25 Jahren!",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2026-12-30",
+      "startTime": "20:30",
+      "endTime": "22:30",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 10
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-procedure-as-last-year-2/2026-12-30/2/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/brotfabrik-dinnerforone-90.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "we-are-all-strangers-86fd9578",
+      "title": "We Are All Strangers",
+      "description": "SG 2026 | 157 min | Spielfilm | R: Anthony Chen | OmU | Im heutigen Singapur lebt der 21-jährige Junyang in jugendlicher Leichtigkeit, während sein Vater darum kämpft ihr bescheidenes Leben zusammenzuhalten.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-30",
+      "startTime": "20:45",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/we-are-all-strangers/2026-12-30/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/We-Are-All-Strangers_copyright.Rapid-Eye-Movies.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -6499,6 +6907,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-5eda8c1a",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2026-12-31",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-31/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "angry-birds-3-der-film-13672eb6",
       "title": "Angry Birds 3 - Der Film",
       "description": "",
@@ -6552,6 +6991,37 @@
       "source": "kino-toni",
       "sources": [
         "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "dinner-for-one-not-the-cdcaac2f",
+      "title": "Dinner for One – not the same procedure as last year / 31.12.26",
+      "description": "In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer ganz eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr als 25 Jahren!",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2026-12-31",
+      "startTime": "15:30",
+      "endTime": "16:30",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 12
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-procedure-as-last-year-31-12-26/2026-12-31/1/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/brotfabrik-dinnerforone-90.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -6616,6 +7086,68 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "dinner-for-one-not-the-1c8b7357",
+      "title": "Dinner for One – not the same procedure as last year / 31.12.26",
+      "description": "In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer ganz eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr als 25 Jahren!",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2026-12-31",
+      "startTime": "16:30",
+      "endTime": "17:30",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 12
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-procedure-as-last-year-31-12-26/2026-12-31/2/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/brotfabrik-dinnerforone-90.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "dinner-for-one-not-the-461a5350",
+      "title": "Dinner for One – not the same procedure as last year / 31.12.26",
+      "description": "In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer ganz eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr als 25 Jahren!",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2026-12-31",
+      "startTime": "17:30",
+      "endTime": "18:30",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 12
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-procedure-as-last-year-31-12-26/2026-12-31/3/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/brotfabrik-dinnerforone-90.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -6710,6 +7242,37 @@
       "cancelled": false
     },
     {
+      "id": "dinner-for-one-not-the-bab796f0",
+      "title": "Dinner for One – not the same procedure as last year / 31.12.26",
+      "description": "In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer ganz eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr als 25 Jahren!",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2026-12-31",
+      "startTime": "19:30",
+      "endTime": "20:30",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 12
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-procedure-as-last-year-31-12-26/2026-12-31/4/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/brotfabrik-dinnerforone-90.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "comedie-fran-aise-e1adc69c",
       "title": "Comédie Française",
       "description": "",
@@ -6733,6 +7296,68 @@
       "source": "kino-toni",
       "sources": [
         "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "dinner-for-one-not-the-be7f8e83",
+      "title": "Dinner for One – not the same procedure as last year / 31.12.26",
+      "description": "In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer ganz eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr als 25 Jahren!",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2026-12-31",
+      "startTime": "20:30",
+      "endTime": "21:30",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 12
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-procedure-as-last-year-31-12-26/2026-12-31/5/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/brotfabrik-dinnerforone-90.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "dinner-for-one-not-the-bdd30e36",
+      "title": "Dinner for One – not the same procedure as last year / 31.12.26",
+      "description": "In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer ganz eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr als 25 Jahren!",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2026-12-31",
+      "startTime": "21:30",
+      "endTime": "22:30",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 12
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-procedure-as-last-year-31-12-26/2026-12-31/6/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/brotfabrik-dinnerforone-90.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -6830,6 +7455,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-ba65feb2",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2027-01-01",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-01/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kita-sprechstunde-ce3b1608",
       "title": "Kita-Sprechstunde",
       "description": "Für alle Menschen mit Fragen und Sorgen rund um Kita, Eingewöhnung und Einschulung\n\nMit Anmeldung\n\nIhr habt Sorgen oder Unsicherheiten rund um das Thema …",
@@ -6857,6 +7513,37 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "folies-die-lust-mit-der-97b9311c",
+      "title": "Folies – Die Lust mit der Liebe",
+      "description": "KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Boulianne | OmU | 16 Jahre, zwei Kinder, ein perfektes Team. Und im Bett? Ist die Luft raus.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-01",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-liebe/2027-01-01/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Follies_copyright.Filmperlen.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -6890,6 +7577,99 @@
       "cancelled": false
     },
     {
+      "id": "nur-getraeumt-58b20d32",
+      "title": "Nur geträumt",
+      "description": "F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toledano | DF | 1985, ein Vorort von Paris: Bei Familie Dayan herrscht der ganz normale Wahnsinn.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-01",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2027-01-01/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Nur-getrauumt_copyright.Weltkino-Filmverleih.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-97d7bd10",
+      "title": "Kochschule Schwarz",
+      "description": "AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legendäre jüdische Restaurant Schwarz 1938 in München zerstört wird, erfindet der charismatische Schwindler Edgar kurzerhand eine Kochschule für Juden",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-01",
+      "startTime": "19:15",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-01/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Kochschule-Schwarz_copyright.Warner-Bros.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "the-fence-fd3e47a7",
+      "title": "The Fence",
+      "description": "F 2025 | 107 min | Spielfilm | R: Claire Denis | OmU | Eine große Baustelle an einem nicht näher genannten Ort in Westafrika. Der Bauleiter Horn (Matt Dillon) wohnt mit seinem Kollegen Cal (Tom Blyth), einem jungen Ingenieur, auf dem Gelände.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-01",
+      "startTime": "21:15",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/the-fence/2027-01-01/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/The-Fence_copyright.filmgalerie451.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-d549ebe3",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
       "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.",
@@ -6920,6 +7700,130 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-9bdeae85",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2027-01-02",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-02/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "zwischen-den-welten-2a93673f",
+      "title": "Zwischen den Welten",
+      "description": "D 2026 | 103 min | Spielfilm | R: Nader Saeivar | Murad lebt mit seiner Frau Leyla und dem gemeinsamen Sohn in Berlin.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-02",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/zwischen-den-welten/2027-01-02/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Zwischen-den-Welten_copyright.Neue-Visonen-Filmverleih.png",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "helene-weigel-revoltionaerin-im-rampenli-5eacbe4a",
+      "title": "Helene Weigel – Revoltionärin im Rampenlicht",
+      "description": "D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bis heute bedeutet sie die Welt für jene Bretter, die die Welt bedeuten. Helene Weigel hat ein unglaubliches Vermächtnis hinterlassen",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-02",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/helene-weigel-revoltionaerin-im-rampenlicht-2/2027-01-02/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/Helene-Weigel_copyright.Neue-Visionen-Filmverleih-GmbH.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-a4755c3a",
+      "title": "Kochschule Schwarz",
+      "description": "AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legendäre jüdische Restaurant Schwarz 1938 in München zerstört wird, erfindet der charismatische Schwindler Edgar kurzerhand eine Kochschule für Juden",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-02",
+      "startTime": "19:15",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-02/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Kochschule-Schwarz_copyright.Warner-Bros.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "100-jahre-stan-ollie-fc4ef48b",
       "title": "100 Jahre Stan \u0026 Ollie",
       "description": "Filmkonzert mit dem METROPOLIS ORCHESTER BERLIN und Knut Elstermann. Richard Siedhoff und Manuel Rösler komponierten brandneue und witzige Musiken exklusiv für dieses Konzert. Die Moderation liegt wie immer in den kundigen Händen des großartigen Knut Elstermann, der am 2. Januar mit Filmpate Stefan Jürgens über die beiden bedeutenden Komiker sprechen wird. Swing-Party mit Let it Swing School am 3. Januar.",
@@ -6944,6 +7848,37 @@
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "schoene-seelen-4c6ba760",
+      "title": "Schöne Seelen",
+      "description": "Sommer 1996. Der ewig jugendliche Tagelöhner Freddy, hangelt sich von einem Gelegenheitsjob zum nächsten.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-02",
+      "startTime": "21:15",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/schoene-seelen-2/2027-01-02/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Schoene-Seelen_copyright.Camino-Filmverleih.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -7011,6 +7946,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-37387281",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2027-01-03",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-03/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "tanztee-im-peter-edel-bd7ed04b",
       "title": "Tanztee im PETER EDEL",
       "description": "Mit DJ Musikboutique",
@@ -7042,6 +8008,37 @@
       "cancelled": false
     },
     {
+      "id": "zwischen-den-welten-6d323491",
+      "title": "Zwischen den Welten",
+      "description": "D 2026 | 103 min | Spielfilm | R: Nader Saeivar | Murad lebt mit seiner Frau Leyla und dem gemeinsamen Sohn in Berlin.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-03",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/zwischen-den-welten/2027-01-03/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Zwischen-den-Welten_copyright.Neue-Visonen-Filmverleih.png",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "100-jahre-stan-ollie-6b51c9e2",
       "title": "100 Jahre Stan \u0026 Ollie",
       "description": "Filmkonzert mit dem METROPOLIS ORCHESTER BERLIN und Knut Elstermann. Richard Siedhoff und Manuel Rösler komponierten brandneue und witzige Musiken exklusiv für dieses Konzert. Die Moderation liegt wie immer in den kundigen Händen des großartigen Knut Elstermann, der am 2. Januar mit Filmpate Stefan Jürgens über die beiden bedeutenden Komiker sprechen wird. Swing-Party mit Let it Swing School am 3. Januar.",
@@ -7066,6 +8063,99 @@
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "helene-weigel-revoltionaerin-im-rampenli-b8694cc9",
+      "title": "Helene Weigel – Revoltionärin im Rampenlicht",
+      "description": "D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bis heute bedeutet sie die Welt für jene Bretter, die die Welt bedeuten. Helene Weigel hat ein unglaubliches Vermächtnis hinterlassen",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-03",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/helene-weigel-revoltionaerin-im-rampenlicht-2/2027-01-03/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/Helene-Weigel_copyright.Neue-Visionen-Filmverleih-GmbH.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "the-fence-bd4aeb8b",
+      "title": "The Fence",
+      "description": "F 2025 | 107 min | Spielfilm | R: Claire Denis | OmU | Eine große Baustelle an einem nicht näher genannten Ort in Westafrika. Der Bauleiter Horn (Matt Dillon) wohnt mit seinem Kollegen Cal (Tom Blyth), einem jungen Ingenieur, auf dem Gelände.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-03",
+      "startTime": "19:15",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/the-fence/2027-01-03/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/The-Fence_copyright.filmgalerie451.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-1c5bdfff",
+      "title": "Kochschule Schwarz",
+      "description": "AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legendäre jüdische Restaurant Schwarz 1938 in München zerstört wird, erfindet der charismatische Schwindler Edgar kurzerhand eine Kochschule für Juden",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-03",
+      "startTime": "21:15",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-03/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Kochschule-Schwarz_copyright.Warner-Bros.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -7224,6 +8314,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-8426fc5e",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2027-01-04",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-04/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "mittagstisch-fuer-alle-df4d19da",
       "title": "Mittagstisch für alle",
       "description": "Kommen Sie vorbei und genießen Sie eine warme Suppe. Wir laden alle Nachbar*innen zum Mittagstisch ein.\nMontag von 12 - 13.30 Uhr im Saal (OG)\nKostenbeitrag: 1 €, Ermäßigung möglich\nAnmeldung: nicht erforderlich",
@@ -7376,6 +8497,99 @@
       "cancelled": false
     },
     {
+      "id": "folies-die-lust-mit-der-3108ba65",
+      "title": "Folies – Die Lust mit der Liebe",
+      "description": "KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Boulianne | OmU | 16 Jahre, zwei Kinder, ein perfektes Team. Und im Bett? Ist die Luft raus.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-04",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-liebe/2027-01-04/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Follies_copyright.Filmperlen.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "the-fence-f48db0b1",
+      "title": "The Fence",
+      "description": "F 2025 | 107 min | Spielfilm | R: Claire Denis | OmU | Eine große Baustelle an einem nicht näher genannten Ort in Westafrika. Der Bauleiter Horn (Matt Dillon) wohnt mit seinem Kollegen Cal (Tom Blyth), einem jungen Ingenieur, auf dem Gelände.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-04",
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/the-fence/2027-01-04/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/The-Fence_copyright.filmgalerie451.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-397b7731",
+      "title": "Kochschule Schwarz",
+      "description": "AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legendäre jüdische Restaurant Schwarz 1938 in München zerstört wird, erfindet der charismatische Schwindler Edgar kurzerhand eine Kochschule für Juden",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-04",
+      "startTime": "21:00",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-04/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Kochschule-Schwarz_copyright.Warner-Bros.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-5ece66c6",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
       "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
@@ -7525,6 +8739,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-60d04daf",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2027-01-05",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-05/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kiezspaziergaenge-in-weissensee-2425249c",
       "title": "Kiezspaziergänge in Weißensee",
       "description": "Gemeinsam statt allein unterwegs sein! Bei unseren Spaziergängen entdecken wir Weißensee, genießen die frische Luft und bleiben gemeinsam in Bewegung. In entspannter Atmosphäre ist Zeit für nette Gespräche, neue Begegnungen und kleine Entdeckungen im Kiez. Wer mag, kann den Nachmittag anschließend ab 16 Uhr bei Kaffee und Kuchen im Kiezcafé ausklingen lassen.\n\nWann: Jeden Dienstag, 14:30–15:30/15:45 Uhr\nTreffpunkt: 14:15 Uhr im Garten des Stadtteilzentrums\nOhne Anmeldung – einfach vorbeikommen!",
@@ -7587,6 +8832,37 @@
       "cancelled": false
     },
     {
+      "id": "folies-die-lust-mit-der-1b5f5095",
+      "title": "Folies – Die Lust mit der Liebe",
+      "description": "KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Boulianne | OmU | 16 Jahre, zwei Kinder, ein perfektes Team. Und im Bett? Ist die Luft raus.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-05",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-liebe/2027-01-05/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Follies_copyright.Filmperlen.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "hatha-yoga-2c664bbe",
       "title": "Hatha Yoga",
       "description": "Mit Anmeldung\n\nSchön, dass du da bist und Lust hast Yoga zu praktizieren. Meine Stunden legen den Fokus auf Ausrichtung, Körperbewusstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarbeit), Meditation und Mantras, um die Reise …",
@@ -7614,6 +8890,68 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-1b87bfdc",
+      "title": "Kochschule Schwarz",
+      "description": "AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legendäre jüdische Restaurant Schwarz 1938 in München zerstört wird, erfindet der charismatische Schwindler Edgar kurzerhand eine Kochschule für Juden",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-05",
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-05/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Kochschule-Schwarz_copyright.Warner-Bros.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "the-fence-4e6a4688",
+      "title": "The Fence",
+      "description": "F 2025 | 107 min | Spielfilm | R: Claire Denis | OmU | Eine große Baustelle an einem nicht näher genannten Ort in Westafrika. Der Bauleiter Horn (Matt Dillon) wohnt mit seinem Kollegen Cal (Tom Blyth), einem jungen Ingenieur, auf dem Gelände.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-05",
+      "startTime": "21:00",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/the-fence/2027-01-05/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/The-Fence_copyright.filmgalerie451.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -7674,6 +9012,37 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "kalimba-rambazimba-87658100",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2027-01-06",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-06/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -7798,6 +9167,99 @@
       "cancelled": false
     },
     {
+      "id": "nur-getraeumt-8066677c",
+      "title": "Nur geträumt",
+      "description": "F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toledano | DF | 1985, ein Vorort von Paris: Bei Familie Dayan herrscht der ganz normale Wahnsinn.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-06",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2027-01-06/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Nur-getrauumt_copyright.Weltkino-Filmverleih.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-ecd4de22",
+      "title": "Kochschule Schwarz",
+      "description": "AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legendäre jüdische Restaurant Schwarz 1938 in München zerstört wird, erfindet der charismatische Schwindler Edgar kurzerhand eine Kochschule für Juden",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-06",
+      "startTime": "19:15",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-06/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Kochschule-Schwarz_copyright.Warner-Bros.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "schoene-seelen-25a01642",
+      "title": "Schöne Seelen",
+      "description": "Sommer 1996. Der ewig jugendliche Tagelöhner Freddy, hangelt sich von einem Gelegenheitsjob zum nächsten.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-06",
+      "startTime": "21:15",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/schoene-seelen-2/2027-01-06/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Schoene-Seelen_copyright.Camino-Filmverleih.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-b6fe4d33",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
       "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
@@ -7885,6 +9347,37 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "kalimba-rambazimba-ce6cf573",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2027-01-07",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-07/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -7979,6 +9472,37 @@
       "cancelled": false
     },
     {
+      "id": "das-land-in-dem-ich-a05b3160",
+      "title": "Das Land, in dem ich geboren bin",
+      "description": "D 2001 | 77 min | Dokumentarfilm | R: Marc Becker | Hansi Breier | OmU | Ein Film über Rumänien, über den Osten und den Westen, über Gott und die Welt, über zwei Mönche und vier Rumänen.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-07",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/das-land-in-dem-ich-geboren-bin-2/2027-01-07/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/07/Das-Land-in-dem-ich-geboren-bin_%C2%A9Hansi-Breier.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "repariererei-e4b0d991",
       "title": "Repariererei",
       "description": "Du hast ein altes oder kaputtes Lieblingsstück zu Hause? Du möchtest es reparieren, aber dir fehlen die Werkzeuge oder das Know-How? Du tüftelst gern und hast Lust, dein Wissen mit anderen zu teilen? Dann komm doch zur Repariererei! Ob platter Reifen, Wackelkontakt oder loses Stuhlbein - unsere erfahrenen Ehrenamtlichen beraten und unterstützen Dich. Wir haben Werkzeuge vor Ort.\nJeden 1. und 3. Donnerstag von 18 – 20 Uhr Im Kreativraum (UG)\nAnsprechpersonen: Franziska, Rouven \u0026 Thomas\nInfo: 0177 3265082 oder reparierbar-stz@mail.de\nKostenbeitrag: Spenden",
@@ -8037,6 +9561,98 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "warnung-vor-einer-heiligen-nutte-37cb76ec",
+      "title": "Warnung vor einer heiligen Nutte",
+      "description": "BRD 1971 | 103 min | Spielfilm | R: Rainer Werner Fassbinder | Ein Strandhotel irgendwo an der spanischen Küste. Ein Filmteam wartet auf Starregisseur Jeff (Lou Castel), auf Filmmaterial und Fördergeld aus Bonn.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-07",
+      "startTime": "18:30",
+      "endTime": "20:30",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/warnung-vor-einer-heiligen-nutte/2027-01-07/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Warnung-vor-einer-heiligen-Nutte_copyright.Real-Fiction-Filmverleih.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "groundcontrol-to-major-tom-neujahreskonz-0640f9b4",
+      "title": "Groundcontrol to Major Tom // Neujahreskonzert der Band Komponistenviertel",
+      "description": "Zum ersten Mal spielt die Band, die tatsächlich dort gegründet wurde, wo Gounod, Bizet und Schönberg in Weißensee zuhause sind, in der Brotfabrik an der Weißenseer Spitze",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-01-07",
+      "startTime": "20:00",
+      "endTime": "22:00",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 18
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/groundcontrol-to-major-tom-neujahreskonzert-der-band-komponistenviertel/",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-cc423d73",
+      "title": "Kochschule Schwarz",
+      "description": "AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legendäre jüdische Restaurant Schwarz 1938 in München zerstört wird, erfindet der charismatische Schwindler Edgar kurzerhand eine Kochschule für Juden",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-07",
+      "startTime": "20:30",
+      "endTime": "22:30",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-07/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Kochschule-Schwarz_copyright.Warner-Bros.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -8159,6 +9775,37 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-50df5bb2",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2027-01-08",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-08/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kita-sprechstunde-62211434",
       "title": "Kita-Sprechstunde",
       "description": "Für alle Menschen mit Fragen und Sorgen rund um Kita, Eingewöhnung und Einschulung\n\nMit Anmeldung\n\nIhr habt Sorgen oder Unsicherheiten rund um das Thema …",
@@ -8250,6 +9897,37 @@
       "cancelled": false
     },
     {
+      "id": "helene-weigel-revoltionaerin-im-rampenli-c255d55c",
+      "title": "Helene Weigel – Revoltionärin im Rampenlicht",
+      "description": "D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bis heute bedeutet sie die Welt für jene Bretter, die die Welt bedeuten. Helene Weigel hat ein unglaubliches Vermächtnis hinterlassen",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-08",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/helene-weigel-revoltionaerin-im-rampenlicht-2/2027-01-08/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/Helene-Weigel_copyright.Neue-Visionen-Filmverleih-GmbH.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "sip-smash-x-deck-2-99cc5085",
       "title": "Sip\u0026Smash X Deck 2 Deck Kollektiv",
       "description": "Ehrenlos eskalieren und Pingpong spielen",
@@ -8270,10 +9948,102 @@
       },
       "organizer": "PETER EDEL",
       "url": "https://www.peteredel.de/events/sip-and-smash-x-deck-2-deck-kollektiv-00015/",
-      "image": "https://www.peteredel.de/assets/images/events/00015.png",
+      "image": "https://www.peteredel.de/assets/images/events/00015.jpg",
       "source": "peter-edel",
       "sources": [
         "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "once-upon-a-time-in-79629f4c",
+      "title": "Once Upon A Time In A Cinema",
+      "description": "IE/D/B 2026 | Spielfilm | R: David Gleeson | OmU | Irland, 1984: Kinobetreiber Earl Clancy versucht, eine Freitagsvorstellung zu überstehen, bei der so ziemlich alles schiefgeht, was schiefgehen kann.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-08",
+      "startTime": "19:15",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/once-upon-a-time-in-a-cinema/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Once-Upon-A-Time-In-A-Cinema_Copyright.Der-Filmverleih.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "anna-margolina-trio-praesentiert-vom-071ca65c",
+      "title": "ANNA MARGOLINA TRIO präsentiert vom Jazz am Helmholzplatz",
+      "description": "Anna Margolina – vocalsArseny Rykov – pianoPaul Kleber – bassDas Ensemble um Sängerin Anna Margolina bringt die Ästhetik des Great American Songbook mit Eigenkompositionen ihres neuen Albums „Song Of A Girl“ zusammen",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-01-08",
+      "startTime": "20:00",
+      "endTime": "22:00",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 12
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/anna-margolina-trio-praesentiert-vom-jazz-am-helmholzplatz/",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-b09cb796",
+      "title": "Kochschule Schwarz",
+      "description": "AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legendäre jüdische Restaurant Schwarz 1938 in München zerstört wird, erfindet der charismatische Schwindler Edgar kurzerhand eine Kochschule für Juden",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-08",
+      "startTime": "21:15",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-08/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Kochschule-Schwarz_copyright.Warner-Bros.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -8311,6 +10081,99 @@
       "cancelled": false
     },
     {
+      "id": "kalimba-rambazimba-dc90608a",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2027-01-09",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-09/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wholetrain-a481764a",
+      "title": "Wholetrain",
+      "description": "D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Wholetrain« die Geschichte einer Crew von vier Graffiti-Writern",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-09",
+      "startTime": "15:30",
+      "endTime": "17:30",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/wholetrain-2/2027-01-09/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Wholetrain_copyright.Florian-Gaag.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "warnung-vor-einer-heiligen-nutte-757d38d1",
+      "title": "Warnung vor einer heiligen Nutte",
+      "description": "BRD 1971 | 103 min | Spielfilm | R: Rainer Werner Fassbinder | Ein Strandhotel irgendwo an der spanischen Küste. Ein Filmteam wartet auf Starregisseur Jeff (Lou Castel), auf Filmmaterial und Fördergeld aus Bonn.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-09",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/warnung-vor-einer-heiligen-nutte/2027-01-09/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Warnung-vor-einer-heiligen-Nutte_copyright.Real-Fiction-Filmverleih.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "savoy-satellites-all-stars-feat-25da683e",
       "title": "SAVOY SATELLITES – All Stars feat. Emil Wahlgren",
       "description": "Eskapismus für Feinschmecker: Auf der Bühne stehen die All Stars, sieben Musiker, die gemeinsam mit dem Sänger Emil Wahlgren die Musik von Count Basie, Fats Waller und anderen zum Leben erwecken. Mit Tanzeinführung von Swing Patrol Berlin und DJ Sets mit DJ VibeKey",
@@ -8335,6 +10198,98 @@
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "gazelle-417ce9fd",
+      "title": "Gazelle",
+      "description": "USA 2025 | 100 min | Spielfilm | R: Nadir Sarıbacak, Samy Pioneer | OmU | Der türkische Musiklehrer Yakup hat in New York Asyl beantragt – getrennt von seiner Frau und seiner kleinen Tochter, die in der Heimat unter Beobachtung stehen.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-09",
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/gazelle/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Gazelle_copyright.Roaring-Cat-Films.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "trio-san-tropez-praesentiert-von-b74527ab",
+      "title": "TRIO SAN TROPEZ präsentiert von Jazz am Helmholzplatz",
+      "description": "Julia Czerniawska – violin | Almut Schlichting – bariton sax | Sven Hinse – bass | Das Trio Saint Tropez taucht tief in die Welt des französischen Jazz \u0026 Swing ein – von Django Reinhardt\nbis Boris Vian.",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-01-09",
+      "startTime": "20:00",
+      "endTime": "22:00",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 12
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/trio-san-tropez-praesentiert-von-jazz-am-helmholzplatz/",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-523dc4cf",
+      "title": "Kochschule Schwarz",
+      "description": "AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legendäre jüdische Restaurant Schwarz 1938 in München zerstört wird, erfindet der charismatische Schwindler Edgar kurzerhand eine Kochschule für Juden",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-09",
+      "startTime": "21:00",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-09/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Kochschule-Schwarz_copyright.Warner-Bros.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -8399,6 +10354,161 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "kalimba-rambazimba-3c8dacde",
+      "title": "KALIMBA RAMBAZIMBA!",
+      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
+      "category": "Kunst",
+      "categories": [
+        "Kunst"
+      ],
+      "date": "2027-01-10",
+      "startTime": "11:00",
+      "endTime": "20:00",
+      "location": {
+        "name": "GALERIE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2027-01-10/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "helene-weigel-revoltionaerin-im-rampenli-4511fdc2",
+      "title": "Helene Weigel – Revoltionärin im Rampenlicht",
+      "description": "D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bis heute bedeutet sie die Welt für jene Bretter, die die Welt bedeuten. Helene Weigel hat ein unglaubliches Vermächtnis hinterlassen",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-10",
+      "startTime": "15:15",
+      "endTime": "17:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/helene-weigel-revoltionaerin-im-rampenlicht-2/2027-01-10/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/Helene-Weigel_copyright.Neue-Visionen-Filmverleih-GmbH.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wholetrain-953b7f10",
+      "title": "Wholetrain",
+      "description": "D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Wholetrain« die Geschichte einer Crew von vier Graffiti-Writern",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-10",
+      "startTime": "17:30",
+      "endTime": "19:30",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/wholetrain-2/2027-01-10/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Wholetrain_copyright.Florian-Gaag.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "warnung-vor-einer-heiligen-nutte-923946b4",
+      "title": "Warnung vor einer heiligen Nutte",
+      "description": "BRD 1971 | 103 min | Spielfilm | R: Rainer Werner Fassbinder | Ein Strandhotel irgendwo an der spanischen Küste. Ein Filmteam wartet auf Starregisseur Jeff (Lou Castel), auf Filmmaterial und Fördergeld aus Bonn.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-10",
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/warnung-vor-einer-heiligen-nutte/2027-01-10/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Warnung-vor-einer-heiligen-Nutte_copyright.Real-Fiction-Filmverleih.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-f19f3d42",
+      "title": "Kochschule Schwarz",
+      "description": "AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legendäre jüdische Restaurant Schwarz 1938 in München zerstört wird, erfindet der charismatische Schwindler Edgar kurzerhand eine Kochschule für Juden",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-10",
+      "startTime": "21:00",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-10/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Kochschule-Schwarz_copyright.Warner-Bros.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -8613,6 +10723,99 @@
       "cancelled": false
     },
     {
+      "id": "helene-weigel-revoltionaerin-im-rampenli-e57397b7",
+      "title": "Helene Weigel – Revoltionärin im Rampenlicht",
+      "description": "D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bis heute bedeutet sie die Welt für jene Bretter, die die Welt bedeuten. Helene Weigel hat ein unglaubliches Vermächtnis hinterlassen",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-11",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/helene-weigel-revoltionaerin-im-rampenlicht-2/2027-01-11/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/Helene-Weigel_copyright.Neue-Visionen-Filmverleih-GmbH.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wholetrain-0c58df61",
+      "title": "Wholetrain",
+      "description": "D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Wholetrain« die Geschichte einer Crew von vier Graffiti-Writern",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-11",
+      "startTime": "19:15",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/wholetrain-2/2027-01-11/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Wholetrain_copyright.Florian-Gaag.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-5411dd2c",
+      "title": "Kochschule Schwarz",
+      "description": "AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legendäre jüdische Restaurant Schwarz 1938 in München zerstört wird, erfindet der charismatische Schwindler Edgar kurzerhand eine Kochschule für Juden",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-11",
+      "startTime": "20:45",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-11/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Kochschule-Schwarz_copyright.Warner-Bros.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-0e8ebe14",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
       "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
@@ -8762,6 +10965,37 @@
       "cancelled": false
     },
     {
+      "id": "warnung-vor-einer-heiligen-nutte-0607924a",
+      "title": "Warnung vor einer heiligen Nutte",
+      "description": "BRD 1971 | 103 min | Spielfilm | R: Rainer Werner Fassbinder | Ein Strandhotel irgendwo an der spanischen Küste. Ein Filmteam wartet auf Starregisseur Jeff (Lou Castel), auf Filmmaterial und Fördergeld aus Bonn.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-12",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/warnung-vor-einer-heiligen-nutte/2027-01-12/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Warnung-vor-einer-heiligen-Nutte_copyright.Real-Fiction-Filmverleih.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "hatha-yoga-045b6f38",
       "title": "Hatha Yoga",
       "description": "Mit Anmeldung\n\nSchön, dass du da bist und Lust hast Yoga zu praktizieren. Meine Stunden legen den Fokus auf Ausrichtung, Körperbewusstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarbeit), Meditation und Mantras, um die Reise …",
@@ -8789,6 +11023,68 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "wholetrain-815f6b73",
+      "title": "Wholetrain",
+      "description": "D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Wholetrain« die Geschichte einer Crew von vier Graffiti-Writern",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-12",
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/wholetrain-2/2027-01-12/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Wholetrain_copyright.Florian-Gaag.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-a699171a",
+      "title": "Kochschule Schwarz",
+      "description": "AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legendäre jüdische Restaurant Schwarz 1938 in München zerstört wird, erfindet der charismatische Schwindler Edgar kurzerhand eine Kochschule für Juden",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-12",
+      "startTime": "20:30",
+      "endTime": "22:30",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-12/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Kochschule-Schwarz_copyright.Warner-Bros.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -8939,6 +11235,99 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "das-land-in-dem-ich-5ed1e554",
+      "title": "Das Land, in dem ich geboren bin",
+      "description": "D 2001 | 77 min | Dokumentarfilm | R: Marc Becker | Hansi Breier | OmU | Ein Film über Rumänien, über den Osten und den Westen, über Gott und die Welt, über zwei Mönche und vier Rumänen.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-13",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/das-land-in-dem-ich-geboren-bin-2/2027-01-13/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/07/Das-Land-in-dem-ich-geboren-bin_%C2%A9Hansi-Breier.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "bread-and-rose-s-brot-438b1188",
+      "title": "»Bread and Rose’s / Brot und Blumen« – Präsentation der 3. Ausgabe der Zeitschrift »Bridges« \u0026 eine Begegnung mit »Bnei Avraham«. Mit Thaer Ayoub, Mati Shemoelof \u0026 Yossi Lampel",
+      "description": "Die dritte Ausgabe des Kulturmagazins »Bridges – Brücken – גשרים – لجسور« (AphorismA Verlag) widmet sich der Literatur in Zeiten von Krieg, Gewalt und gesellschaftlicher Polarisierung.",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-01-13",
+      "startTime": "19:30",
+      "endTime": "21:30",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 6
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/bread-and-roses-brot-und-blumen-praesentation-der-3-ausgabe-der-zeitschrift-bridges-eine-begegnung-mit-bnei-avraham-mit-thaer-ayoub-mati-shemoelo/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/BRIDGES_web.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-50e9b506",
+      "title": "Kochschule Schwarz",
+      "description": "AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legendäre jüdische Restaurant Schwarz 1938 in München zerstört wird, erfindet der charismatische Schwindler Edgar kurzerhand eine Kochschule für Juden",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-13",
+      "startTime": "21:15",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-13/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Kochschule-Schwarz_copyright.Warner-Bros.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -9123,6 +11512,37 @@
       "cancelled": false
     },
     {
+      "id": "sieben-kreise-der-hoelle-c73a4087",
+      "title": "Sieben Kreise der Hölle",
+      "description": "D 2026, 94 min | Dokumentarfilm | R: Andrzej Klamt | Frank Amann | OmU | Sie waren Studierende, Banker oder Schauspieler. Nach dem Angriff Russlands auf die Ukraine entschieden sie sich, freiwillig in den Krieg zu ziehen.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-14",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/sieben-kreise-der-hoelle/2027-01-14/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Sieben-Kreise-der-Hoelle_Fotograf-Frank-Amann.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "schwangerengruppe-f7321da5",
       "title": "Schwangerengruppe",
       "description": "Austausch und Impulse für alle schwangere Menschen\n\nMit Anmeldung\n\nKostenfrei\n\nDie Schwangerengruppe bietet …",
@@ -9150,6 +11570,68 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "guten-abend-du-schoene-2df7a535",
+      "title": "Guten Abend, du Schöne",
+      "description": "D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 erschien Maxie Wanders »Guten Morgen, du Schöne« und wurde zu einem der berühmtesten Bücher der DDR.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-14",
+      "startTime": "18:45",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027-01-14/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Guten-Abend_copyright.Salzgeber.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "ink-c376e153",
+      "title": "Ink",
+      "description": "UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU | London im November 1969: Als der Journalist und Außenseiter Larry Lamb (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens Rupert Murdoch (Guy Pearce) trifft",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-14",
+      "startTime": "20:45",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-14/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Ink_copyright.studiocanal.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -9359,6 +11841,98 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "guten-abend-du-schoene-fad00675",
+      "title": "Guten Abend, du Schöne",
+      "description": "D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 erschien Maxie Wanders »Guten Morgen, du Schöne« und wurde zu einem der berühmtesten Bücher der DDR.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-15",
+      "startTime": "16:30",
+      "endTime": "18:30",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027-01-15/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Guten-Abend_copyright.Salzgeber.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "am-boden-71c3aa4d",
+      "title": "Am Boden",
+      "description": "Ein Kampfpilot betritt die Bühne. Macho, Patriot, Kämpfer. Es ist eine Frau.",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-01-15",
+      "startTime": "20:00",
+      "endTime": "22:00",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 12
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/am-boden/2027-01-15/",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "ink-bf0b0b20",
+      "title": "Ink",
+      "description": "UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU | London im November 1969: Als der Journalist und Außenseiter Larry Lamb (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens Rupert Murdoch (Guy Pearce) trifft",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-15",
+      "startTime": "20:45",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-15/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Ink_copyright.studiocanal.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -11881,15 +14455,46 @@
       "cancelled": false
     },
     {
-      "id": "gays-friends-332e9061",
+      "id": "sonntagsschoen-c6937fdd",
+      "title": "Sonntagsschön",
+      "description": "Indie \u0026 Wave Tanzcafé",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-02-28",
+      "startTime": "16:00",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 10
+      },
+      "organizer": "PETER EDEL",
+      "url": "https://www.peteredel.de/events/sonntagsschoen-00017/",
+      "image": "https://www.peteredel.de/assets/images/events/00003.jpg",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "gays-friends-678def3d",
       "title": "Gays \u0026 Friends",
-      "description": "Party",
+      "description": "Party mit DJ's - 90'ziger Jahre",
       "category": "Kultur",
       "categories": [
         "Kultur"
       ],
       "date": "2027-03-06",
-      "startTime": "19:00",
+      "startTime": "20:00",
       "endTime": "",
       "location": {
         "name": "Peter Edel",
@@ -12055,7 +14660,7 @@
       },
       "organizer": "PETER EDEL",
       "url": "https://www.peteredel.de/events/buchgespraeche-00014/",
-      "image": "https://www.peteredel.de/assets/images/events/00014.png",
+      "image": "https://www.peteredel.de/assets/images/events/00014.jpg",
       "source": "peter-edel",
       "sources": [
         "peter-edel"
