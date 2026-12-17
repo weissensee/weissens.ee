@@ -5,8 +5,16 @@
   "url": "https://www.peteredel.de/events/",
   "itemSelector": "li.card-event",
   "extract": {
+    "advance": {
+      "selector": ".card-event__price-block--vvk-desktop .card-event__price-value",
+      "regex": "(\\d+(?:[.,]\\d+)?)"
+    },
     "date": {
       "attr": "data-start-date"
+    },
+    "door": {
+      "selector": ".card-event__price-block--boxoffice-desktop .card-event__price-value",
+      "regex": "(\\d+(?:[.,]\\d+)?)"
     },
     "image": {
       "selector": "img.card-event__image",
@@ -17,9 +25,8 @@
       "attr": "href"
     },
     "organizer": ".card-event__organizer",
-    "price": {
-      "selector": ".card-event__price-block--vvk-desktop .card-event__price-value",
-      "regex": "(\\d+(?:[.,]\\d+)?)"
+    "status": {
+      "attr": "data-status"
     },
     "subtitle": ".card-event__subtitle",
     "teaser": ".card-event__description",
@@ -58,8 +65,17 @@
       "template": "{date} {time}"
     },
     "price": {
-      "amountPath": "price",
-      "unknownIfMissing": true
+      "unknownIfMissing": true,
+      "advancePath": "advance",
+      "doorPath": "door"
+    },
+    "postponed": {
+      "path": "status",
+      "equals": "verschoben"
+    },
+    "soldOut": {
+      "path": "status",
+      "equals": "ausverkauft"
     }
   },
   "daysAhead": 120,
