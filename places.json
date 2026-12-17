@@ -10,6 +10,7 @@
     { "name": "Tiere & Spiel", "icon": ["M14.7 13.5c-1.1 -2 -1.441 -2.5 -2.7 -2.5c-1.259 0 -1.736 .755 -2.836 2.747c-.942 1.703 -2.846 1.845 -3.321 3.291c-.097 .265 -.145 .677 -.143 .962c0 1.176 .787 2 1.8 2c1.259 0 3 -1 4.5 -1s3.241 1 4.5 1c1.013 0 1.8 -.823 1.8 -2c0 -.285 -.049 -.697 -.146 -.962c-.475 -1.451 -2.512 -1.835 -3.454 -3.538z", "M20.188 8.082a1.039 1.039 0 0 0 -.406 -.082h-.015c-.735 .012 -1.56 .75 -1.993 1.866c-.519 1.335 -.28 2.7 .538 3.052c.129 .055 .267 .082 .406 .082c.739 0 1.575 -.742 2.011 -1.866c.516 -1.335 .273 -2.7 -.54 -3.052z", "M9.474 9c.055 0 .109 0 .163 -.011c.944 -.128 1.533 -1.346 1.32 -2.722c-.203 -1.297 -1.047 -2.267 -1.932 -2.267c-.055 0 -.109 0 -.163 .011c-.944 .128 -1.533 1.346 -1.32 2.722c.204 1.293 1.048 2.267 1.933 2.267z", "M16.456 6.733c.214 -1.376 -.375 -2.594 -1.32 -2.722a1.164 1.164 0 0 0 -.162 -.011c-.885 0 -1.728 .97 -1.93 2.267c-.214 1.376 .375 2.594 1.32 2.722c.054 .007 .108 .011 .162 .011c.885 0 1.73 -.974 1.93 -2.267z", "M5.69 12.918c.816 -.352 1.054 -1.719 .536 -3.052c-.436 -1.124 -1.271 -1.866 -2.009 -1.866c-.14 0 -.277 .027 -.407 .082c-.816 .352 -1.054 1.719 -.536 3.052c.436 1.124 1.271 1.866 2.009 1.866c.14 0 .277 -.027 .407 -.082z"] },
     { "name": "Spielplätze", "icon": ["M3 21l3 -16h12l3 16", "M10 5v9", "M14 5v9", "M9 14h6"] }
   ],
+  "publicHolidays": "feiertage",
   "places": [
     {
       "id": "juedischer-friedhof",
@@ -19,7 +20,10 @@
       "address": "Herbert-Baum-Straße 45, 13088 Berlin",
       "lat": 52.54205, "lon": 13.46245,
       "url": "https://www.berlin.de/sehenswuerdigkeiten/3560738-3558930-juedischer-friedhof-weissensee.html",
-      "openingHours": "laut OpenStreetMap April–September Mo–Do 7:30–17, Fr 7:30–14:30, So 8–17 Uhr; Oktober–März Mo–Do 7:30–16, Fr 7:30–14:30, So 8–16 Uhr; samstags und an Feiertagen geschlossen",
+      "hours": "Apr-Sep Mo-Th 07:30-17:00; Apr-Sep Fr 07:30-14:30; Apr-Sep Su 08:00-17:00; Oct-Mar Mo-Th 07:30-16:00; Oct-Mar Fr 07:30-14:30; Oct-Mar Su 08:00-16:00; PH off",
+      "origin": {
+        "hours": { "name": "OpenStreetMap", "url": "https://www.openstreetmap.org/way/6197783", "checked": "2026-12-17", "unconfirmed": true }
+      },
       "match": ["Jüdischer Friedhof"]
     },
     {
@@ -246,10 +250,10 @@
       "description": "Wochenmarkt auf dem Antonplatz.",
       "address": "Antonplatz, 13086 Berlin",
       "lat": 52.54863, "lon": 13.45100,
-      "openingHours": "Di und Fr 9–18 Uhr, an Feiertagen kein Markt",
+      "hours": "Tu,Fr 09:00-18:00; PH off",
       "match": ["Wochenmarkt Antonplatz"],
       "origin": {
-        "openingHours": { "name": "OpenStreetMap", "url": "https://www.openstreetmap.org/node/12356318726", "checked": "2026-11-22", "unconfirmed": true }
+        "hours": { "name": "OpenStreetMap", "url": "https://www.openstreetmap.org/node/12356318726", "checked": "2026-12-17", "unconfirmed": true }
       }
     },
     {
@@ -260,7 +264,7 @@
       "address": "Hansastraße 188, 13088 Berlin",
       "lat": 52.55550, "lon": 13.48572,
       "url": "https://www.hansamarkt.de/",
-      "openingHours": "sonntags 9–16 Uhr",
+      "hours": "Su 09:00-16:00",
       "match": ["HansaMarkt"]
     },
     {
@@ -271,7 +275,7 @@
       "address": "Malchower Chaussee 2, 13051 Berlin",
       "lat": 52.57190, "lon": 13.48496,
       "url": "https://knirpsenfarm-berlin.de/",
-      "openingHours": "April–September Mo–Fr 9–17:30, Oktober–März Mo–Fr 9–16:30, Wochenende und Feiertage 9–16 Uhr",
+      "hours": "Apr-Sep Mo-Fr 09:00-17:30; Oct-Mar Mo-Fr 09:00-16:30; Sa,Su,PH 09:00-16:00",
       "match": ["Knirpsenfarm"]
     },
     {
