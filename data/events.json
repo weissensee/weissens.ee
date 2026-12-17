@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-17T04:27:58.530308161Z",
+  "generatedAt": "2026-12-17T12:16:46.156649076Z",
   "events": [
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-00d82262",
@@ -546,7 +546,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": true
+      "cancelled": false
     },
     {
       "id": "zwischen-den-welten-cfa63878",
@@ -1575,6 +1575,37 @@
       "source": "kino-toni",
       "sources": [
         "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "das-land-in-dem-ich-f369d858",
+      "title": "Das Land, in dem ich geboren bin",
+      "description": "D 2001 | 77 min | Dokumentarfilm | R: Marc Becker | Hansi Breier | OmU | Ein Film über Rumänien, über den Osten und den Westen, über Gott und die Welt, über zwei Mönche und vier Rumänen.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-19",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/das-land-in-dem-ich-geboren-bin-2/2026-12-19/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/07/Das-Land-in-dem-ich-geboren-bin_%C2%A9Hansi-Breier.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4705,6 +4736,37 @@
       "cancelled": false
     },
     {
+      "id": "das-land-in-dem-ich-4f415fa5",
+      "title": "Das Land, in dem ich geboren bin",
+      "description": "D 2001 | 77 min | Dokumentarfilm | R: Marc Becker | Hansi Breier | OmU | Ein Film über Rumänien, über den Osten und den Westen, über Gott und die Welt, über zwei Mönche und vier Rumänen.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-25",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/das-land-in-dem-ich-geboren-bin-2/2026-12-25/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/07/Das-Land-in-dem-ich-geboren-bin_%C2%A9Hansi-Breier.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kreative-holzwerkstatt-2458b196",
       "title": "Kreative Holzwerkstatt",
       "description": "für Kinder (ab 4 Jahren) mit Eltern\n\nOb Sägen, Feilen, Hämmern oder Schleifen…in der kreativen Holzwerkstatt können Familien das Material Holz entdecken, Formen finden und gestalten.\n\nUnter pädagogischer Anleitung könnt ihr kleine oder auch größere Objekte bauen. Als Familie könnt ihr entweder gemeinsam werkeln, oder Bezugspersonen begleiten und unterstützen ihre Kinder bei der Umsetzung ihrer Ideen. Im Vordergrund steht die Freude am Ausprobieren.\n\nAuch andere Materialen wie zum Beispiel Stoff und Farbe dürfen ergänzend zum Einsatz kommen.\n\nDabei entstehen überraschende Werke wie Roboter, Raketen, Lolis oder Fantasiewesen.",
@@ -6203,8 +6265,8 @@
       "cancelled": false
     },
     {
-      "id": "kinderphilharmonie-klassik-fuer-kleine-1-4d399584",
-      "title": "KINDERPHILHARMONIE - Klassik für Kleine (1-3 Jahre)",
+      "id": "kinderphilharmonie-klassik-fuer-kleine-3-2415880a",
+      "title": "KINDERPHILHARMONIE - Klassik für Kleine (3-7 Jahre)",
       "description": "Mit Glitzerswing ins neue Jahr",
       "category": "Kultur",
       "categories": [
@@ -6222,7 +6284,7 @@
         "amount": 14.5
       },
       "organizer": "Kinderphilharmonie",
-      "url": "https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-1-3-jahre-104797/",
+      "url": "https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-3-7-jahre-104797/",
       "image": "https://www.peteredel.de/assets/images/events/104797.jpg",
       "source": "peter-edel",
       "sources": [
