@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-18T03:44:58.85490984Z",
+  "generatedAt": "2026-12-18T11:55:13.107185087Z",
   "events": [
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-2fe72f27",
@@ -8711,6 +8711,37 @@
       "cancelled": false
     },
     {
+      "id": "fruehstueck-fuer-frauen-mit-den-2e7310ab",
+      "title": "Frühstück für Frauen mit den Stadtteilmüttern Pankow",
+      "description": "Die Stadtteilmütter laden Euch herzlich zu einem Frühstück im Stadtteilzentrum ein. Es gibt viele Köstlichkeiten! Die Stadtteilmütter sprechen Arabisch und Kurdisch und helfen bei Fragen des Alltags, der Erziehung, Kita und Schule und Integration. Spielmöglichkeiten für Kinder sind vorhanden.\n\nNächster Termin: 05.02.27 immer 10 - 12 Uhr\nWeitere Termine folgen\n\nWo: Bei gutem Wetter i m Garten, sonst im Gartensaal\n\nAnmeldung / Kosten: Ohne Anmeldung und k ostenlos.",
+      "category": "Nachbarschaft",
+      "categories": [
+        "Nachbarschaft"
+      ],
+      "date": "2027-01-08",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/stadtteilm%C3%BCtter_mit_logo.png",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "singen-mit-baby-b171595c",
       "title": "Singen mit Baby",
       "description": "Für Erwachsene mit Babys von 0-12 Monaten\n\nWir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und Texte sind vorhanden, eure eigenen Lied-Ideen …",
@@ -11269,6 +11300,37 @@
       "cancelled": false
     },
     {
+      "id": "hops-hopsi-44398e31",
+      "title": "Hops \u0026 Hopsi",
+      "description": "Hops, der Oberkellner",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-01-17",
+      "startTime": "15:30",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 13.99
+      },
+      "organizer": "Hops \u0026 Hopsi Kinderprogramm",
+      "url": "https://www.peteredel.de/events/hops-and-hopsi-00009/",
+      "image": "https://www.peteredel.de/assets/images/events/00009.jpg",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "im-dunkeln-liegt-ein-lied-73a24fc5",
       "title": "Im Dunkeln liegt ein Lied",
       "description": "Von Jennifer Frank und Marie Bonnet | „Träumen will ich – schlafen aber nicht!“ Gute Nacht! Augen zu! Licht aus! Und dann?",
@@ -11419,37 +11481,6 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "hops-hopsi-b068b170",
-      "title": "Hops \u0026 Hopsi",
-      "description": "Hops, der Oberkellner",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2027-01-18",
-      "startTime": "15:30",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 13.99
-      },
-      "organizer": "Hops \u0026 Hopsi Kinderprogramm",
-      "url": "https://www.peteredel.de/events/hops-and-hopsi-00009/",
-      "image": "https://www.peteredel.de/assets/images/events/00009.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -12148,6 +12179,37 @@
       "cancelled": false
     },
     {
+      "id": "sheleadsnature-glasdach-im-gruenen-c6ce45ce",
+      "title": "SheLeadsNature – Glasdach im Grünen?",
+      "description": "Impulse und Austausch zu Female Leadership im Naturschutz mit Svenja Schulze MdB (SPD), Susanne Baumann (NABU) und Selvi Naidu (WWF Deutschland).",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-01-27",
+      "startTime": "18:30",
+      "endTime": "",
+      "location": {
+        "name": "Theater im Delphi",
+        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Theater im Delphi",
+      "url": "https://theater-im-delphi.de/programm/index.php?prod=578",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/She_Leads_Nature_Svenja_Schulze__Susanne_Baumann_und_Selvi_Naidu.jpg",
+      "source": "theater-im-delphi",
+      "sources": [
+        "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-ac70a078",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
       "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
@@ -12691,6 +12753,37 @@
       "cancelled": false
     },
     {
+      "id": "fruehstueck-fuer-frauen-mit-den-6fca6d0c",
+      "title": "Frühstück für Frauen mit den Stadtteilmüttern Pankow",
+      "description": "Die Stadtteilmütter laden Euch herzlich zu einem Frühstück im Stadtteilzentrum ein. Es gibt viele Köstlichkeiten! Die Stadtteilmütter sprechen Arabisch und Kurdisch und helfen bei Fragen des Alltags, der Erziehung, Kita und Schule und Integration. Spielmöglichkeiten für Kinder sind vorhanden.\n\nJeden 1. Freitag im Monat von 10-12:00 Uhr\n\nWann: immer 10 - 12 Uhr\nWo: Bei gutem Wetter i m Garten, sonst im Gartensaal\n\nAnmeldung / Kosten: Ohne Anmeldung und k ostenlos.",
+      "category": "Nachbarschaft",
+      "categories": [
+        "Nachbarschaft"
+      ],
+      "date": "2027-02-05",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/stadtteilm%C3%BCtter_mit_logo._6b1279bda06fb0.50030180.png",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "filzen-fuer-gross-und-klein-392fcd7f",
       "title": "Filzen für Groß und Klein",
       "description": "Filzen für Groß und Klein\n\nEin großer Haufen bunter Wolle, warmes Wasser, Seife, Freude am Handwerk – und schon entstehen die schönsten Dinge.\nDas Nassfilzen ist ein sehr altes Handwerk. Die Wolle kann mit dieser Technik zu einem sehr festen und haltbaren Filz verarbeitet werden. In den Kursen könnt ihr Taschen, Sitzkissen, Kleidung, Dekorationen, Spielzeuge und vieles mehr selber herstellen.\n\nDie Kurse sind für Erwachsene und Kinder ab acht Jahren geeignet. Vorkenntnisse sind nicht erforderlich.\n\nKosten:\n\nFreitags: 33€\nSonnabends: 45€\nbeide Tage: 65€\nPreise inklusive Material\nErmäßigung auf Anfrage\n\nAnmeldung und Infos : Franziska 0177 3265082 (Ermäßigung auf Anfrage)",
@@ -13114,6 +13207,37 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "sprechen-zuhoeren-wir-wollen-s-def236b6",
+      "title": "Sprechen \u0026 Zuhören: Wir wollen´s wissen!",
+      "description": "Thema: „Habe ich überhaupt noch etwas zu sagen? Wo kann ich mitreden – und wo nicht?“\n\nWie wollen wir miteinander leben? Was muss sich ändern – und wie können wir das gemeinsam angehen? Zwei Abende im Stadtteilzentrum, an denen wir mit unseren Nachbar*innen ins Gespräch kommen.\nWir reden miteinander statt übereinander. Jede*r bekommt gleich viel Zeit zum Sprechen und Zuhören. Niemand wird bewertet. So entsteht Raum für neue Gedanken und überraschende Perspektiven – und das Ganze bleibt kurzweilig!\n\nFolgetermin am 10.3.27 mit dem Thema : „Wie geht's mir mit Menschen, die anders denken als ich? Wo fängt Ausgrenzung an? Und was wünsche ich mir für das Zusammenleben in meiner Nachbarschaft?“ 18:00–19:30 Uhr\n\nKomm vorbei!\nWer weiß, was entstehen kann, wenn wir uns wirklich zuhören?\n\n„Sprechen \u0026 Zuhören“ ist ein moderiertes Dialogformat von Mehr Demokratie e. V.",
+      "category": "Nachbarschaft",
+      "categories": [
+        "Nachbarschaft"
+      ],
+      "date": "2027-02-10",
+      "startTime": "18:00",
+      "endTime": "19:30",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/websitebilder_sprechen_und_zuh%C3%B6ren_oder_mediation_2.png",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
