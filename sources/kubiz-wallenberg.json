@@ -48,7 +48,8 @@
   "daysAhead": 120,
   "images": true,
   "status": {
-    "lastAttempt": "2026-12-18T17:18:59Z",
-    "lastSuccess": "2026-12-18T17:18:59Z"
+    "lastAttempt": "2026-12-18T21:31:58Z",
+    "lastSuccess": "2026-12-18T17:18:59Z",
+    "lastError": "fetch https://www.kubiz-wallenberg.de/?feed=rss2: Get \"https://www.kubiz-wallenberg.de/?feed=rss2\": dial tcp 194.117.254.53:443: connect: connection refused"
   }
 }

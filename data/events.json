@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-18T17:19:01.463331138Z",
+  "generatedAt": "2026-12-18T21:32:03.935108565Z",
   "events": [
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-2fe72f27",
@@ -332,36 +332,6 @@
       "cancelled": false
     },
     {
-      "id": "heimsuchung-eine-jahrhundertgeschichte-31c92b0f",
-      "title": "Heimsuchung - Eine Jahrhundertgeschichte",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-18",
-      "startTime": "18:45",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/heimsuchung",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "zwischen-den-welten-a92c3285",
       "title": "Zwischen den Welten",
       "description": "D 2026 | 103 min | Spielfilm | R: Nader Saeivar | Murad lebt mit seiner Frau Leyla und dem gemeinsamen Sohn in Berlin.",
@@ -417,36 +387,6 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "nur-getraeumt-2a9e67e1",
-      "title": "Nur geträumt",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-18",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/nur-getraeumt",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
