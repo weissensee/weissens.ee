@@ -1,557 +1,7 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-17T21:44:41.47580771Z",
+  "generatedAt": "2026-12-18T03:44:58.85490984Z",
   "events": [
-    {
-      "id": "kinderbauernhof-knirpsenfarm-geoeffnet-00d82262",
-      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
-      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
-      "category": "Natur",
-      "categories": [
-        "Natur"
-      ],
-      "date": "2026-12-17",
-      "startTime": "09:00",
-      "endTime": "16:30",
-      "location": {
-        "name": "Kinderbauernhof Knirpsenfarm",
-        "address": "Malchower Chaussee 2, 13051 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Malchower Grashüpfer e.V.",
-      "url": "https://knirpsenfarm-berlin.de/",
-      "source": "inbox",
-      "sources": [
-        "inbox"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "baby-cafe-5a7aefbc",
-      "title": "Baby-Café",
-      "description": "Für Menschen mit Babys in allen Familienkonstellationen\n\nOhne Anmeldung\n\nDas Babycafé ist ein offenes Austauschformat für frisch gewordene oder werdende Eltern. Hier …",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-17",
-      "startTime": "10:00",
-      "endTime": "11:30",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Café, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/baby-cafe/?wcs_timestamp=1797501600",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "singen-mit-kleinkind-9b665e47",
-      "title": "Singen mit Kleinkind",
-      "description": "Für Erwachsene mit Kleinkindern von 1-2 Jahren\n\nWir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Es gibt klingendes Spielzeug und Percussion-Instrumente. Noten und Texte sind vorhanden, bringt aber gerne eure Liedideen mit.\n\n\u003c!-- /...",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-17",
-      "startTime": "10:00",
-      "endTime": "10:30",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/singen-klingen-2-2/?wcs_timestamp=1797501630",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "kalimba-rambazimba-51d11315",
-      "title": "KALIMBA RAMBAZIMBA!",
-      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-17",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-17/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "offenes-atelier-malen-nach-sound-9819b9a7",
-      "title": "Offenes Atelier, Malen nach Sound",
-      "description": "Dienstag: 11-14 Uhr | Donnerstag: 11-14 Uhr | Durch Sounds ausgelöste seelische Regungen erkennen und visuell auf Papier artikulieren.",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-17",
-      "startTime": "11:00",
-      "endTime": "14:00",
-      "location": {
-        "name": "ATELIER Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/offenes-atelier-malen-nach-sound-2/2026-12-17/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2025/09/malen-nach-sound.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "initiative-faires-pankow-4da9548e",
-      "title": "Initiative Faires.Pankow",
-      "description": "Der Faire.Donnerstag ist ein neues wöchentliches Nachbarschaftsprojekt im Stadtteilzentrum Weißensee, das ökologische Nachhaltigkeit, soziale Teilhabe und gemeinschaftliches Handeln verbindet.\nImmer donnerstags wird das Haus zum Treffpunkt für alle, die teilen, helfen, tauschen oder einfach beisammen sein möchten.\n\nDas Herzstück ist das Fair.Café – immer von 14 bis 17 Uhr . Hier gibt es kostenlosen Kaffee, gerettete Lebensmittel, nette Gespräche und Raum für neue Ideen – ganz ohne Konsumzwang und Kostendruck, getragen vom Engagement Nachbarschaftsinitiative Faires.Pankow. Bringt gerne (Stoff)-Tüten, Dosen und andere lebensmittelsichere Behälter mit, um die geretteten Lebensmittel sicher zu transportieren. Achtung: Die geretteten Lebensmittel sind möglicherweise schon vor dem Ende der Veranstaltung vergriffen, je nach Menge und Rückfrage. Beginn der Ausgabe ist um 14 Uhr.\n\nIm Anschluss an das Fair.Café finden wechselnde Workshops, Aktionen und Veranstaltungen rund um Nachhaltigkeit, Reparatur, Upcycling oder Nachbarschaftsprojekte statt. Hier können sich alle einbringen, mitmachen oder selbst etwas auf die Beine stellen. Wie mitmachen? Komm vorbei – mit deiner Idee! Ob beim …",
-      "category": "Beratung",
-      "categories": [
-        "Nachbarschaft"
-      ],
-      "date": "2026-12-17",
-      "startTime": "14:00",
-      "endTime": "17:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/faircafe%CC%81.png",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "aus-der-tonne-f942254d",
-      "title": "Aus der Tonne",
-      "description": "Ein Upcycling- und Kreativangebot für Kinder ab 4 Jahren und Bezugspersonen\n\nOhne Anmeldung\n\nHolt euren Müll, Rammsch und Schrott aus der Tonne! Gemeinsam machen wir …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-17",
-      "startTime": "16:00",
-      "endTime": "17:30",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Kreativwerkstatt (Untergeschoss), Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/sprechstunde-familienrecht/?wcs_timestamp=1797523200",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "offene-beratung-c200292c",
-      "title": "Offene Beratung",
-      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-17",
-      "startTime": "16:00",
-      "endTime": "17:00",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/offene-beratung/?wcs_timestamp=1797523200",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "advents-umzug-mit-hirsch-heinrich-c4589906",
-      "title": "Advents-Umzug mit Hirsch Heinrich",
-      "description": "Hirsch Heinrich führt einen langen Lieder-Zug von der Wolfdietrich-Schnurre-Bibliothek zum Antonplatz an. Gemeinsam mit Bläserensemble und Kinderchor der Musikschule und dem Bläserensemble der Ev. Gemeinde lädt er alle Weißenseerinnen und Weißenseer zum Adventssingen ein.\n\n16:30 Uhr Umzug von der Wolfdietrich-Schnurre-Bibliothek zum Antonplatz\n17:00 Uhr Adventssingen auf dem Antonplatz\n\nBarrierefreier Zugang.",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-17",
-      "startTime": "16:30",
-      "endTime": "",
-      "location": {
-        "name": "Wolfdietrich-Schnurre-Bibliothek",
-        "address": "Bizetstraße 41, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Weißenseer Kultursommer",
-      "url": "https://weissensee-kultur.de/events/advents-umzug-mit-hirsch-heinrich/?occurrence=2026-12-17",
-      "source": "inbox",
-      "sources": [
-        "inbox"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "broken-english-94d52a85",
-      "title": "Broken English",
-      "description": "GB 2025 | 98 min | Dokumentarfilm | R: Jane Pollard und Iain Forsyth | OmU | Eine außergewöhnliche Künstlerin bekommt eine außergewöhnliche Doku: »Broken English« über und mit der Musikerin und Schauspielerin Marianne Faithful",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-17",
-      "startTime": "17:00",
-      "endTime": "19:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/broken-english/2026-12-17/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Broken-English.png",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "after-work-videodome-79273053",
-      "title": "AFTER WORK VIDEODOME",
-      "description": "Nach der Arbeit ist vor der Party",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-17",
-      "startTime": "18:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 11.34
-      },
-      "organizer": "PETER EDEL",
-      "url": "https://www.peteredel.de/events/after-work-videodome-00011/",
-      "image": "https://www.peteredel.de/assets/images/events/00011.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "elternraum-959f8b56",
-      "title": "ElternRaum",
-      "description": "Dein Raum für Austausch, Entlastung und neue Impulse im Familienalltag\n\nMit oder ohne Anmeldung\n\nElternRaum ist eine …",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-17",
-      "startTime": "18:00",
-      "endTime": "19:30",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/durchatmen/?wcs_timestamp=1797530400",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": true
-    },
-    {
-      "id": "repariererei-fce10c10",
-      "title": "Repariererei",
-      "description": "Du hast ein altes oder kaputtes Lieblingsstück zu Hause? Du möchtest es reparieren, aber dir fehlen die Werkzeuge oder das Know-How? Du tüftelst gern und hast Lust, dein Wissen mit anderen zu teilen? Dann komm doch zur Repariererei! Ob platter Reifen, Wackelkontakt oder loses Stuhlbein - unsere erfahrenen Ehrenamtlichen beraten und unterstützen Dich. Wir haben Werkzeuge vor Ort.\nJeden 1. und 3. Donnerstag von 18 – 20 Uhr Im Kreativraum (UG)\nAnsprechpersonen: Franziska, Rouven \u0026 Thomas\nInfo: 0177 3265082 oder reparierbar-stz@mail.de\nKostenbeitrag: Spenden",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-17",
-      "startTime": "18:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/repariererei.jpg",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "schwangerengruppe-3f49f4bd",
-      "title": "Schwangerengruppe",
-      "description": "Austausch und Impulse für alle schwangere Menschen\n\nMit Anmeldung\n\nKostenfrei\n\nDie Schwangerengruppe bietet …",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-17",
-      "startTime": "18:00",
-      "endTime": "19:00",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/schwangerengruppe/?wcs_timestamp=1797530400",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "zwischen-den-welten-cfa63878",
-      "title": "Zwischen den Welten",
-      "description": "D 2026 | 103 min | Spielfilm | R: Nader Saeivar | Murad lebt mit seiner Frau Leyla und dem gemeinsamen Sohn in Berlin.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-17",
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/zwischen-den-welten/2026-12-17/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Zwischen-den-Welten_copyright.Neue-Visonen-Filmverleih.png",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "anarchisch-queer-tanzbar-hoerbuchpremier-bf4cf165",
-      "title": "Anarchisch, queer \u0026 tanzbar. Hörbuchpremiere mit Else Buschheuer \u0026 Moritz Hering",
-      "description": "Rund 25 Jahre nach dem legendären Bestseller »Ruf!Mich!An!« bricht Else Buschheuer erneut radikal mit allen Konventionen.",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-17",
-      "startTime": "19:30",
-      "endTime": "21:30",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 5
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/anarchisch-queer-tanzbar-hoerbuchpremiere-mit-else-buschheuer-moritz-hering/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Tango_ex@frau.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "siki-tut-tuerkischsprachige-schwarze-kom-53484736",
-      "title": "SIKI TUT - Türkischsprachige schwarze Komödie",
-      "description": "SIKI TUT ist eine rasante schwarze Komödie von Uğur Karabulut. Ein eigentlich ganz normaler Tag im Leben von Aslı und Zafer gerät völlig außer Kontrolle, als ein bewaffneter Fremder die Wohnung betritt.",
-      "category": "Theater",
-      "categories": [
-        "Theater"
-      ],
-      "date": "2026-12-17",
-      "startTime": "19:30",
-      "endTime": "",
-      "location": {
-        "name": "Theater im Delphi",
-        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Theater im Delphi",
-      "url": "https://theater-im-delphi.de/programm/index.php?prod=576",
-      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/SIKI_TUT.jpeg",
-      "source": "theater-im-delphi",
-      "sources": [
-        "theater-im-delphi"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "nur-getraeumt-d6ac47a3",
-      "title": "Nur geträumt",
-      "description": "F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toledano | DF | 1985, ein Vorort von Paris: Bei Familie Dayan herrscht der ganz normale Wahnsinn.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-17",
-      "startTime": "21:00",
-      "endTime": "23:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-17/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Nur-getrauumt_copyright.Weltkino-Filmverleih.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-2fe72f27",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
@@ -4246,6 +3696,37 @@
       "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
       "url": "https://www.stz-weissensee.de/veranstaltungen.html",
       "image": "https://www.stz-weissensee.de/images/jevents/6000x450/webiste.png",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "initiative-faires-pankow-0ff4783b",
+      "title": "Initiative Faires.Pankow",
+      "description": "Der Faire.Donnerstag ist ein neues wöchentliches Nachbarschaftsprojekt im Stadtteilzentrum Weißensee, das ökologische Nachhaltigkeit, soziale Teilhabe und gemeinschaftliches Handeln verbindet.\nImmer donnerstags wird das Haus zum Treffpunkt für alle, die teilen, helfen, tauschen oder einfach beisammen sein möchten.\n\nDas Herzstück ist das Fair.Café – immer von 14 bis 17 Uhr . Hier gibt es kostenlosen Kaffee, gerettete Lebensmittel, nette Gespräche und Raum für neue Ideen – ganz ohne Konsumzwang und Kostendruck, getragen vom Engagement Nachbarschaftsinitiative Faires.Pankow. Bringt gerne (Stoff)-Tüten, Dosen und andere lebensmittelsichere Behälter mit, um die geretteten Lebensmittel sicher zu transportieren. Achtung: Die geretteten Lebensmittel sind möglicherweise schon vor dem Ende der Veranstaltung vergriffen, je nach Menge und Rückfrage. Beginn der Ausgabe ist um 14 Uhr.\n\nIm Anschluss an das Fair.Café finden wechselnde Workshops, Aktionen und Veranstaltungen rund um Nachhaltigkeit, Reparatur, Upcycling oder Nachbarschaftsprojekte statt. Hier können sich alle einbringen, mitmachen oder selbst etwas auf die Beine stellen. Wie mitmachen? Komm vorbei – mit deiner Idee! Ob beim …",
+      "category": "Beratung",
+      "categories": [
+        "Nachbarschaft"
+      ],
+      "date": "2026-12-24",
+      "startTime": "14:00",
+      "endTime": "17:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/faircafe%CC%81.png",
       "source": "stadtteilzentrum-weissensee",
       "sources": [
         "stadtteilzentrum-weissensee"
@@ -11757,6 +11238,160 @@
       "cancelled": false
     },
     {
+      "id": "sieben-kreise-der-hoelle-3c053777",
+      "title": "Sieben Kreise der Hölle",
+      "description": "D 2026, 94 min | Dokumentarfilm | R: Andrzej Klamt | Frank Amann | OmU | Sie waren Studierende, Banker oder Schauspieler. Nach dem Angriff Russlands auf die Ukraine entschieden sie sich, freiwillig in den Krieg zu ziehen.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-17",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/sieben-kreise-der-hoelle/2027-01-17/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Sieben-Kreise-der-Hoelle_Fotograf-Frank-Amann.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "im-dunkeln-liegt-ein-lied-73a24fc5",
+      "title": "Im Dunkeln liegt ein Lied",
+      "description": "Von Jennifer Frank und Marie Bonnet | „Träumen will ich – schlafen aber nicht!“ Gute Nacht! Augen zu! Licht aus! Und dann?",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-01-17",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 5
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/im-dunkeln-liegt-ein-lied-2/2027-01-17/",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "guten-abend-du-schoene-b114e97f",
+      "title": "Guten Abend, du Schöne",
+      "description": "D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 erschien Maxie Wanders »Guten Morgen, du Schöne« und wurde zu einem der berühmtesten Bücher der DDR.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-17",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027-01-17/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Guten-Abend_copyright.Salzgeber.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "alfie-der-verfuehrer-laesst-schoen-f9e305c6",
+      "title": "Alfie – Der Verführer lässt schön grüßen",
+      "description": "UK 1966 | 114 min | Spielfilm | R: Lewis Gilbert | Ein bissiges, unwiderstehliches Meisterwerk des Swinging London – getragen von einer elektrisierenden Glanzleistung des jungen Michael Caine, der mit diesem Film zum Weltstar aufstieg.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-17",
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/alfie-der-verfuehrer-laesst-schoen-gruessen/2027-01-17/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Alfie_copyright.Park-Circus.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "ink-6c9a0859",
+      "title": "Ink",
+      "description": "UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU | London im November 1969: Als der Journalist und Außenseiter Larry Lamb (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens Rupert Murdoch (Guy Pearce) trifft",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-17",
+      "startTime": "21:00",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-17/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Ink_copyright.studiocanal.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-dd6bb4f7",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
       "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
@@ -13812,6 +13447,96 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "kinderbauernhof-knirpsenfarm-geoeffnet-bf320edc",
+      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
+      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
+      "category": "Natur",
+      "categories": [
+        "Natur"
+      ],
+      "date": "2027-02-16",
+      "startTime": "09:00",
+      "endTime": "16:30",
+      "location": {
+        "name": "Kinderbauernhof Knirpsenfarm",
+        "address": "Malchower Chaussee 2, 13051 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Malchower Grashüpfer e.V.",
+      "url": "https://knirpsenfarm-berlin.de/",
+      "source": "inbox",
+      "sources": [
+        "inbox"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "wochenmarkt-antonplatz-83a21143",
+      "title": "Wochenmarkt Antonplatz",
+      "description": "Wochenmarkt auf dem Antonplatz, dienstags und freitags. An Feiertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter bestätigt).",
+      "category": "Markt",
+      "categories": [
+        "Markt"
+      ],
+      "date": "2027-02-16",
+      "startTime": "09:00",
+      "endTime": "18:00",
+      "location": {
+        "name": "Wochenmarkt Antonplatz",
+        "address": "Antonplatz, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "url": "https://www.openstreetmap.org/node/12356318726",
+      "source": "inbox",
+      "sources": [
+        "inbox"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "offene-frage-und-austauschrunde-fuer-559bbdb5",
+      "title": "Offene Frage- und Austauschrunde für Mitglieder",
+      "description": "",
+      "category": "Nachbarschaft",
+      "categories": [
+        "Nachbarschaft"
+      ],
+      "date": "2027-02-16",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/freizeithaus_e.v..png",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
