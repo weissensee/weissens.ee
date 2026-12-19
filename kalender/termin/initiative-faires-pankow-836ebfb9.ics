@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:initiative-faires-pankow-836ebfb9@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270107T143000
+DTEND;TZID=Europe/Berlin:20270107T163000
+SUMMARY:Initiative Faires.Pankow
+DESCRIPTION:Der Faire.Donnerstag ist ein neues wöchentliches Nachbarschaft
+ sprojekt im Stadtteilzentrum Weißensee\, das ökologische Nachhaltigkeit\
+ , soziale Teilhabe und gemeinschaftliches Handeln verbindet.\nImmer donner
+ stags wird das Haus zum Treffpunkt für alle\, die teilen\, helfen\, tausc
+ hen oder einfach beisammen sein möchten.\n\nDas Herzstück ist das Fair.C
+ afé – immer von 14:30 bis 16:30 Uhr . Hier gibt es kostenlosen Kaffee\,
+  gerettete Lebensmittel\, nette Gespräche und Raum für neue Ideen – ga
+ nz ohne Konsumzwang und Kostendruck\, getragen vom Engagement Nachbarschaf
+ tsinitiative Faires.Pankow. Bringt gerne (Stoff)-Tüten\, Dosen und andere
+  lebensmittelsichere Behälter mit\, um die geretteten Lebensmittel sicher
+  zu transportieren. Achtung: Die geretteten Lebensmittel sind möglicherwe
+ ise schon vor dem Ende der Veranstaltung vergriffen\, je nach Menge und R
+ ückfrage. Beginn der Ausgabe ist um 14:30 Uhr.\n\nIm Anschluss an das Fai
+ r.Café finden wechselnde Workshops\, Aktionen und Veranstaltungen rund um
+  Nachhaltigkeit\, Reparatur\, Upcycling oder Nachbarschaftsprojekte statt.
+  Hier können sich alle einbringen\, mitmachen oder selbst etwas auf die B
+ eine stellen. Wie mitmachen? Komm vorbei – mit deiner Idee! Ob …
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Beratung
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+END:VCALENDAR

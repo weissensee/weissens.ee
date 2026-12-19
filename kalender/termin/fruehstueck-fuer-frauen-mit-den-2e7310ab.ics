@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fruehstueck-fuer-frauen-mit-den-2e7310ab@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270108T100000
+DTEND;TZID=Europe/Berlin:20270108T120000
+SUMMARY:Frühstück für Frauen mit den Stadtteilmüttern Pankow
+DESCRIPTION:Die Stadtteilmütter laden Euch herzlich zu einem Frühstück i
+ m Stadtteilzentrum ein. Es gibt viele Köstlichkeiten! Die Stadtteilmütte
+ r sprechen Arabisch und Kurdisch und helfen bei Fragen des Alltags\, der E
+ rziehung\, Kita und Schule und Integration. Spielmöglichkeiten für Kinde
+ r sind vorhanden.\n\nNächster Termin: 05.02.27 immer 10 - 12 Uhr\nWeitere
+  Termine folgen\n\nWo: Bei gutem Wetter i m Garten\, sonst im Gartensaal\n
+ \nAnmeldung / Kosten: Ohne Anmeldung und k ostenlos.
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+END:VCALENDAR

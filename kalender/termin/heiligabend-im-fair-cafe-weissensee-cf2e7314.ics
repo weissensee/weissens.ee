@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20250330T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20251026T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:heiligabend-im-fair-cafe-weissensee-cf2e7314@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261224T140000
+DTEND;TZID=Europe/Berlin:20261224T160000
+SUMMARY:Heiligabend im Fair.Café Weißensee
+DESCRIPTION:Am 24. Dezember von 14 bis 16 Uhr laden wir Dich zu einem gemü
+ tlichen Nachmittag mit Musik\, Kaffee und Zeit zum Plaudern ein. Für Spei
+ s und Trank ist gesorgt. Alles ist für Dich kostenlos. Ob du allein komms
+ t oder jemanden mitbringst – wir freuen uns auf dich!\n\nAuch an Heiliga
+ bend nehmen wir gerettete Lebensmittel an und geben sie weiter. Wenn Du Lu
+ st hast mitzuhelfen\, melde Dich gerne unter info@frei-zeit-haus.de an.\n\
+ nEine Anmeldung ist willkommen\, aber kein Muss.\n\nEine gemeinsame Verans
+ taltung der Initiative Faires.Pankow und des Stadtteilzentrums Weißensee.
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+END:VCALENDAR

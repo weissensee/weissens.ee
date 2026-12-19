@@ -1,0 +1,33 @@
+{
+  "name": "weissens.ee",
+  "title": "weissens.ee – Events in Weißensee",
+  "description": "Der Event-Kalender für Berlin-Weißensee. Finde Märkte, Konzerte, Workshops und mehr in deinem Kiez.",
+  "baseUrl": "https://weissens.ee",
+  "timezone": "Europe/Berlin",
+  "language": "de",
+  "themeColor": "#17383D",
+  "shortName": "weissens.ee",
+  "issuesUrl": "https://github.com/weissensee/weissens.ee/issues",
+  "feeds": {
+    "all": "kalender/alle.ics",
+    "categories": {
+      "Beratung": "kalender/kategorie/beratung.ics",
+      "Blutspende": "kalender/kategorie/blutspende.ics",
+      "Kino": "kalender/kategorie/kino.ics",
+      "Kulinarik": "kalender/kategorie/kulinarik.ics",
+      "Kultur": "kalender/kategorie/kultur.ics",
+      "Kunst": "kalender/kategorie/kunst.ics",
+      "Markt": "kalender/kategorie/markt.ics",
+      "Musik": "kalender/kategorie/musik.ics",
+      "Nachbarschaft": "kalender/kategorie/nachbarschaft.ics",
+      "Natur": "kalender/kategorie/natur.ics",
+      "Spielen": "kalender/kategorie/spielen.ics",
+      "Sport": "kalender/kategorie/sport.ics",
+      "Tanz": "kalender/kategorie/tanz.ics",
+      "Theater": "kalender/kategorie/theater.ics",
+      "Unkategorisiert": "kalender/kategorie/unkategorisiert.ics"
+    },
+    "places": "kalender/ort/",
+    "events": "kalender/termin/"
+  }
+}

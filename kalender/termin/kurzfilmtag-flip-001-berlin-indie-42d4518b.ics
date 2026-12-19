@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20250330T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20251026T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:kurzfilmtag-flip-001-berlin-indie-42d4518b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T190000
+DTEND;TZID=Europe/Berlin:20261221T210000
+SUMMARY:Kurzfilmtag Flip #001: Berlin Indie Animation Serie – Unabhängig
+ e Animationen aus aller Welt
+DESCRIPTION:Die Auftaktveranstaltung der neuen Berliner Filmreihe flip prä
+ sentiert eine facettenreiche Auswahl unabhängiger\, künstlerischer und e
+ xperimenteller Animationsfilme aus Ägypten\, Brasilien\, Bulgarien\, Chin
+ a\, Großbritannien\, Österreich\, der Schweiz\, der Türkei und Belgien.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kurzfilmtag-flip-001-berlin-
+ indie-animation-serie-unabhaengige-animationen-aus-aller-welt/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:kamishibai-erzaehltheater-235b61f2@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270215T163000
+SUMMARY:Kamishibai Erzähltheater
+DESCRIPTION:Immer montags (außer in den Sommerferien) um 16:30 in der Kind
+ erbibliothek am Podest\nWir haben viele spannende und lustige Geschichten 
+ für neugierige Kinder parat - abwechselnd auf Deutsch (jeden 1. und 3. Mo
+ ntag des Monats) und *auch mehrsprachig* (jeden 2. und 4. Montag des Monat
+ s)\n\nEine Anmeldung ist nicht nötig\, kommt einfach vorbei - wir freuen 
+ uns auf euch!\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhtt
+ ps://www.berlin.de/land/kalender/index.php?c=22&detail=241924
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#kamishibai-erzaehltheater-235b61f2
+END:VEVENT
+END:VCALENDAR

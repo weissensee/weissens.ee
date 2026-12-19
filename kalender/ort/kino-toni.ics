@@ -1,0 +1,407 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:weissens.ee – Kino Toni
+X-WR-CALDESC:Der Event-Kalender für Berlin-Weißensee. Finde Märkte\, Kon
+ zerte\, Workshops und mehr in deinem Kiez.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20250330T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20251026T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:wild-horse-nine-b28a08a1@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261219T191500
+SUMMARY:Wild Horse Nine
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/wild-horse-nine
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-b5fb8ded@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261219T194500
+SUMMARY:Nur geträumt
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/nur-getraeumt
+END:VEVENT
+BEGIN:VEVENT
+UID:spatzenkino-am-wochenende-tierisches-fes-477a20a0@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T110000
+SUMMARY:Spatzenkino am Wochenende: Tierisches Fest
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/programm/
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-7318c659@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T114500
+SUMMARY:Nur geträumt
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/nur-getraeumt
+END:VEVENT
+BEGIN:VEVENT
+UID:spatzenkino-am-wochenende-tierisches-fes-b92b5446@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T130000
+SUMMARY:Spatzenkino am Wochenende: Tierisches Fest
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/programm/
+END:VEVENT
+BEGIN:VEVENT
+UID:wie-verhext-d4754345@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T141500
+SUMMARY:Wie verhext
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/wie-verhext
+END:VEVENT
+BEGIN:VEVENT
+UID:angry-birds-3-der-film-dfb4cdc7@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T150000
+SUMMARY:Angry Birds 3 - Der Film - Preview
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:wie-verhext-99b0fd0f@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T164500
+SUMMARY:Wie verhext
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/wie-verhext
+END:VEVENT
+BEGIN:VEVENT
+UID:lieblingsmenschen-f020715c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T171500
+SUMMARY:Lieblingsmenschen
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/lieblingsmenschen
+END:VEVENT
+BEGIN:VEVENT
+UID:heimsuchung-eine-jahrhundertgeschichte-792be111@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T191500
+SUMMARY:Heimsuchung - Eine Jahrhundertgeschichte
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/heimsuchung
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-99a41a58@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T194500
+SUMMARY:Nur geträumt
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/nur-getraeumt
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-d877e1329d80cdab@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T143000
+RRULE:FREQ=DAILY;COUNT=3
+SUMMARY:Wie verhext
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/wie-verhext
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-96f5b05e@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T150000
+SUMMARY:Nur geträumt
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/nur-getraeumt
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-c3c6d4ee7b7c6969@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T170000
+RRULE:FREQ=DAILY;COUNT=3
+SUMMARY:Wie verhext
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/wie-verhext
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-4550c28ef10454bd@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T173000
+RRULE:FREQ=DAILY;COUNT=3
+SUMMARY:Lieblingsmenschen
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/lieblingsmenschen
+END:VEVENT
+BEGIN:VEVENT
+UID:wild-horse-nine-97165e57@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T193000
+SUMMARY:Wild Horse Nine
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/wild-horse-nine
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-15fb08cdaff4c6e3@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T200000
+RRULE:FREQ=DAILY;COUNT=3
+SUMMARY:Nur geträumt
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/nur-getraeumt
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-684d9e41@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261222T150000
+SUMMARY:Nur geträumt
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/nur-getraeumt
+END:VEVENT
+BEGIN:VEVENT
+UID:heimsuchung-eine-jahrhundertgeschichte-cb62f2a3@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261222T193000
+SUMMARY:Heimsuchung - Eine Jahrhundertgeschichte
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/heimsuchung
+END:VEVENT
+BEGIN:VEVENT
+UID:der-frechste-troll-der-welt-9cb03a0b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261223T101500
+SUMMARY:Der frechste Troll der Welt
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/der-frechste-troll-der-welt
+END:VEVENT
+BEGIN:VEVENT
+UID:angry-birds-3-der-film-64d352a5@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261223T104500
+SUMMARY:Angry Birds 3 - Der Film
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:angry-birds-3-der-film-1dc00b61@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261223T121500
+SUMMARY:Angry Birds 3 - Der Film
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:die-schule-der-magischen-tiere-fa5d83b3@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261223T130000
+SUMMARY:Die Schule der magischen Tiere 2
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/die-schule-der-magischen-tiere-2
+END:VEVENT
+BEGIN:VEVENT
+UID:angry-birds-3-der-film-868532f8@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261223T151500
+SUMMARY:Angry Birds 3 - Der Film
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:wild-horse-nine-0e66cdc3@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261223T193000
+SUMMARY:Wild Horse Nine
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/wild-horse-nine
+END:VEVENT
+BEGIN:VEVENT
+UID:angry-birds-3-der-film-21c0446b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261224T130000
+SUMMARY:Angry Birds 3 - Der Film
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:angry-birds-3-der-film-c703d365@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261224T151500
+SUMMARY:Angry Birds 3 - Der Film
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-d31c10be@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261224T173000
+SUMMARY:Kochschule Schwarz
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/kochschule-schwarz
+END:VEVENT
+BEGIN:VEVENT
+UID:comedie-fran-aise-8a2b861f@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261224T200000
+SUMMARY:Comédie Française
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/comedie-francaise
+END:VEVENT
+BEGIN:VEVENT
+UID:angry-birds-3-der-film-13672eb6@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261231T130000
+SUMMARY:Angry Birds 3 - Der Film
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:angry-birds-3-der-film-9eb8617b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261231T151500
+SUMMARY:Angry Birds 3 - Der Film
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-3b67a47b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261231T173000
+SUMMARY:Kochschule Schwarz
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/kochschule-schwarz
+END:VEVENT
+BEGIN:VEVENT
+UID:comedie-fran-aise-e1adc69c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261231T200000
+SUMMARY:Comédie Française
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/comedie-francaise
+END:VEVENT
+BEGIN:VEVENT
+UID:kinogold-lieblingsmenschen-efec2abd@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270115T140000
+SUMMARY:Kinogold: Lieblingsmenschen
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/lieblingsmenschen
+END:VEVENT
+BEGIN:VEVENT
+UID:spatzenkino-am-wochenende-winterzauber-43ce391f@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270124T110000
+SUMMARY:Spatzenkino am Wochenende: Winterzauber
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/spatzenkino
+END:VEVENT
+BEGIN:VEVENT
+UID:toni-filmclub-erinnern-an-herrmann-a17a4ebd@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270127T180000
+SUMMARY:Toni Filmclub: Erinnern an Herrmann Zschoche - Bürgschaft für ein
+  Jahr
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/programm/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinogold-berlin-ecke-schoenhauser-8832fd38@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270219T140000
+SUMMARY:Kinogold: Berlin\, Ecke Schönhauser
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/programm/
+END:VEVENT
+BEGIN:VEVENT
+UID:spatzenkino-am-wochenende-schneevergnueg-7bd50864@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270221T110000
+SUMMARY:Spatzenkino am Wochenende: Schneevergnügen
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/programm/
+END:VEVENT
+BEGIN:VEVENT
+UID:spatzenkino-am-wochenende-fruehlingsgefu-4662e089@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270307T110000
+SUMMARY:Spatzenkino am Wochenende: Frühlingsgefühle
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/programm/
+END:VEVENT
+END:VCALENDAR

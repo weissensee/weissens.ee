@@ -1,0 +1,3353 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:weissens.ee – Kultur
+X-WR-CALDESC:Der Event-Kalender für Berlin-Weißensee. Finde Märkte\, Kon
+ zerte\, Workshops und mehr in deinem Kiez.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20250330T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20251026T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:serie-bfbbfd912843f3e3@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261219T110000
+DTEND;TZID=Europe/Berlin:20261219T200000
+RRULE:FREQ=DAILY;COUNT=23
+EXDATE;TZID=Europe/Berlin:20261224T110000,20261225T110000
+SUMMARY:KALIMBA RAMBAZIMBA!
+DESCRIPTION:Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 
+ 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig ins
+ piriert\, miteinander gelacht\, voneinander gelernt und einander zugehört
+ .
+LOCATION:GALERIE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kunst
+URL:https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-1
+ 9/
+END:VEVENT
+BEGIN:VEVENT
+UID:upcycling-naehwerkstatt-b83f6f12@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261219T140000
+DTEND;TZID=Europe/Berlin:20261219T180000
+SUMMARY:Upcycling Nähwerkstatt
+DESCRIPTION:Jeden Samstag | 14 – 18 Uhr | Upcycling Nähwerkstatt mit Ste
+ fanie Schulz. Bringt Eure Kleidungsstücke mit. Unter fachgerechter Anleit
+ ung könnt ihr Eure Kleidung ändern\, upcyclen oder umgestalten.
+LOCATION:ATELIER Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://brotfabrik-berlin.de/veranstaltung/upcycling-naehwerkstatt/2026
+ -12-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:das-land-in-dem-ich-f369d858@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261219T150000
+DTEND;TZID=Europe/Berlin:20261219T170000
+SUMMARY:Das Land\, in dem ich geboren bin
+DESCRIPTION:D 2001 | 77 min | Dokumentarfilm | R: Marc Becker | Hansi Breie
+ r | OmU | Ein Film über Rumänien\, über den Osten und den Westen\, übe
+ r Gott und die Welt\, über zwei Mönche und vier Rumänen.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/das-land-in-dem-ich-geboren-
+ bin-2/2026-12-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:weihnachtskonzert-e72daa8a@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261219T160000
+DTEND;TZID=Europe/Berlin:20261219T180000
+SUMMARY:Weihnachtskonzert
+DESCRIPTION:Der Chor "Liedgut e. V." gibt ein Weihnachtskonzert im Stadttei
+ lzentrum.\nEintritt: 10\,00 € (Kinder 5\,00 €).
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Musik
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:broken-english-7737349b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261219T163000
+DTEND;TZID=Europe/Berlin:20261219T183000
+SUMMARY:Broken English
+DESCRIPTION:GB 2025 | 98 min | Dokumentarfilm | R: Jane Pollard und Iain Fo
+ rsyth | OmU | Eine außergewöhnliche Künstlerin bekommt eine außergewö
+ hnliche Doku: »Broken English« über und mit der Musikerin und Schauspie
+ lerin Marianne Faithful
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/broken-english/2026-12-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:zwischen-den-welten-93c2c5ee@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261219T181500
+DTEND;TZID=Europe/Berlin:20261219T200000
+SUMMARY:Zwischen den Welten
+DESCRIPTION:D 2026 | 103 min | Spielfilm | R: Nader Saeivar | Murad lebt mi
+ t seiner Frau Leyla und dem gemeinsamen Sohn in Berlin.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/zwischen-den-welten/2026-12-
+ 19/
+END:VEVENT
+BEGIN:VEVENT
+UID:wild-horse-nine-b28a08a1@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261219T191500
+SUMMARY:Wild Horse Nine
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/wild-horse-nine
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-b5fb8ded@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261219T194500
+SUMMARY:Nur geträumt
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/nur-getraeumt
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-winter-hop-10695b0a@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261219T200000
+SUMMARY:Berlin Winter Hop
+DESCRIPTION:Winter Ball 2026
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/berlin-winter-hop-104627/
+END:VEVENT
+BEGIN:VEVENT
+UID:jazz-am-helmholzplatz-das-lustige-69e8f76d@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261219T200000
+DTEND;TZID=Europe/Berlin:20261219T220000
+SUMMARY:Jazz am Helmholzplatz: Das Lustige Komponistinnen Quartett
+DESCRIPTION:Das Lustige Komponistinnen Quartett | Was passiert\, wenn verge
+ ssene Komponistinnen auf ein Jazzquartett treffen?
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/jazz-am-helmholzplatz-das-lu
+ stige-komponistinnen-quartett/
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-e7358333@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261219T211500
+DTEND;TZID=Europe/Berlin:20261219T231500
+SUMMARY:Nur geträumt
+DESCRIPTION:F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toled
+ ano | DF | 1985\, ein Vorort von Paris: Bei Familie Dayan herrscht der gan
+ z normale Wahnsinn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:klassische-adventsmatinee-mit-yannick-ra-f6ba833f@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T110000
+SUMMARY:Klassische Adventsmatinee mit Yannick Rafalimanana
+DESCRIPTION:Vorfestliche Klänge mit Flügel und Violine
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/klassische-adventsmatinee-mit-yannick-r
+ afalimanana-104403/
+END:VEVENT
+BEGIN:VEVENT
+UID:spatzenkino-am-wochenende-tierisches-fes-477a20a0@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T110000
+SUMMARY:Spatzenkino am Wochenende: Tierisches Fest
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/programm/
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-7318c659@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T114500
+SUMMARY:Nur geträumt
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/nur-getraeumt
+END:VEVENT
+BEGIN:VEVENT
+UID:spatzenkino-am-wochenende-tierisches-fes-b92b5446@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T130000
+SUMMARY:Spatzenkino am Wochenende: Tierisches Fest
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/programm/
+END:VEVENT
+BEGIN:VEVENT
+UID:wie-verhext-d4754345@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T141500
+SUMMARY:Wie verhext
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/wie-verhext
+END:VEVENT
+BEGIN:VEVENT
+UID:angry-birds-3-der-film-dfb4cdc7@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T150000
+SUMMARY:Angry Birds 3 - Der Film - Preview
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:das-grosse-advents-rudelsingen-bdae3362@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T160000
+SUMMARY:Das große Advents-Rudelsingen
+DESCRIPTION:Das Original aus Münster
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/das-grosse-advents-rudelsingen-00001/
+END:VEVENT
+BEGIN:VEVENT
+UID:wie-verhext-99b0fd0f@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T164500
+SUMMARY:Wie verhext
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/wie-verhext
+END:VEVENT
+BEGIN:VEVENT
+UID:broken-english-f2e1c018@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T171500
+DTEND;TZID=Europe/Berlin:20261220T190000
+SUMMARY:Broken English
+DESCRIPTION:GB 2025 | 98 min | Dokumentarfilm | R: Jane Pollard und Iain Fo
+ rsyth | OmU | Eine außergewöhnliche Künstlerin bekommt eine außergewö
+ hnliche Doku: »Broken English« über und mit der Musikerin und Schauspie
+ lerin Marianne Faithful
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/broken-english/2026-12-20/
+END:VEVENT
+BEGIN:VEVENT
+UID:lieblingsmenschen-f020715c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T171500
+SUMMARY:Lieblingsmenschen
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/lieblingsmenschen
+END:VEVENT
+BEGIN:VEVENT
+UID:heimsuchung-eine-jahrhundertgeschichte-792be111@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T191500
+SUMMARY:Heimsuchung - Eine Jahrhundertgeschichte
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/heimsuchung
+END:VEVENT
+BEGIN:VEVENT
+UID:zwischen-den-welten-938104ea@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T191500
+DTEND;TZID=Europe/Berlin:20261220T210000
+SUMMARY:Zwischen den Welten
+DESCRIPTION:D 2026 | 103 min | Spielfilm | R: Nader Saeivar | Murad lebt mi
+ t seiner Frau Leyla und dem gemeinsamen Sohn in Berlin.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/zwischen-den-welten/2026-12-
+ 20/
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-99a41a58@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T194500
+SUMMARY:Nur geträumt
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/nur-getraeumt
+END:VEVENT
+BEGIN:VEVENT
+UID:patrick-wolf-yulenite-ausverkauft-4efdedb6@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T200000
+SUMMARY:Patrick Wolf - Yulenite (Ausverkauft)
+DESCRIPTION:Patrick Wolfs mittlerweile traditionelles\, jährliches Winters
+ onnenwende-Konzert mit akustische Neuinterpretationen einiger seiner belie
+ btesten Werke neben traditionellen Winter- und Weihnachtsliedern\, die zus
+ ammen einen weitreichenden\, ganzheitlichen Liederzyklus aus Glocken\, Kla
+ vier und Streichern bilden.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=563
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-ddc0bf80@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T211500
+DTEND;TZID=Europe/Berlin:20261220T230000
+SUMMARY:Nur geträumt
+DESCRIPTION:F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toled
+ ano | DF | 1985\, ein Vorort von Paris: Bei Familie Dayan herrscht der gan
+ z normale Wahnsinn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-20/
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-d877e1329d80cdab@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T143000
+RRULE:FREQ=DAILY;COUNT=3
+SUMMARY:Wie verhext
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/wie-verhext
+END:VEVENT
+BEGIN:VEVENT
+UID:kreative-holzwerkstatt-49a87e96@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T150000
+DTEND;TZID=Europe/Berlin:20261221T180000
+SUMMARY:Kreative Holzwerkstatt
+DESCRIPTION:Für Kinder ab 4 Jahren in Begleitung einer erwachsenen Person\
+ n\nOhne Anmeldung\n\nKosten : Solidarische Materialkostenspende 1-5€\n\n
+ <!-- wp:paragraph ...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Holzwerk
+ statt (Untergeschoss)\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/winterliches-werken-und
+ -gestalten/?wcs_timestamp=1797865200
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-96f5b05e@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T150000
+SUMMARY:Nur geträumt
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/nur-getraeumt
+END:VEVENT
+BEGIN:VEVENT
+UID:strick-cafe-399be558@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T150000
+DTEND;TZID=Europe/Berlin:20261221T170000
+SUMMARY:Strick-Café
+DESCRIPTION:Für alle\, die Freude am Stricken haben\n\nOhne Anmeldung\n\nH
+ ast du Freude am Stricken und suchst Gleichgesinnte? Liegt bei dir zu Haus
+ e vielleicht ein angefangenes …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Café\, 
+ Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/strickcafe/?wcs_timesta
+ mp=1797865200
+END:VEVENT
+BEGIN:VEVENT
+UID:inklusiver-musikalischer-salon-68468061@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T170000
+DTEND;TZID=Europe/Berlin:20261221T190000
+SUMMARY:Inklusiver Musikalischer Salon
+LOCATION:Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://brotfabrik-berlin.de/veranstaltung/inklusiver-musikalischer-sal
+ on-2-2-2/2026-12-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-c3c6d4ee7b7c6969@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T170000
+RRULE:FREQ=DAILY;COUNT=3
+SUMMARY:Wie verhext
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/wie-verhext
+END:VEVENT
+BEGIN:VEVENT
+UID:kurzfilmtag-weihnachten-auf-duennem-eis-ea9fef8b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T173000
+DTEND;TZID=Europe/Berlin:20261221T193000
+SUMMARY:Kurzfilmtag – Weihnachten auf dünnem Eis
+DESCRIPTION:Vorreude\, schönste Freude: Das Weihnachtsfilmfestival präsen
+ tiert eine besondere Auswahl an Kurzfilmen aus dem deutschsprachigen Raum\
+ , die das traditionelle Bild der winterlichen Feiertage ordentlich auf den
+  Kopf stellen
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kurzfilmtag-weihnachten-auf-
+ duennem-eis/
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-4550c28ef10454bd@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T173000
+RRULE:FREQ=DAILY;COUNT=3
+SUMMARY:Lieblingsmenschen
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/lieblingsmenschen
+END:VEVENT
+BEGIN:VEVENT
+UID:defa-filmkueche-klubgespraech-76c363f5@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T190000
+SUMMARY:DEFA-Filmküche - Klubgespräch
+DESCRIPTION:mit Paul-Werner Wagner
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/defa-filmkueche-klubgespraech-00002/
+END:VEVENT
+BEGIN:VEVENT
+UID:kurzfilmtag-flip-001-berlin-indie-42d4518b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T190000
+DTEND;TZID=Europe/Berlin:20261221T210000
+SUMMARY:Kurzfilmtag Flip #001: Berlin Indie Animation Serie – Unabhängig
+ e Animationen aus aller Welt
+DESCRIPTION:Die Auftaktveranstaltung der neuen Berliner Filmreihe flip prä
+ sentiert eine facettenreiche Auswahl unabhängiger\, künstlerischer und e
+ xperimenteller Animationsfilme aus Ägypten\, Brasilien\, Bulgarien\, Chin
+ a\, Großbritannien\, Österreich\, der Schweiz\, der Türkei und Belgien.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kurzfilmtag-flip-001-berlin-
+ indie-animation-serie-unabhaengige-animationen-aus-aller-welt/
+END:VEVENT
+BEGIN:VEVENT
+UID:wild-horse-nine-97165e57@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T193000
+SUMMARY:Wild Horse Nine
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/wild-horse-nine
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-15fb08cdaff4c6e3@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T200000
+RRULE:FREQ=DAILY;COUNT=3
+SUMMARY:Nur geträumt
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/nur-getraeumt
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-abe4535b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T214500
+DTEND;TZID=Europe/Berlin:20261221T234500
+SUMMARY:Nur geträumt
+DESCRIPTION:F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toled
+ ano | DF | 1985\, ein Vorort von Paris: Bei Familie Dayan herrscht der gan
+ z normale Wahnsinn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-684d9e41@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261222T150000
+SUMMARY:Nur geträumt
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/nur-getraeumt
+END:VEVENT
+BEGIN:VEVENT
+UID:broken-english-64719205@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261222T170000
+DTEND;TZID=Europe/Berlin:20261222T190000
+SUMMARY:Broken English
+DESCRIPTION:GB 2025 | 98 min | Dokumentarfilm | R: Jane Pollard und Iain Fo
+ rsyth | OmU | Eine außergewöhnliche Künstlerin bekommt eine außergewö
+ hnliche Doku: »Broken English« über und mit der Musikerin und Schauspie
+ lerin Marianne Faithful
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/broken-english/2026-12-22/
+END:VEVENT
+BEGIN:VEVENT
+UID:zwischen-den-welten-b10981dc@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261222T190000
+DTEND;TZID=Europe/Berlin:20261222T210000
+SUMMARY:Zwischen den Welten
+DESCRIPTION:D 2026 | 103 min | Spielfilm | R: Nader Saeivar | Murad lebt mi
+ t seiner Frau Leyla und dem gemeinsamen Sohn in Berlin.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/zwischen-den-welten/2026-12-
+ 22/
+END:VEVENT
+BEGIN:VEVENT
+UID:heimsuchung-eine-jahrhundertgeschichte-cb62f2a3@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261222T193000
+SUMMARY:Heimsuchung - Eine Jahrhundertgeschichte
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/heimsuchung
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-18dcb3ff@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261222T210000
+DTEND;TZID=Europe/Berlin:20261222T230000
+SUMMARY:Nur geträumt
+DESCRIPTION:F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toled
+ ano | DF | 1985\, ein Vorort von Paris: Bei Familie Dayan herrscht der gan
+ z normale Wahnsinn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-22/
+END:VEVENT
+BEGIN:VEVENT
+UID:der-frechste-troll-der-welt-9cb03a0b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261223T101500
+SUMMARY:Der frechste Troll der Welt
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/der-frechste-troll-der-welt
+END:VEVENT
+BEGIN:VEVENT
+UID:angry-birds-3-der-film-64d352a5@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261223T104500
+SUMMARY:Angry Birds 3 - Der Film
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:angry-birds-3-der-film-1dc00b61@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261223T121500
+SUMMARY:Angry Birds 3 - Der Film
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:die-schule-der-magischen-tiere-fa5d83b3@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261223T130000
+SUMMARY:Die Schule der magischen Tiere 2
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/die-schule-der-magischen-tiere-2
+END:VEVENT
+BEGIN:VEVENT
+UID:angry-birds-3-der-film-868532f8@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261223T151500
+SUMMARY:Angry Birds 3 - Der Film
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:mandala-zeichnen-kreativitaet-und-entspa-1721239c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261223T160000
+DTEND;TZID=Europe/Berlin:20261223T173000
+SUMMARY:Mandala zeichnen – Kreativität und Entspannung
+DESCRIPTION:In diesem Workshop entdecken Jugendliche ab 12 Jahren und Erwac
+ hsene die faszinierende Welt des Mandalazeichnens. Schritt für Schritt we
+ rden die Grundlagen vermittelt\, sodass eigene Mandalas und kreative Muste
+ r entstehen können. Dabei sind der Fantasie keine Grenzen gesetzt!\n\nDas
+  Zeichnen bietet nicht nur Raum für Kreativität\, sondern auch eine klei
+ ne Auszeit vom Alltag. Durch das konzentrierte Gestalten kannst du zur Ruh
+ e kommen\, den Moment bewusst wahrnehmen und ganz im Hier und Jetzt sein.\
+ n\nWann: Mittwochs\, 16:00–17:30 Uhr\nFür wen: Jugendliche ab 12 Jahren
+  und Erwachsene\nKosten: 10 € pro Person und Termin\nBitte mitbringen: B
+ leistift\, Fineliner\, Lineal\, Geodreieck (oder Dreieck mit Winkelmesser)
+  und Zirkel.\nAnmeldung unter: k_bode@gmx.de\nKursleitung: Katja Bode
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:broken-english-f8ad0a8f@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261223T170000
+DTEND;TZID=Europe/Berlin:20261223T190000
+SUMMARY:Broken English
+DESCRIPTION:GB 2025 | 98 min | Dokumentarfilm | R: Jane Pollard und Iain Fo
+ rsyth | OmU | Eine außergewöhnliche Künstlerin bekommt eine außergewö
+ hnliche Doku: »Broken English« über und mit der Musikerin und Schauspie
+ lerin Marianne Faithful
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/broken-english/2026-12-23/
+END:VEVENT
+BEGIN:VEVENT
+UID:zwischen-den-welten-2dec576a@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261223T190000
+DTEND;TZID=Europe/Berlin:20261223T210000
+SUMMARY:Zwischen den Welten
+DESCRIPTION:D 2026 | 103 min | Spielfilm | R: Nader Saeivar | Murad lebt mi
+ t seiner Frau Leyla und dem gemeinsamen Sohn in Berlin.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/zwischen-den-welten/2026-12-
+ 23/
+END:VEVENT
+BEGIN:VEVENT
+UID:wild-horse-nine-0e66cdc3@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261223T193000
+SUMMARY:Wild Horse Nine
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/wild-horse-nine
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-1fad4a18@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261223T210000
+DTEND;TZID=Europe/Berlin:20261223T230000
+SUMMARY:Nur geträumt
+DESCRIPTION:F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toled
+ ano | DF | 1985\, ein Vorort von Paris: Bei Familie Dayan herrscht der gan
+ z normale Wahnsinn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-23/
+END:VEVENT
+BEGIN:VEVENT
+UID:singen-mit-kleinkind-64bb9f77@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261224T100000
+DTEND;TZID=Europe/Berlin:20261224T103000
+SUMMARY:Singen mit Kleinkind
+DESCRIPTION:Für Erwachsene mit Kleinkindern von 1-2 Jahren\n\nWir treffen 
+ uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung.
+  Es gibt klingendes Spielzeug und Percussion-Instrumente. Noten und Texte 
+ sind vorhanden\, bringt aber gerne eure Liedideen mit.\n\n<!-- /...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/singen-klingen-2-2/?wcs
+ _timestamp=1798106430
+END:VEVENT
+BEGIN:VEVENT
+UID:angry-birds-3-der-film-21c0446b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261224T130000
+SUMMARY:Angry Birds 3 - Der Film
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:heiligabend-im-fair-cafe-weissensee-cf2e7314@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261224T140000
+DTEND;TZID=Europe/Berlin:20261224T160000
+SUMMARY:Heiligabend im Fair.Café Weißensee
+DESCRIPTION:Am 24. Dezember von 14 bis 16 Uhr laden wir Dich zu einem gemü
+ tlichen Nachmittag mit Musik\, Kaffee und Zeit zum Plaudern ein. Für Spei
+ s und Trank ist gesorgt. Alles ist für Dich kostenlos. Ob du allein komms
+ t oder jemanden mitbringst – wir freuen uns auf dich!\n\nAuch an Heiliga
+ bend nehmen wir gerettete Lebensmittel an und geben sie weiter. Wenn Du Lu
+ st hast mitzuhelfen\, melde Dich gerne unter info@frei-zeit-haus.de an.\n\
+ nEine Anmeldung ist willkommen\, aber kein Muss.\n\nEine gemeinsame Verans
+ taltung der Initiative Faires.Pankow und des Stadtteilzentrums Weißensee.
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:angry-birds-3-der-film-c703d365@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261224T151500
+SUMMARY:Angry Birds 3 - Der Film
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:aus-der-tonne-4f4da5ae@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261224T160000
+DTEND;TZID=Europe/Berlin:20261224T173000
+SUMMARY:Aus der Tonne
+DESCRIPTION:Ein Upcycling- und Kreativangebot für Kinder ab 4 Jahren und B
+ ezugspersonen\n\nOhne Anmeldung\n\nHolt euren Müll\, Rammsch und Schrott 
+ aus der Tonne! Gemeinsam machen wir …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Kreativw
+ erkstatt (Untergeschoss)\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/sprechstunde-familienre
+ cht/?wcs_timestamp=1798128000
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-d31c10be@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261224T173000
+SUMMARY:Kochschule Schwarz
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/kochschule-schwarz
+END:VEVENT
+BEGIN:VEVENT
+UID:comedie-fran-aise-8a2b861f@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261224T200000
+SUMMARY:Comédie Française
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/comedie-francaise
+END:VEVENT
+BEGIN:VEVENT
+UID:singen-mit-baby-73c31e2a@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261225T100000
+DTEND;TZID=Europe/Berlin:20261225T103000
+SUMMARY:Singen mit Baby
+DESCRIPTION:Für Erwachsene mit Babys von 0-12 Monaten\n\nWir treffen uns i
+ m Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für
+  die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und 
+ Texte sind vorhanden\, eure eigenen Lied-Ideen …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/singen-klingen-2/?wcs_t
+ imestamp=1798192830
+END:VEVENT
+BEGIN:VEVENT
+UID:singen-mit-baby-f2d9224e@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261225T104500
+DTEND;TZID=Europe/Berlin:20261225T111500
+SUMMARY:Singen mit Baby
+DESCRIPTION:Für Erwachsene mit Babys von 0-12 Monaten\n\nWir treffen uns i
+ m Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für
+  die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und 
+ Texte sind vorhanden\, eure eigenen Lied-Ideen …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/singen-klingen-2-3/?wcs
+ _timestamp=1798195530
+END:VEVENT
+BEGIN:VEVENT
+UID:das-land-in-dem-ich-4f415fa5@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261225T150000
+DTEND;TZID=Europe/Berlin:20261225T170000
+SUMMARY:Das Land\, in dem ich geboren bin
+DESCRIPTION:D 2001 | 77 min | Dokumentarfilm | R: Marc Becker | Hansi Breie
+ r | OmU | Ein Film über Rumänien\, über den Osten und den Westen\, übe
+ r Gott und die Welt\, über zwei Mönche und vier Rumänen.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/das-land-in-dem-ich-geboren-
+ bin-2/2026-12-25/
+END:VEVENT
+BEGIN:VEVENT
+UID:kreative-holzwerkstatt-2458b196@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261225T150000
+DTEND;TZID=Europe/Berlin:20261225T170000
+SUMMARY:Kreative Holzwerkstatt
+DESCRIPTION:für Kinder (ab 4 Jahren) mit Eltern\n\nOb Sägen\, Feilen\, H
+ ämmern oder Schleifen…in der kreativen Holzwerkstatt können Familien d
+ as Material Holz entdecken\, Formen finden und gestalten.\n\nUnter pädago
+ gischer Anleitung könnt ihr kleine oder auch größere Objekte bauen. Als
+  Familie könnt ihr entweder gemeinsam werkeln\, oder Bezugspersonen begle
+ iten und unterstützen ihre Kinder bei der Umsetzung ihrer Ideen. Im Vorde
+ rgrund steht die Freude am Ausprobieren.\n\nAuch andere Materialen wie zum
+  Beispiel Stoff und Farbe dürfen ergänzend zum Einsatz kommen.\n\nDabei 
+ entstehen überraschende Werke wie Roboter\, Raketen\, Lolis oder Fantasie
+ wesen.
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Holzwerk
+ statt (Untergeschoss)\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/offene-holzwerkstatt/?w
+ cs_timestamp=1798210800
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-cf93a927fdeb0bde@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261225T163000
+DTEND;TZID=Europe/Berlin:20261225T183000
+RRULE:FREQ=DAILY;COUNT=6
+EXDATE;TZID=Europe/Berlin:20261226T163000,20261227T163000
+SUMMARY:Nur geträumt
+DESCRIPTION:F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toled
+ ano | DF | 1985\, ein Vorort von Paris: Bei Familie Dayan herrscht der gan
+ z normale Wahnsinn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-25/
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-39b64163bd6d32c9@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261225T184500
+DTEND;TZID=Europe/Berlin:20261225T210000
+RRULE:FREQ=DAILY;COUNT=6
+EXDATE;TZID=Europe/Berlin:20261226T184500,20261227T184500
+SUMMARY:Folies – Die Lust mit der Liebe
+DESCRIPTION:KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Bo
+ ulianne | OmU | 16 Jahre\, zwei Kinder\, ein perfektes Team. Und im Bett? 
+ Ist die Luft raus.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-lieb
+ e/2026-12-25/
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-b44ba0b32eadd323@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261225T204500
+DTEND;TZID=Europe/Berlin:20261225T230000
+RRULE:FREQ=DAILY;COUNT=6
+EXDATE;TZID=Europe/Berlin:20261226T204500,20261227T204500
+SUMMARY:We Are All Strangers
+DESCRIPTION:SG 2026 | 157 min | Spielfilm | R: Anthony Chen | OmU | Im heut
+ igen Singapur lebt der 21-jährige Junyang in jugendlicher Leichtigkeit\, 
+ während sein Vater darum kämpft ihr bescheidenes Leben zusammenzuhalten.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/we-are-all-strangers/2026-12
+ -25/
+END:VEVENT
+BEGIN:VEVENT
+UID:wholetrain-e29dfe2e@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261226T150000
+DTEND;TZID=Europe/Berlin:20261226T170000
+SUMMARY:Wholetrain
+DESCRIPTION:D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian 
+ Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Whol
+ etrain« die Geschichte einer Crew von vier Graffiti-Writern
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/wholetrain-2/2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-b69c2736@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261226T170000
+DTEND;TZID=Europe/Berlin:20261226T190000
+SUMMARY:Nur geträumt
+DESCRIPTION:F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toled
+ ano | DF | 1985\, ein Vorort von Paris: Bei Familie Dayan herrscht der gan
+ z normale Wahnsinn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:folies-die-lust-mit-der-2e44be29@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261226T191500
+DTEND;TZID=Europe/Berlin:20261226T210000
+SUMMARY:Folies – Die Lust mit der Liebe
+DESCRIPTION:KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Bo
+ ulianne | OmU | 16 Jahre\, zwei Kinder\, ein perfektes Team. Und im Bett? 
+ Ist die Luft raus.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-lieb
+ e/2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:we-are-all-strangers-907feb1e@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261226T211500
+DTEND;TZID=Europe/Berlin:20261226T230000
+SUMMARY:We Are All Strangers
+DESCRIPTION:SG 2026 | 157 min | Spielfilm | R: Anthony Chen | OmU | Im heut
+ igen Singapur lebt der 21-jährige Junyang in jugendlicher Leichtigkeit\, 
+ während sein Vater darum kämpft ihr bescheidenes Leben zusammenzuhalten.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/we-are-all-strangers/2026-12
+ -26/
+END:VEVENT
+BEGIN:VEVENT
+UID:wholetrain-abf827b9@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261227T150000
+DTEND;TZID=Europe/Berlin:20261227T170000
+SUMMARY:Wholetrain
+DESCRIPTION:D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian 
+ Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Whol
+ etrain« die Geschichte einer Crew von vier Graffiti-Writern
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/wholetrain-2/2026-12-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:entfaellt-tanztee-fuer-alle-9a732824@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261227T160000
+DTEND;TZID=Europe/Berlin:20261227T190000
+SUMMARY:Abgesagt: ENTFÄLLT - Tanztee für alle
+STATUS:CANCELLED
+DESCRIPTION:Von Oktober bis Dezember entfällt leider unser beliebtes Angeb
+ ot "Tanztee für alle" .\n\nIm Januar geht es wieder weiter- dann wieder m
+ it gesundem Schwung ins neue Jahr!
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Tanz
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sonntagsschoen-f0d4246c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261227T160000
+SUMMARY:SONNTAGSSCHÖN
+DESCRIPTION:Indie & Wave Tanzcafé
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/sonntagsschoen-00003/
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-a34489a7@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261227T170000
+DTEND;TZID=Europe/Berlin:20261227T190000
+SUMMARY:Nur geträumt
+DESCRIPTION:F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toled
+ ano | DF | 1985\, ein Vorort von Paris: Bei Familie Dayan herrscht der gan
+ z normale Wahnsinn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:folies-die-lust-mit-der-33d58d69@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261227T191500
+DTEND;TZID=Europe/Berlin:20261227T210000
+SUMMARY:Folies – Die Lust mit der Liebe
+DESCRIPTION:KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Bo
+ ulianne | OmU | 16 Jahre\, zwei Kinder\, ein perfektes Team. Und im Bett? 
+ Ist die Luft raus.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-lieb
+ e/2026-12-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:we-are-all-strangers-dd0e1e37@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261227T211500
+DTEND;TZID=Europe/Berlin:20261227T230000
+SUMMARY:We Are All Strangers
+DESCRIPTION:SG 2026 | 157 min | Spielfilm | R: Anthony Chen | OmU | Im heut
+ igen Singapur lebt der 21-jährige Junyang in jugendlicher Leichtigkeit\, 
+ während sein Vater darum kämpft ihr bescheidenes Leben zusammenzuhalten.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/we-are-all-strangers/2026-12
+ -27/
+END:VEVENT
+BEGIN:VEVENT
+UID:kreative-holzwerkstatt-0f7b9d41@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261228T150000
+DTEND;TZID=Europe/Berlin:20261228T180000
+SUMMARY:Kreative Holzwerkstatt
+DESCRIPTION:Für Kinder ab 4 Jahren in Begleitung einer erwachsenen Person\
+ n\nOhne Anmeldung\n\nKosten : Solidarische Materialkostenspende 1-5€\n\n
+ <!-- wp:paragraph ...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Holzwerk
+ statt (Untergeschoss)\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/winterliches-werken-und
+ -gestalten/?wcs_timestamp=1798470000
+END:VEVENT
+BEGIN:VEVENT
+UID:strick-cafe-bf6a9cdf@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261228T150000
+DTEND;TZID=Europe/Berlin:20261228T170000
+SUMMARY:Strick-Café
+DESCRIPTION:Für alle\, die Freude am Stricken haben\n\nOhne Anmeldung\n\nH
+ ast du Freude am Stricken und suchst Gleichgesinnte? Liegt bei dir zu Haus
+ e vielleicht ein angefangenes …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Café\, 
+ Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/strickcafe/?wcs_timesta
+ mp=1798470000
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-for-one-not-the-617fc2ed@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261229T203000
+DTEND;TZID=Europe/Berlin:20261229T223000
+SUMMARY:Dinner for One – not the same procedure as last year
+DESCRIPTION:In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft 
+ der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer gan
+ z eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr a
+ ls 25 Jahren!
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-
+ procedure-as-last-year-2/2026-12-29/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderphilharmonie-klassik-fuer-kleine-3-e1b36f47@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261230T111500
+SUMMARY:KINDERPHILHARMONIE - Klassik für Kleine (3-7 Jahre)
+DESCRIPTION:Der Winterwald und die verlorene Melodie
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-
+ 3-7-jahre-104717/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderphilharmonie-klassik-fuer-kleine-1-fd7e72d3@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261230T123000
+SUMMARY:KINDERPHILHARMONIE - Klassik für Kleine (1-3 Jahre)
+DESCRIPTION:Der Winterwald und die verlorene Melodie
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-
+ 1-3-jahre-104791/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderphilharmonie-klassik-fuer-kleine-0-569cfe79@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261230T140000
+SUMMARY:KINDERPHILHARMONIE - Klassik für Kleine (0-18 Monate)
+DESCRIPTION:Mit Glitzerswing ins neue Jahr
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-
+ 0-18-monate-104794/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderphilharmonie-klassik-fuer-kleine-1-d44ac86c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261230T150000
+SUMMARY:KINDERPHILHARMONIE - Klassik für Kleine (1-3 Jahre)
+DESCRIPTION:Mit Glitzerswing ins neue Jahr
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-
+ 1-3-jahre-104796/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderphilharmonie-klassik-fuer-kleine-3-2415880a@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261230T161500
+SUMMARY:KINDERPHILHARMONIE - Klassik für Kleine (3-7 Jahre)
+DESCRIPTION:Mit Glitzerswing ins neue Jahr
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-
+ 3-7-jahre-104797/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderphilharmonie-klassik-fuer-kleine-1-e55f1587@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261230T171500
+SUMMARY:KINDERPHILHARMONIE - Klassik für Kleine (1-3 Jahre)
+DESCRIPTION:Mit Glitzerswing ins neue Jahr
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-
+ 1-3-jahre-104798/
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-for-one-not-the-71c9dd24@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261230T193000
+DTEND;TZID=Europe/Berlin:20261230T213000
+SUMMARY:Dinner for One – not the same procedure as last year
+DESCRIPTION:In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft 
+ der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer gan
+ z eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr a
+ ls 25 Jahren!
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-
+ procedure-as-last-year-2/2026-12-30/1/
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-for-one-not-the-18982ce7@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261230T203000
+DTEND;TZID=Europe/Berlin:20261230T223000
+SUMMARY:Dinner for One – not the same procedure as last year
+DESCRIPTION:In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft 
+ der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer gan
+ z eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr a
+ ls 25 Jahren!
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-
+ procedure-as-last-year-2/2026-12-30/2/
+END:VEVENT
+BEGIN:VEVENT
+UID:singen-mit-kleinkind-b4caa3e5@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261231T100000
+DTEND;TZID=Europe/Berlin:20261231T103000
+SUMMARY:Singen mit Kleinkind
+DESCRIPTION:Für Erwachsene mit Kleinkindern von 1-2 Jahren\n\nWir treffen 
+ uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung.
+  Es gibt klingendes Spielzeug und Percussion-Instrumente. Noten und Texte 
+ sind vorhanden\, bringt aber gerne eure Liedideen mit.\n\n<!-- /...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/singen-klingen-2-2/?wcs
+ _timestamp=1798711230
+END:VEVENT
+BEGIN:VEVENT
+UID:angry-birds-3-der-film-13672eb6@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261231T130000
+SUMMARY:Angry Birds 3 - Der Film
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:angry-birds-3-der-film-9eb8617b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261231T151500
+SUMMARY:Angry Birds 3 - Der Film
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-for-one-not-the-cdcaac2f@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261231T153000
+DTEND;TZID=Europe/Berlin:20261231T163000
+SUMMARY:Dinner for One – not the same procedure as last year / 31.12.26
+DESCRIPTION:In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft 
+ der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer gan
+ z eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr a
+ ls 25 Jahren!
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-
+ procedure-as-last-year-31-12-26/2026-12-31/1/
+END:VEVENT
+BEGIN:VEVENT
+UID:aus-der-tonne-971b68ef@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261231T160000
+DTEND;TZID=Europe/Berlin:20261231T173000
+SUMMARY:Aus der Tonne
+DESCRIPTION:Ein Upcycling- und Kreativangebot für Kinder ab 4 Jahren und B
+ ezugspersonen\n\nOhne Anmeldung\n\nHolt euren Müll\, Rammsch und Schrott 
+ aus der Tonne! Gemeinsam machen wir …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Kreativw
+ erkstatt (Untergeschoss)\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/sprechstunde-familienre
+ cht/?wcs_timestamp=1798732800
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-for-one-not-the-1c8b7357@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261231T163000
+DTEND;TZID=Europe/Berlin:20261231T173000
+SUMMARY:Dinner for One – not the same procedure as last year / 31.12.26
+DESCRIPTION:In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft 
+ der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer gan
+ z eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr a
+ ls 25 Jahren!
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-
+ procedure-as-last-year-31-12-26/2026-12-31/2/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-3b67a47b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261231T173000
+SUMMARY:Kochschule Schwarz
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/kochschule-schwarz
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-for-one-not-the-461a5350@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261231T173000
+DTEND;TZID=Europe/Berlin:20261231T183000
+SUMMARY:Dinner for One – not the same procedure as last year / 31.12.26
+DESCRIPTION:In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft 
+ der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer gan
+ z eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr a
+ ls 25 Jahren!
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-
+ procedure-as-last-year-31-12-26/2026-12-31/3/
+END:VEVENT
+BEGIN:VEVENT
+UID:roadmap-to-my-heartchamber-e52421c2@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261231T190000
+SUMMARY:Roadmap to my Heartchamber
+DESCRIPTION:Roadmap to my Heartchamber ist eine bunte Hitliste\, die sich d
+ em wohl beliebtesten Thema in der Musik widmet: der Liebe. Die lautten com
+ pagney BERLIN spielt Arien\, Chansons und Schlager\, die direkt ins Herz g
+ ehen\, mit Laute und mit der unverwechselbaren Stimme der Sopranistin Jose
+ fine Göhmann!
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=560
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-for-one-not-the-bab796f0@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261231T193000
+DTEND;TZID=Europe/Berlin:20261231T203000
+SUMMARY:Dinner for One – not the same procedure as last year / 31.12.26
+DESCRIPTION:In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft 
+ der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer gan
+ z eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr a
+ ls 25 Jahren!
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-
+ procedure-as-last-year-31-12-26/2026-12-31/4/
+END:VEVENT
+BEGIN:VEVENT
+UID:comedie-fran-aise-e1adc69c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261231T200000
+SUMMARY:Comédie Française
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/comedie-francaise
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-for-one-not-the-be7f8e83@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261231T203000
+DTEND;TZID=Europe/Berlin:20261231T213000
+SUMMARY:Dinner for One – not the same procedure as last year / 31.12.26
+DESCRIPTION:In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft 
+ der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer gan
+ z eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr a
+ ls 25 Jahren!
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-
+ procedure-as-last-year-31-12-26/2026-12-31/5/
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-for-one-not-the-bdd30e36@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261231T213000
+DTEND;TZID=Europe/Berlin:20261231T223000
+SUMMARY:Dinner for One – not the same procedure as last year / 31.12.26
+DESCRIPTION:In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft 
+ der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer gan
+ z eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr a
+ ls 25 Jahren!
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-
+ procedure-as-last-year-31-12-26/2026-12-31/6/
+END:VEVENT
+BEGIN:VEVENT
+UID:singen-mit-baby-0e2052a5@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270101T100000
+DTEND;TZID=Europe/Berlin:20270101T103000
+SUMMARY:Singen mit Baby
+DESCRIPTION:Für Erwachsene mit Babys von 0-12 Monaten\n\nWir treffen uns i
+ m Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für
+  die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und 
+ Texte sind vorhanden\, eure eigenen Lied-Ideen …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/singen-klingen-2/?wcs_t
+ imestamp=1798797630
+END:VEVENT
+BEGIN:VEVENT
+UID:singen-mit-baby-18081511@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270101T104500
+DTEND;TZID=Europe/Berlin:20270101T111500
+SUMMARY:Singen mit Baby
+DESCRIPTION:Für Erwachsene mit Babys von 0-12 Monaten\n\nWir treffen uns i
+ m Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für
+  die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und 
+ Texte sind vorhanden\, eure eigenen Lied-Ideen …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/singen-klingen-2-3/?wcs
+ _timestamp=1798800330
+END:VEVENT
+BEGIN:VEVENT
+UID:kreative-holzwerkstatt-613e7972@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270101T150000
+DTEND;TZID=Europe/Berlin:20270101T170000
+SUMMARY:Kreative Holzwerkstatt
+DESCRIPTION:für Kinder (ab 4 Jahren) mit Eltern\n\nOb Sägen\, Feilen\, H
+ ämmern oder Schleifen…in der kreativen Holzwerkstatt können Familien d
+ as Material Holz entdecken\, Formen finden und gestalten.\n\nUnter pädago
+ gischer Anleitung könnt ihr kleine oder auch größere Objekte bauen. Als
+  Familie könnt ihr entweder gemeinsam werkeln\, oder Bezugspersonen begle
+ iten und unterstützen ihre Kinder bei der Umsetzung ihrer Ideen. Im Vorde
+ rgrund steht die Freude am Ausprobieren.\n\nAuch andere Materialen wie zum
+  Beispiel Stoff und Farbe dürfen ergänzend zum Einsatz kommen.\n\nDabei 
+ entstehen überraschende Werke wie Roboter\, Raketen\, Lolis oder Fantasie
+ wesen.
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Holzwerk
+ statt (Untergeschoss)\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/offene-holzwerkstatt/?w
+ cs_timestamp=1798815600
+END:VEVENT
+BEGIN:VEVENT
+UID:folies-die-lust-mit-der-97b9311c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270101T150000
+DTEND;TZID=Europe/Berlin:20270101T170000
+SUMMARY:Folies – Die Lust mit der Liebe
+DESCRIPTION:KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Bo
+ ulianne | OmU | 16 Jahre\, zwei Kinder\, ein perfektes Team. Und im Bett? 
+ Ist die Luft raus.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-lieb
+ e/2027-01-01/
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-58b20d32@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270101T170000
+DTEND;TZID=Europe/Berlin:20270101T190000
+SUMMARY:Nur geträumt
+DESCRIPTION:F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toled
+ ano | DF | 1985\, ein Vorort von Paris: Bei Familie Dayan herrscht der gan
+ z normale Wahnsinn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2027-01-01/
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-c07054b83d3e8a2c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270101T191500
+DTEND;TZID=Europe/Berlin:20270101T210000
+RRULE:FREQ=DAILY;COUNT=6
+EXDATE;TZID=Europe/Berlin:20270103T191500,20270104T191500,20270105T191500
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-0
+ 1/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-fence-fd3e47a7@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270101T211500
+DTEND;TZID=Europe/Berlin:20270101T230000
+SUMMARY:The Fence
+DESCRIPTION:F 2025 | 107 min | Spielfilm | R: Claire Denis | OmU | Eine gro
+ ße Baustelle an einem nicht näher genannten Ort in Westafrika. Der Baule
+ iter Horn (Matt Dillon) wohnt mit seinem Kollegen Cal (Tom Blyth)\, einem 
+ jungen Ingenieur\, auf dem Gelände.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/the-fence/2027-01-01/
+END:VEVENT
+BEGIN:VEVENT
+UID:zwischen-den-welten-2a93673f@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270102T150000
+DTEND;TZID=Europe/Berlin:20270102T170000
+SUMMARY:Zwischen den Welten
+DESCRIPTION:D 2026 | 103 min | Spielfilm | R: Nader Saeivar | Murad lebt mi
+ t seiner Frau Leyla und dem gemeinsamen Sohn in Berlin.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/zwischen-den-welten/2027-01-
+ 02/
+END:VEVENT
+BEGIN:VEVENT
+UID:helene-weigel-revoltionaerin-im-rampenli-5eacbe4a@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270102T170000
+DTEND;TZID=Europe/Berlin:20270102T190000
+SUMMARY:Helene Weigel – Revoltionärin im Rampenlicht
+DESCRIPTION:D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bi
+ s heute bedeutet sie die Welt für jene Bretter\, die die Welt bedeuten. H
+ elene Weigel hat ein unglaubliches Vermächtnis hinterlassen
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/helene-weigel-revoltionaerin
+ -im-rampenlicht-2/2027-01-02/
+END:VEVENT
+BEGIN:VEVENT
+UID:100-jahre-stan-ollie-fc4ef48b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270102T193000
+SUMMARY:100 Jahre Stan & Ollie
+DESCRIPTION:Filmkonzert mit dem METROPOLIS ORCHESTER BERLIN und Knut Elster
+ mann. Richard Siedhoff und Manuel Rösler komponierten brandneue und witzi
+ ge Musiken exklusiv für dieses Konzert. Die Moderation liegt wie immer in
+  den kundigen Händen des großartigen Knut Elstermann\, der am 2. Januar 
+ mit Filmpate Stefan Jürgens über die beiden bedeutenden Komiker sprechen
+  wird. Swing-Party mit Let it Swing School am 3. Januar.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=570
+END:VEVENT
+BEGIN:VEVENT
+UID:schoene-seelen-4c6ba760@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270102T211500
+DTEND;TZID=Europe/Berlin:20270102T230000
+SUMMARY:Schöne Seelen
+DESCRIPTION:Sommer 1996. Der ewig jugendliche Tagelöhner Freddy\, hangelt 
+ sich von einem Gelegenheitsjob zum nächsten.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/schoene-seelen-2/2027-01-02/
+END:VEVENT
+BEGIN:VEVENT
+UID:zwischen-den-welten-6d323491@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270103T150000
+DTEND;TZID=Europe/Berlin:20270103T170000
+SUMMARY:Zwischen den Welten
+DESCRIPTION:D 2026 | 103 min | Spielfilm | R: Nader Saeivar | Murad lebt mi
+ t seiner Frau Leyla und dem gemeinsamen Sohn in Berlin.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/zwischen-den-welten/2027-01-
+ 03/
+END:VEVENT
+BEGIN:VEVENT
+UID:tanztee-im-peter-edel-bd7ed04b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270103T150000
+SUMMARY:Tanztee im PETER EDEL
+DESCRIPTION:Mit DJ Musikboutique
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/tanztee-im-peter-edel-00012/
+END:VEVENT
+BEGIN:VEVENT
+UID:100-jahre-stan-ollie-6b51c9e2@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270103T160000
+SUMMARY:100 Jahre Stan & Ollie
+DESCRIPTION:Filmkonzert mit dem METROPOLIS ORCHESTER BERLIN und Knut Elster
+ mann. Richard Siedhoff und Manuel Rösler komponierten brandneue und witzi
+ ge Musiken exklusiv für dieses Konzert. Die Moderation liegt wie immer in
+  den kundigen Händen des großartigen Knut Elstermann\, der am 2. Januar 
+ mit Filmpate Stefan Jürgens über die beiden bedeutenden Komiker sprechen
+  wird. Swing-Party mit Let it Swing School am 3. Januar.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=570
+END:VEVENT
+BEGIN:VEVENT
+UID:helene-weigel-revoltionaerin-im-rampenli-b8694cc9@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270103T170000
+DTEND;TZID=Europe/Berlin:20270103T190000
+SUMMARY:Helene Weigel – Revoltionärin im Rampenlicht
+DESCRIPTION:D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bi
+ s heute bedeutet sie die Welt für jene Bretter\, die die Welt bedeuten. H
+ elene Weigel hat ein unglaubliches Vermächtnis hinterlassen
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/helene-weigel-revoltionaerin
+ -im-rampenlicht-2/2027-01-03/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-fence-bd4aeb8b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270103T191500
+DTEND;TZID=Europe/Berlin:20270103T210000
+SUMMARY:The Fence
+DESCRIPTION:F 2025 | 107 min | Spielfilm | R: Claire Denis | OmU | Eine gro
+ ße Baustelle an einem nicht näher genannten Ort in Westafrika. Der Baule
+ iter Horn (Matt Dillon) wohnt mit seinem Kollegen Cal (Tom Blyth)\, einem 
+ jungen Ingenieur\, auf dem Gelände.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/the-fence/2027-01-03/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-1c5bdfff@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270103T211500
+DTEND;TZID=Europe/Berlin:20270103T230000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-0
+ 3/
+END:VEVENT
+BEGIN:VEVENT
+UID:kreative-holzwerkstatt-3c6b2795@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270104T150000
+DTEND;TZID=Europe/Berlin:20270104T180000
+SUMMARY:Kreative Holzwerkstatt
+DESCRIPTION:Für Kinder ab 4 Jahren in Begleitung einer erwachsenen Person\
+ n\nOhne Anmeldung\n\nKosten : Solidarische Materialkostenspende 1-5€\n\n
+ <!-- wp:paragraph ...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Holzwerk
+ statt (Untergeschoss)\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/winterliches-werken-und
+ -gestalten/?wcs_timestamp=1799074800
+END:VEVENT
+BEGIN:VEVENT
+UID:strick-cafe-6947d21e@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270104T150000
+DTEND;TZID=Europe/Berlin:20270104T170000
+SUMMARY:Strick-Café
+DESCRIPTION:Für alle\, die Freude am Stricken haben\n\nOhne Anmeldung\n\nH
+ ast du Freude am Stricken und suchst Gleichgesinnte? Liegt bei dir zu Haus
+ e vielleicht ein angefangenes …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Café\, 
+ Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/strickcafe/?wcs_timesta
+ mp=1799074800
+END:VEVENT
+BEGIN:VEVENT
+UID:folies-die-lust-mit-der-3108ba65@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270104T170000
+DTEND;TZID=Europe/Berlin:20270104T190000
+SUMMARY:Folies – Die Lust mit der Liebe
+DESCRIPTION:KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Bo
+ ulianne | OmU | 16 Jahre\, zwei Kinder\, ein perfektes Team. Und im Bett? 
+ Ist die Luft raus.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-lieb
+ e/2027-01-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-fence-f48db0b1@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270104T190000
+DTEND;TZID=Europe/Berlin:20270104T210000
+SUMMARY:The Fence
+DESCRIPTION:F 2025 | 107 min | Spielfilm | R: Claire Denis | OmU | Eine gro
+ ße Baustelle an einem nicht näher genannten Ort in Westafrika. Der Baule
+ iter Horn (Matt Dillon) wohnt mit seinem Kollegen Cal (Tom Blyth)\, einem 
+ jungen Ingenieur\, auf dem Gelände.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/the-fence/2027-01-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-397b7731@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270104T210000
+DTEND;TZID=Europe/Berlin:20270104T230000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-0
+ 4/
+END:VEVENT
+BEGIN:VEVENT
+UID:folies-die-lust-mit-der-1b5f5095@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270105T170000
+DTEND;TZID=Europe/Berlin:20270105T190000
+SUMMARY:Folies – Die Lust mit der Liebe
+DESCRIPTION:KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Bo
+ ulianne | OmU | 16 Jahre\, zwei Kinder\, ein perfektes Team. Und im Bett? 
+ Ist die Luft raus.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-lieb
+ e/2027-01-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-1b87bfdc@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270105T190000
+DTEND;TZID=Europe/Berlin:20270105T210000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-0
+ 5/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-fence-4e6a4688@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270105T210000
+DTEND;TZID=Europe/Berlin:20270105T230000
+SUMMARY:The Fence
+DESCRIPTION:F 2025 | 107 min | Spielfilm | R: Claire Denis | OmU | Eine gro
+ ße Baustelle an einem nicht näher genannten Ort in Westafrika. Der Baule
+ iter Horn (Matt Dillon) wohnt mit seinem Kollegen Cal (Tom Blyth)\, einem 
+ jungen Ingenieur\, auf dem Gelände.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/the-fence/2027-01-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:mandala-zeichnen-kreativitaet-und-entspa-cfcdb67c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270106T160000
+DTEND;TZID=Europe/Berlin:20270106T173000
+SUMMARY:Mandala zeichnen – Kreativität und Entspannung
+DESCRIPTION:In diesem Workshop entdecken Jugendliche ab 12 Jahren und Erwac
+ hsene die faszinierende Welt des Mandalazeichnens. Schritt für Schritt we
+ rden die Grundlagen vermittelt\, sodass eigene Mandalas und kreative Muste
+ r entstehen können. Dabei sind der Fantasie keine Grenzen gesetzt!\n\nDas
+  Zeichnen bietet nicht nur Raum für Kreativität\, sondern auch eine klei
+ ne Auszeit vom Alltag. Durch das konzentrierte Gestalten kannst du zur Ruh
+ e kommen\, den Moment bewusst wahrnehmen und ganz im Hier und Jetzt sein.\
+ n\nWann: Mittwochs\, 16:00–17:30 Uhr\nFür wen: Jugendliche ab 12 Jahren
+  und Erwachsene\nKosten: 10 € pro Person und Termin\nBitte mitbringen: B
+ leistift\, Fineliner\, Lineal\, Geodreieck (oder Dreieck mit Winkelmesser)
+  und Zirkel.\nAnmeldung unter: k_bode@gmx.de\nKursleitung: Katja Bode
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-8066677c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270106T170000
+DTEND;TZID=Europe/Berlin:20270106T190000
+SUMMARY:Nur geträumt
+DESCRIPTION:F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toled
+ ano | DF | 1985\, ein Vorort von Paris: Bei Familie Dayan herrscht der gan
+ z normale Wahnsinn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2027-01-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:schoene-seelen-25a01642@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270106T211500
+DTEND;TZID=Europe/Berlin:20270106T230000
+SUMMARY:Schöne Seelen
+DESCRIPTION:Sommer 1996. Der ewig jugendliche Tagelöhner Freddy\, hangelt 
+ sich von einem Gelegenheitsjob zum nächsten.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/schoene-seelen-2/2027-01-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:singen-mit-kleinkind-48c302da@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270107T100000
+DTEND;TZID=Europe/Berlin:20270107T103000
+SUMMARY:Singen mit Kleinkind
+DESCRIPTION:Für Erwachsene mit Kleinkindern von 1-2 Jahren\n\nWir treffen 
+ uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung.
+  Es gibt klingendes Spielzeug und Percussion-Instrumente. Noten und Texte 
+ sind vorhanden\, bringt aber gerne eure Liedideen mit.\n\n<!-- /...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/singen-klingen-2-2/?wcs
+ _timestamp=1799316030
+END:VEVENT
+BEGIN:VEVENT
+UID:aus-der-tonne-c21e35b1@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270107T160000
+DTEND;TZID=Europe/Berlin:20270107T173000
+SUMMARY:Aus der Tonne
+DESCRIPTION:Ein Upcycling- und Kreativangebot für Kinder ab 4 Jahren und B
+ ezugspersonen\n\nOhne Anmeldung\n\nHolt euren Müll\, Rammsch und Schrott 
+ aus der Tonne! Gemeinsam machen wir …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Kreativw
+ erkstatt (Untergeschoss)\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/sprechstunde-familienre
+ cht/?wcs_timestamp=1799337600
+END:VEVENT
+BEGIN:VEVENT
+UID:das-land-in-dem-ich-a05b3160@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270107T170000
+DTEND;TZID=Europe/Berlin:20270107T190000
+SUMMARY:Das Land\, in dem ich geboren bin
+DESCRIPTION:D 2001 | 77 min | Dokumentarfilm | R: Marc Becker | Hansi Breie
+ r | OmU | Ein Film über Rumänien\, über den Osten und den Westen\, übe
+ r Gott und die Welt\, über zwei Mönche und vier Rumänen.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/das-land-in-dem-ich-geboren-
+ bin-2/2027-01-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:repariererei-e4b0d991@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270107T180000
+DTEND;TZID=Europe/Berlin:20270107T200000
+SUMMARY:Repariererei
+DESCRIPTION:Du hast ein altes oder kaputtes Lieblingsstück zu Hause? Du m
+ öchtest es reparieren\, aber dir fehlen die Werkzeuge oder das Know-How? 
+ Du tüftelst gern und hast Lust\, dein Wissen mit anderen zu teilen? Dann 
+ komm doch zur Repariererei! Ob platter Reifen\, Wackelkontakt oder loses S
+ tuhlbein - unsere erfahrenen Ehrenamtlichen beraten und unterstützen Dich
+ . Wir haben Werkzeuge vor Ort.\nJeden 1. und 3. Donnerstag von 18 – 20 U
+ hr Im Kreativraum (UG)\nAnsprechpersonen: Franziska\, Rouven & Thomas\nInf
+ o: 0177 3265082 oder reparierbar-stz@mail.de\nKostenbeitrag: Spenden
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:warnung-vor-einer-heiligen-nutte-37cb76ec@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270107T183000
+DTEND;TZID=Europe/Berlin:20270107T203000
+SUMMARY:Warnung vor einer heiligen Nutte
+DESCRIPTION:BRD 1971 | 103 min | Spielfilm | R: Rainer Werner Fassbinder | 
+ Ein Strandhotel irgendwo an der spanischen Küste. Ein Filmteam wartet auf
+  Starregisseur Jeff (Lou Castel)\, auf Filmmaterial und Fördergeld aus Bo
+ nn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/warnung-vor-einer-heiligen-n
+ utte/2027-01-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:groundcontrol-to-major-tom-neujahreskonz-0640f9b4@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270107T200000
+DTEND;TZID=Europe/Berlin:20270107T220000
+SUMMARY:Groundcontrol to Major Tom // Neujahreskonzert der Band Komponisten
+ viertel
+DESCRIPTION:Zum ersten Mal spielt die Band\, die tatsächlich dort gegründ
+ et wurde\, wo Gounod\, Bizet und Schönberg in Weißensee zuhause sind\, i
+ n der Brotfabrik an der Weißenseer Spitze
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/groundcontrol-to-major-tom-n
+ eujahreskonzert-der-band-komponistenviertel/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-cc423d73@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270107T203000
+DTEND;TZID=Europe/Berlin:20270107T223000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-0
+ 7/
+END:VEVENT
+BEGIN:VEVENT
+UID:singen-mit-baby-b171595c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270108T100000
+DTEND;TZID=Europe/Berlin:20270108T103000
+SUMMARY:Singen mit Baby
+DESCRIPTION:Für Erwachsene mit Babys von 0-12 Monaten\n\nWir treffen uns i
+ m Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für
+  die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und 
+ Texte sind vorhanden\, eure eigenen Lied-Ideen …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/singen-klingen-2/?wcs_t
+ imestamp=1799402430
+END:VEVENT
+BEGIN:VEVENT
+UID:mediation-hilfe-bei-konflikten-dad13f5d@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270108T100000
+DTEND;TZID=Europe/Berlin:20270108T180000
+SUMMARY:Mediation: Hilfe bei Konflikten
+DESCRIPTION:Zuhören und gemeinsam Lösungen finden: Wenn es immer wieder u
+ m dieselben Dinge geht\, Gespräche sich im Kreis drehen oder keine Lösun
+ g in Sicht ist.\n\nWir bieten einen geschützten Rahmen\, in dem Sie Ihre 
+ Themen klären können. Als ausgebildete Mediatorinnen begleiten wir Sie n
+ eutral durch den Mediationsprozess – ein strukturiertes Gesprächsverfah
+ ren\, das Ihnen hilft\, eigene Lösungen zu finden.\nWann: Freitag nur nac
+ h Vereinbarung\nAnmeldung : mediatorinnen@googlegroups.com oder telefonisc
+ h unter 01515 603 2014\nKontakt: Sabine Würich\, Siri Frech\, Kathrin Ang
+ er & Kolleginnen\nKosten: 5 € pro Person\nSpenden herzlich willkommen
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:singen-mit-baby-18cebebf@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270108T104500
+DTEND;TZID=Europe/Berlin:20270108T111500
+SUMMARY:Singen mit Baby
+DESCRIPTION:Für Erwachsene mit Babys von 0-12 Monaten\n\nWir treffen uns i
+ m Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für
+  die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und 
+ Texte sind vorhanden\, eure eigenen Lied-Ideen …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/singen-klingen-2-3/?wcs
+ _timestamp=1799405130
+END:VEVENT
+BEGIN:VEVENT
+UID:kreative-holzwerkstatt-047526dc@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270108T150000
+DTEND;TZID=Europe/Berlin:20270108T170000
+SUMMARY:Kreative Holzwerkstatt
+DESCRIPTION:für Kinder (ab 4 Jahren) mit Eltern\n\nOb Sägen\, Feilen\, H
+ ämmern oder Schleifen…in der kreativen Holzwerkstatt können Familien d
+ as Material Holz entdecken\, Formen finden und gestalten.\n\nUnter pädago
+ gischer Anleitung könnt ihr kleine oder auch größere Objekte bauen. Als
+  Familie könnt ihr entweder gemeinsam werkeln\, oder Bezugspersonen begle
+ iten und unterstützen ihre Kinder bei der Umsetzung ihrer Ideen. Im Vorde
+ rgrund steht die Freude am Ausprobieren.\n\nAuch andere Materialen wie zum
+  Beispiel Stoff und Farbe dürfen ergänzend zum Einsatz kommen.\n\nDabei 
+ entstehen überraschende Werke wie Roboter\, Raketen\, Lolis oder Fantasie
+ wesen.
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Holzwerk
+ statt (Untergeschoss)\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/offene-holzwerkstatt/?w
+ cs_timestamp=1799420400
+END:VEVENT
+BEGIN:VEVENT
+UID:helene-weigel-revoltionaerin-im-rampenli-c255d55c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270108T170000
+DTEND;TZID=Europe/Berlin:20270108T190000
+SUMMARY:Helene Weigel – Revoltionärin im Rampenlicht
+DESCRIPTION:D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bi
+ s heute bedeutet sie die Welt für jene Bretter\, die die Welt bedeuten. H
+ elene Weigel hat ein unglaubliches Vermächtnis hinterlassen
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/helene-weigel-revoltionaerin
+ -im-rampenlicht-2/2027-01-08/
+END:VEVENT
+BEGIN:VEVENT
+UID:sip-smash-x-deck-2-99cc5085@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270108T190000
+SUMMARY:Sip&Smash X Deck 2 Deck Kollektiv
+DESCRIPTION:Ehrenlos eskalieren und Pingpong spielen
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/sip-and-smash-x-deck-2-deck-kollektiv-0
+ 0015/
+END:VEVENT
+BEGIN:VEVENT
+UID:once-upon-a-time-in-79629f4c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270108T191500
+DTEND;TZID=Europe/Berlin:20270108T210000
+SUMMARY:Once Upon A Time In A Cinema
+DESCRIPTION:IE/D/B 2026 | Spielfilm | R: David Gleeson | OmU | Irland\, 198
+ 4: Kinobetreiber Earl Clancy versucht\, eine Freitagsvorstellung zu übers
+ tehen\, bei der so ziemlich alles schiefgeht\, was schiefgehen kann.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/once-upon-a-time-in-a-cinema
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:anna-margolina-trio-praesentiert-vom-071ca65c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270108T200000
+DTEND;TZID=Europe/Berlin:20270108T220000
+SUMMARY:ANNA MARGOLINA TRIO präsentiert vom Jazz am Helmholzplatz
+DESCRIPTION:Anna Margolina – vocalsArseny Rykov – pianoPaul Kleber – 
+ bassDas Ensemble um Sängerin Anna Margolina bringt die Ästhetik des Grea
+ t American Songbook mit Eigenkompositionen ihres neuen Albums „Song Of A
+  Girl“ zusammen
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/anna-margolina-trio-praesent
+ iert-vom-jazz-am-helmholzplatz/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-b09cb796@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270108T211500
+DTEND;TZID=Europe/Berlin:20270108T230000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-0
+ 8/
+END:VEVENT
+BEGIN:VEVENT
+UID:wholetrain-a481764a@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270109T153000
+DTEND;TZID=Europe/Berlin:20270109T173000
+SUMMARY:Wholetrain
+DESCRIPTION:D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian 
+ Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Whol
+ etrain« die Geschichte einer Crew von vier Graffiti-Writern
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/wholetrain-2/2027-01-09/
+END:VEVENT
+BEGIN:VEVENT
+UID:warnung-vor-einer-heiligen-nutte-757d38d1@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270109T170000
+DTEND;TZID=Europe/Berlin:20270109T190000
+SUMMARY:Warnung vor einer heiligen Nutte
+DESCRIPTION:BRD 1971 | 103 min | Spielfilm | R: Rainer Werner Fassbinder | 
+ Ein Strandhotel irgendwo an der spanischen Küste. Ein Filmteam wartet auf
+  Starregisseur Jeff (Lou Castel)\, auf Filmmaterial und Fördergeld aus Bo
+ nn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/warnung-vor-einer-heiligen-n
+ utte/2027-01-09/
+END:VEVENT
+BEGIN:VEVENT
+UID:savoy-satellites-all-stars-feat-25da683e@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270109T183000
+SUMMARY:SAVOY SATELLITES – All Stars feat. Emil Wahlgren
+DESCRIPTION:Eskapismus für Feinschmecker: Auf der Bühne stehen die All St
+ ars\, sieben Musiker\, die gemeinsam mit dem Sänger Emil Wahlgren die Mus
+ ik von Count Basie\, Fats Waller und anderen zum Leben erwecken. Mit Tanze
+ inführung von Swing Patrol Berlin und DJ Sets mit DJ VibeKey
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=558
+END:VEVENT
+BEGIN:VEVENT
+UID:gazelle-417ce9fd@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270109T190000
+DTEND;TZID=Europe/Berlin:20270109T210000
+SUMMARY:Gazelle
+DESCRIPTION:USA 2025 | 100 min | Spielfilm | R: Nadir Sarıbacak\, Samy Pio
+ neer | OmU | Der türkische Musiklehrer Yakup hat in New York Asyl beantra
+ gt – getrennt von seiner Frau und seiner kleinen Tochter\, die in der He
+ imat unter Beobachtung stehen.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/gazelle/
+END:VEVENT
+BEGIN:VEVENT
+UID:trio-san-tropez-praesentiert-von-b74527ab@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270109T200000
+DTEND;TZID=Europe/Berlin:20270109T220000
+SUMMARY:TRIO SAN TROPEZ präsentiert von Jazz am Helmholzplatz
+DESCRIPTION:Julia Czerniawska – violin | Almut Schlichting – bariton sa
+ x | Sven Hinse – bass | Das Trio Saint Tropez taucht tief in die Welt de
+ s französischen Jazz & Swing ein – von Django Reinhardt\nbis Boris Vian
+ .
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/trio-san-tropez-praesentiert
+ -von-jazz-am-helmholzplatz/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-523dc4cf@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270109T210000
+DTEND;TZID=Europe/Berlin:20270109T230000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-0
+ 9/
+END:VEVENT
+BEGIN:VEVENT
+UID:helene-weigel-revoltionaerin-im-rampenli-4511fdc2@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270110T151500
+DTEND;TZID=Europe/Berlin:20270110T170000
+SUMMARY:Helene Weigel – Revoltionärin im Rampenlicht
+DESCRIPTION:D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bi
+ s heute bedeutet sie die Welt für jene Bretter\, die die Welt bedeuten. H
+ elene Weigel hat ein unglaubliches Vermächtnis hinterlassen
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/helene-weigel-revoltionaerin
+ -im-rampenlicht-2/2027-01-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:wholetrain-953b7f10@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270110T173000
+DTEND;TZID=Europe/Berlin:20270110T193000
+SUMMARY:Wholetrain
+DESCRIPTION:D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian 
+ Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Whol
+ etrain« die Geschichte einer Crew von vier Graffiti-Writern
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/wholetrain-2/2027-01-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:warnung-vor-einer-heiligen-nutte-923946b4@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270110T190000
+DTEND;TZID=Europe/Berlin:20270110T210000
+SUMMARY:Warnung vor einer heiligen Nutte
+DESCRIPTION:BRD 1971 | 103 min | Spielfilm | R: Rainer Werner Fassbinder | 
+ Ein Strandhotel irgendwo an der spanischen Küste. Ein Filmteam wartet auf
+  Starregisseur Jeff (Lou Castel)\, auf Filmmaterial und Fördergeld aus Bo
+ nn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/warnung-vor-einer-heiligen-n
+ utte/2027-01-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-f19f3d42@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270110T210000
+DTEND;TZID=Europe/Berlin:20270110T230000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-1
+ 0/
+END:VEVENT
+BEGIN:VEVENT
+UID:kreative-holzwerkstatt-ed413d70@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270111T150000
+DTEND;TZID=Europe/Berlin:20270111T180000
+SUMMARY:Kreative Holzwerkstatt
+DESCRIPTION:Für Kinder ab 4 Jahren in Begleitung einer erwachsenen Person\
+ n\nOhne Anmeldung\n\nKosten : Solidarische Materialkostenspende 1-5€\n\n
+ <!-- wp:paragraph ...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Holzwerk
+ statt (Untergeschoss)\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/winterliches-werken-und
+ -gestalten/?wcs_timestamp=1799679600
+END:VEVENT
+BEGIN:VEVENT
+UID:strick-cafe-481f1115@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270111T150000
+DTEND;TZID=Europe/Berlin:20270111T170000
+SUMMARY:Strick-Café
+DESCRIPTION:Für alle\, die Freude am Stricken haben\n\nOhne Anmeldung\n\nH
+ ast du Freude am Stricken und suchst Gleichgesinnte? Liegt bei dir zu Haus
+ e vielleicht ein angefangenes …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Café\, 
+ Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/strickcafe/?wcs_timesta
+ mp=1799679600
+END:VEVENT
+BEGIN:VEVENT
+UID:kraeuterwerkstatt-im-stadtteilzentrum-2a573db1@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270111T160000
+DTEND;TZID=Europe/Berlin:20270111T180000
+SUMMARY:Kräuterwerkstatt im Stadtteilzentrum
+DESCRIPTION:Die Kräuterpädagogin Claudia Scholz gibt in kleiner Runde ihr
+  Kräuterwissen weiter\, z. B. beim Kräuterspaziergang oder bei der Herst
+ ellung von Kräuterwasser\, Kräutersalz und Reinigungsmittel.\n\nDieses M
+ al geht es um Winter-Kosmetik: Eine Handcreme und ein Lippenbalsams mit Kr
+ äuterextrakten werden hergestellt.\n\nUhrzeit: 16:00-18:00 Uhr im Gartens
+ aal\nKursleiterin: Claudia Scholz\, Kräuterpädagogin\nKosten: 15 € ein
+ schließlich Material und Snack\nAnmeldung/Kontakt: cla.h.scholz@gmail.com
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:helene-weigel-revoltionaerin-im-rampenli-e57397b7@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270111T170000
+DTEND;TZID=Europe/Berlin:20270111T190000
+SUMMARY:Helene Weigel – Revoltionärin im Rampenlicht
+DESCRIPTION:D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bi
+ s heute bedeutet sie die Welt für jene Bretter\, die die Welt bedeuten. H
+ elene Weigel hat ein unglaubliches Vermächtnis hinterlassen
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/helene-weigel-revoltionaerin
+ -im-rampenlicht-2/2027-01-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:wholetrain-0c58df61@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270111T191500
+DTEND;TZID=Europe/Berlin:20270111T210000
+SUMMARY:Wholetrain
+DESCRIPTION:D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian 
+ Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Whol
+ etrain« die Geschichte einer Crew von vier Graffiti-Writern
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/wholetrain-2/2027-01-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-5411dd2c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270111T204500
+DTEND;TZID=Europe/Berlin:20270111T230000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-1
+ 1/
+END:VEVENT
+BEGIN:VEVENT
+UID:warnung-vor-einer-heiligen-nutte-0607924a@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270112T170000
+DTEND;TZID=Europe/Berlin:20270112T190000
+SUMMARY:Warnung vor einer heiligen Nutte
+DESCRIPTION:BRD 1971 | 103 min | Spielfilm | R: Rainer Werner Fassbinder | 
+ Ein Strandhotel irgendwo an der spanischen Küste. Ein Filmteam wartet auf
+  Starregisseur Jeff (Lou Castel)\, auf Filmmaterial und Fördergeld aus Bo
+ nn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/warnung-vor-einer-heiligen-n
+ utte/2027-01-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:wholetrain-815f6b73@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270112T190000
+DTEND;TZID=Europe/Berlin:20270112T210000
+SUMMARY:Wholetrain
+DESCRIPTION:D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian 
+ Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Whol
+ etrain« die Geschichte einer Crew von vier Graffiti-Writern
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/wholetrain-2/2027-01-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-a699171a@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270112T203000
+DTEND;TZID=Europe/Berlin:20270112T223000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-1
+ 2/
+END:VEVENT
+BEGIN:VEVENT
+UID:das-land-in-dem-ich-5ed1e554@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270113T170000
+DTEND;TZID=Europe/Berlin:20270113T190000
+SUMMARY:Das Land\, in dem ich geboren bin
+DESCRIPTION:D 2001 | 77 min | Dokumentarfilm | R: Marc Becker | Hansi Breie
+ r | OmU | Ein Film über Rumänien\, über den Osten und den Westen\, übe
+ r Gott und die Welt\, über zwei Mönche und vier Rumänen.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/das-land-in-dem-ich-geboren-
+ bin-2/2027-01-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:bread-and-rose-s-brot-438b1188@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270113T193000
+DTEND;TZID=Europe/Berlin:20270113T213000
+SUMMARY:»Bread and Rose’s / Brot und Blumen« – Präsentation der 3. A
+ usgabe der Zeitschrift »Bridges« & eine Begegnung mit »Bnei Avraham«. 
+ Mit Thaer Ayoub\, Mati Shemoelof & Yossi Lampel
+DESCRIPTION:Die dritte Ausgabe des Kulturmagazins »Bridges – Brücken 
+ – גשרים – لجسور« (AphorismA Verlag) widmet sich der Literat
+ ur in Zeiten von Krieg\, Gewalt und gesellschaftlicher Polarisierung.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://brotfabrik-berlin.de/veranstaltung/bread-and-roses-brot-und-blu
+ men-praesentation-der-3-ausgabe-der-zeitschrift-bridges-eine-begegnung-mit
+ -bnei-avraham-mit-thaer-ayoub-mati-shemoelo/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-50e9b506@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270113T211500
+DTEND;TZID=Europe/Berlin:20270113T230000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-1
+ 3/
+END:VEVENT
+BEGIN:VEVENT
+UID:singen-mit-kleinkind-bd314194@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270114T100000
+DTEND;TZID=Europe/Berlin:20270114T103000
+SUMMARY:Singen mit Kleinkind
+DESCRIPTION:Für Erwachsene mit Kleinkindern von 1-2 Jahren\n\nWir treffen 
+ uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung.
+  Es gibt klingendes Spielzeug und Percussion-Instrumente. Noten und Texte 
+ sind vorhanden\, bringt aber gerne eure Liedideen mit.\n\n<!-- /...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/singen-klingen-2-2/?wcs
+ _timestamp=1799920830
+END:VEVENT
+BEGIN:VEVENT
+UID:aus-der-tonne-25f5a534@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270114T160000
+DTEND;TZID=Europe/Berlin:20270114T173000
+SUMMARY:Aus der Tonne
+DESCRIPTION:Ein Upcycling- und Kreativangebot für Kinder ab 4 Jahren und B
+ ezugspersonen\n\nOhne Anmeldung\n\nHolt euren Müll\, Rammsch und Schrott 
+ aus der Tonne! Gemeinsam machen wir …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Kreativw
+ erkstatt (Untergeschoss)\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/sprechstunde-familienre
+ cht/?wcs_timestamp=1799942400
+END:VEVENT
+BEGIN:VEVENT
+UID:sieben-kreise-der-hoelle-c73a4087@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270114T170000
+DTEND;TZID=Europe/Berlin:20270114T190000
+SUMMARY:Sieben Kreise der Hölle
+DESCRIPTION:D 2026\, 94 min | Dokumentarfilm | R: Andrzej Klamt | Frank Ama
+ nn | OmU | Sie waren Studierende\, Banker oder Schauspieler. Nach dem Angr
+ iff Russlands auf die Ukraine entschieden sie sich\, freiwillig in den Kri
+ eg zu ziehen.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/sieben-kreise-der-hoelle/202
+ 7-01-14/
+END:VEVENT
+BEGIN:VEVENT
+UID:guten-abend-du-schoene-2df7a535@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270114T184500
+DTEND;TZID=Europe/Berlin:20270114T210000
+SUMMARY:Guten Abend\, du Schöne
+DESCRIPTION:D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 ersch
+ ien Maxie Wanders »Guten Morgen\, du Schöne« und wurde zu einem der ber
+ ühmtesten Bücher der DDR.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027
+ -01-14/
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-b9dee1088f57e3fc@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270114T204500
+DTEND;TZID=Europe/Berlin:20270114T230000
+RRULE:FREQ=DAILY;COUNT=5
+EXDATE;TZID=Europe/Berlin:20270116T204500,20270117T204500
+SUMMARY:Ink
+DESCRIPTION:UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU
+  | London im November 1969: Als der Journalist und Außenseiter Larry Lamb
+  (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens 
+ Rupert Murdoch (Guy Pearce) trifft
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-14/
+END:VEVENT
+BEGIN:VEVENT
+UID:singen-mit-baby-cf054ea3@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270115T100000
+DTEND;TZID=Europe/Berlin:20270115T103000
+SUMMARY:Singen mit Baby
+DESCRIPTION:Für Erwachsene mit Babys von 0-12 Monaten\n\nWir treffen uns i
+ m Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für
+  die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und 
+ Texte sind vorhanden\, eure eigenen Lied-Ideen …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/singen-klingen-2/?wcs_t
+ imestamp=1800007230
+END:VEVENT
+BEGIN:VEVENT
+UID:singen-mit-baby-737428d2@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270115T104500
+DTEND;TZID=Europe/Berlin:20270115T111500
+SUMMARY:Singen mit Baby
+DESCRIPTION:Für Erwachsene mit Babys von 0-12 Monaten\n\nWir treffen uns i
+ m Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für
+  die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und 
+ Texte sind vorhanden\, eure eigenen Lied-Ideen …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/singen-klingen-2-3/?wcs
+ _timestamp=1800009930
+END:VEVENT
+BEGIN:VEVENT
+UID:kinogold-lieblingsmenschen-efec2abd@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270115T140000
+SUMMARY:Kinogold: Lieblingsmenschen
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/lieblingsmenschen
+END:VEVENT
+BEGIN:VEVENT
+UID:kreative-holzwerkstatt-641f47b1@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270115T150000
+DTEND;TZID=Europe/Berlin:20270115T170000
+SUMMARY:Kreative Holzwerkstatt
+DESCRIPTION:für Kinder (ab 4 Jahren) mit Eltern\n\nOb Sägen\, Feilen\, H
+ ämmern oder Schleifen…in der kreativen Holzwerkstatt können Familien d
+ as Material Holz entdecken\, Formen finden und gestalten.\n\nUnter pädago
+ gischer Anleitung könnt ihr kleine oder auch größere Objekte bauen. Als
+  Familie könnt ihr entweder gemeinsam werkeln\, oder Bezugspersonen begle
+ iten und unterstützen ihre Kinder bei der Umsetzung ihrer Ideen. Im Vorde
+ rgrund steht die Freude am Ausprobieren.\n\nAuch andere Materialen wie zum
+  Beispiel Stoff und Farbe dürfen ergänzend zum Einsatz kommen.\n\nDabei 
+ entstehen überraschende Werke wie Roboter\, Raketen\, Lolis oder Fantasie
+ wesen.
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Holzwerk
+ statt (Untergeschoss)\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/offene-holzwerkstatt/?w
+ cs_timestamp=1800025200
+END:VEVENT
+BEGIN:VEVENT
+UID:guten-abend-du-schoene-fad00675@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270115T163000
+DTEND;TZID=Europe/Berlin:20270115T183000
+SUMMARY:Guten Abend\, du Schöne
+DESCRIPTION:D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 ersch
+ ien Maxie Wanders »Guten Morgen\, du Schöne« und wurde zu einem der ber
+ ühmtesten Bücher der DDR.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027
+ -01-15/
+END:VEVENT
+BEGIN:VEVENT
+UID:am-boden-71c3aa4d@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270115T200000
+DTEND;TZID=Europe/Berlin:20270115T220000
+SUMMARY:Am Boden
+DESCRIPTION:Ein Kampfpilot betritt die Bühne. Macho\, Patriot\, Kämpfer. 
+ Es ist eine Frau.
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/am-boden/2027-01-15/
+END:VEVENT
+BEGIN:VEVENT
+UID:helene-weigel-revoltionaerin-im-rampenli-a04c8f7c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270116T150000
+DTEND;TZID=Europe/Berlin:20270116T170000
+SUMMARY:Helene Weigel – Revoltionärin im Rampenlicht
+DESCRIPTION:D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bi
+ s heute bedeutet sie die Welt für jene Bretter\, die die Welt bedeuten. H
+ elene Weigel hat ein unglaubliches Vermächtnis hinterlassen
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/helene-weigel-revoltionaerin
+ -im-rampenlicht-2/2027-01-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:sieben-kreise-der-hoelle-411f6354@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270116T171500
+DTEND;TZID=Europe/Berlin:20270116T190000
+SUMMARY:Sieben Kreise der Hölle
+DESCRIPTION:D 2026\, 94 min | Dokumentarfilm | R: Andrzej Klamt | Frank Ama
+ nn | OmU | Sie waren Studierende\, Banker oder Schauspieler. Nach dem Angr
+ iff Russlands auf die Ukraine entschieden sie sich\, freiwillig in den Kri
+ eg zu ziehen.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/sieben-kreise-der-hoelle/202
+ 7-01-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:candlelight-coldplay-imagine-dragons-roc-a7219c69@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270116T180000
+SUMMARY:Candlelight: Coldplay & Imagine Dragons | Rock-Hymnen
+DESCRIPTION:Zwei Ausgaben der beliebten Candlelight-Konzerte an einem Abend
+ !
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=565
+END:VEVENT
+BEGIN:VEVENT
+UID:guten-abend-du-schoene-f626d230@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270116T190000
+DTEND;TZID=Europe/Berlin:20270116T210000
+SUMMARY:Guten Abend\, du Schöne
+DESCRIPTION:D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 ersch
+ ien Maxie Wanders »Guten Morgen\, du Schöne« und wurde zu einem der ber
+ ühmtesten Bücher der DDR.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027
+ -01-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:am-boden-eaafd557@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270116T200000
+DTEND;TZID=Europe/Berlin:20270116T220000
+SUMMARY:Am Boden
+DESCRIPTION:Ein Kampfpilot betritt die Bühne. Macho\, Patriot\, Kämpfer. 
+ Es ist eine Frau.
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/am-boden/2027-01-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:candlelight-coldplay-imagine-dragons-roc-a74284c4@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270116T203000
+SUMMARY:Candlelight: Coldplay & Imagine Dragons | Rock-Hymnen
+DESCRIPTION:Zwei Ausgaben der beliebten Candlelight-Konzerte an einem Abend
+ !
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=565
+END:VEVENT
+BEGIN:VEVENT
+UID:ink-a41652e1@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270116T210000
+DTEND;TZID=Europe/Berlin:20270116T230000
+SUMMARY:Ink
+DESCRIPTION:UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU
+  | London im November 1969: Als der Journalist und Außenseiter Larry Lamb
+  (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens 
+ Rupert Murdoch (Guy Pearce) trifft
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:sieben-kreise-der-hoelle-3c053777@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270117T150000
+DTEND;TZID=Europe/Berlin:20270117T170000
+SUMMARY:Sieben Kreise der Hölle
+DESCRIPTION:D 2026\, 94 min | Dokumentarfilm | R: Andrzej Klamt | Frank Ama
+ nn | OmU | Sie waren Studierende\, Banker oder Schauspieler. Nach dem Angr
+ iff Russlands auf die Ukraine entschieden sie sich\, freiwillig in den Kri
+ eg zu ziehen.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/sieben-kreise-der-hoelle/202
+ 7-01-17/
+END:VEVENT
+BEGIN:VEVENT
+UID:hops-hopsi-44398e31@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270117T153000
+SUMMARY:Hops & Hopsi
+DESCRIPTION:Hops\, der Oberkellner
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/hops-and-hopsi-00009/
+END:VEVENT
+BEGIN:VEVENT
+UID:im-dunkeln-liegt-ein-lied-73a24fc5@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270117T160000
+DTEND;TZID=Europe/Berlin:20270117T180000
+SUMMARY:Im Dunkeln liegt ein Lied
+DESCRIPTION:Von Jennifer Frank und Marie Bonnet | „Träumen will ich – 
+ schlafen aber nicht!“ Gute Nacht! Augen zu! Licht aus! Und dann?
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/im-dunkeln-liegt-ein-lied-2/
+ 2027-01-17/
+END:VEVENT
+BEGIN:VEVENT
+UID:guten-abend-du-schoene-b114e97f@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270117T170000
+DTEND;TZID=Europe/Berlin:20270117T190000
+SUMMARY:Guten Abend\, du Schöne
+DESCRIPTION:D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 ersch
+ ien Maxie Wanders »Guten Morgen\, du Schöne« und wurde zu einem der ber
+ ühmtesten Bücher der DDR.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027
+ -01-17/
+END:VEVENT
+BEGIN:VEVENT
+UID:alfie-der-verfuehrer-laesst-schoen-f9e305c6@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270117T190000
+DTEND;TZID=Europe/Berlin:20270117T210000
+SUMMARY:Alfie – Der Verführer lässt schön grüßen
+DESCRIPTION:UK 1966 | 114 min | Spielfilm | R: Lewis Gilbert | Ein bissiges
+ \, unwiderstehliches Meisterwerk des Swinging London – getragen von eine
+ r elektrisierenden Glanzleistung des jungen Michael Caine\, der mit diesem
+  Film zum Weltstar aufstieg.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/alfie-der-verfuehrer-laesst-
+ schoen-gruessen/2027-01-17/
+END:VEVENT
+BEGIN:VEVENT
+UID:ink-6c9a0859@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270117T210000
+DTEND;TZID=Europe/Berlin:20270117T230000
+SUMMARY:Ink
+DESCRIPTION:UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU
+  | London im November 1969: Als der Journalist und Außenseiter Larry Lamb
+  (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens 
+ Rupert Murdoch (Guy Pearce) trifft
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-17/
+END:VEVENT
+BEGIN:VEVENT
+UID:im-dunkeln-liegt-ein-lied-1202f270@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270118T100000
+DTEND;TZID=Europe/Berlin:20270118T120000
+SUMMARY:Im Dunkeln liegt ein Lied
+DESCRIPTION:Von Jennifer Frank und Marie Bonnet | „Träumen will ich – 
+ schlafen aber nicht!“ Gute Nacht! Augen zu! Licht aus! Und dann?
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/im-dunkeln-liegt-ein-lied-2/
+ 2027-01-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:kreative-holzwerkstatt-a89c43df@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270118T150000
+DTEND;TZID=Europe/Berlin:20270118T180000
+SUMMARY:Kreative Holzwerkstatt
+DESCRIPTION:Für Kinder ab 4 Jahren in Begleitung einer erwachsenen Person\
+ n\nOhne Anmeldung\n\nKosten : Solidarische Materialkostenspende 1-5€\n\n
+ <!-- wp:paragraph ...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Holzwerk
+ statt (Untergeschoss)\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/winterliches-werken-und
+ -gestalten/?wcs_timestamp=1800284400
+END:VEVENT
+BEGIN:VEVENT
+UID:strick-cafe-84d6d446@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270118T150000
+DTEND;TZID=Europe/Berlin:20270118T170000
+SUMMARY:Strick-Café
+DESCRIPTION:Für alle\, die Freude am Stricken haben\n\nOhne Anmeldung\n\nH
+ ast du Freude am Stricken und suchst Gleichgesinnte? Liegt bei dir zu Haus
+ e vielleicht ein angefangenes …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Café\, 
+ Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/strickcafe/?wcs_timesta
+ mp=1800284400
+END:VEVENT
+BEGIN:VEVENT
+UID:sieben-kreise-der-hoelle-c5d4eed6@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270118T170000
+DTEND;TZID=Europe/Berlin:20270118T190000
+SUMMARY:Sieben Kreise der Hölle
+DESCRIPTION:D 2026\, 94 min | Dokumentarfilm | R: Andrzej Klamt | Frank Ama
+ nn | OmU | Sie waren Studierende\, Banker oder Schauspieler. Nach dem Angr
+ iff Russlands auf die Ukraine entschieden sie sich\, freiwillig in den Kri
+ eg zu ziehen.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/sieben-kreise-der-hoelle/202
+ 7-01-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:guten-abend-du-schoene-71769539@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270118T184500
+DTEND;TZID=Europe/Berlin:20270118T210000
+SUMMARY:Guten Abend\, du Schöne
+DESCRIPTION:D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 ersch
+ ien Maxie Wanders »Guten Morgen\, du Schöne« und wurde zu einem der ber
+ ühmtesten Bücher der DDR.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027
+ -01-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:bad-meditators-club-dd2caf34@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270118T200000
+SUMMARY:Bad Meditators Club
+DESCRIPTION:Ein Abend mit Michael Curse Kurth
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/bad-meditators-club-00008/
+END:VEVENT
+BEGIN:VEVENT
+UID:buchvorstellung-ankommen-auf-dem-jakobsw-feb7a9d5@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270119T170000
+DTEND;TZID=Europe/Berlin:20270119T180000
+SUMMARY:Buchvorstellung: Ankommen auf dem Jakobsweg
+DESCRIPTION:Buchvorstellung: Ankommen auf dem Jakobsweg\n\nIn einer abwechs
+ lungsreichen Mischung aus Lesung und persönlichem Reisebericht nimmt die 
+ Autorin Jana Krok das Publikum mit auf den Camino Francés. Aus ihrem Roma
+ n „Ankommen auf dem Jakobsweg“ erzählt sie von Mut\, besonderen Begeg
+ nungen und persönlichen Erkenntnissen. Dazu teilt sie eigene Erfahrungen 
+ und gibt Einblicke in das Leben und die Herausforderungen des Pilgerns.
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:odeum-pro-wrestling-5395e608@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270123T170000
+SUMMARY:Odeum Pro Wrestling
+DESCRIPTION:Odeum Pro Wrestling und WrestlingSports begrüßen das Neue Jah
+ r mit ihrer 15. Show OPW Kick in the Doors !
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=562
+END:VEVENT
+BEGIN:VEVENT
+UID:spatzenkino-am-wochenende-winterzauber-43ce391f@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270124T110000
+SUMMARY:Spatzenkino am Wochenende: Winterzauber
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/spatzenkino
+END:VEVENT
+BEGIN:VEVENT
+UID:ballet-of-lights-cinderella-017b5bcc@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270124T153000
+SUMMARY:Ballet of Lights: Cinderella
+DESCRIPTION:Das klassische Märchen trifft auf modernes Ballett – mit leu
+ chtenden Kostümen\, beeindruckender Lichtinszenierung und einer Show\, di
+ e Magie neu definiert.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=564
+END:VEVENT
+BEGIN:VEVENT
+UID:tanztee-fuer-alle-bb4756e6@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270124T160000
+DTEND;TZID=Europe/Berlin:20270124T190000
+SUMMARY:Tanztee für alle
+DESCRIPTION:Tanz und Unterhaltung bei Kaffee\, Kuchen und Live-Musik.\nAnsp
+ rechpartnerin: Petra Mollnow\nKostenbeteiligung: 7€ / 6€ zzgl. Kaffee 
+ und Kuchen\nAnmeldung: 030.92 79 94 63 (Büro)
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Tanz
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ballet-of-lights-cinderella-4a54eb1b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270124T181500
+SUMMARY:Ballet of Lights: Cinderella
+DESCRIPTION:Das klassische Märchen trifft auf modernes Ballett – mit leu
+ chtenden Kostümen\, beeindruckender Lichtinszenierung und einer Show\, di
+ e Magie neu definiert.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=564
+END:VEVENT
+BEGIN:VEVENT
+UID:woher-wohin-veronika-fischer-persoenlich-7bf5df0c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270124T200000
+SUMMARY:Woher Wohin - Veronika Fischer persönlich
+DESCRIPTION:Moderiert von Kai Suttner
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/woher-wohin-veronika-fischer-persoenlic
+ h-00006/
+END:VEVENT
+BEGIN:VEVENT
+UID:toni-filmclub-erinnern-an-herrmann-a17a4ebd@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270127T180000
+SUMMARY:Toni Filmclub: Erinnern an Herrmann Zschoche - Bürgschaft für ein
+  Jahr
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/programm/
+END:VEVENT
+BEGIN:VEVENT
+UID:sheleadsnature-glasdach-im-gruenen-c6ce45ce@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270127T183000
+SUMMARY:SheLeadsNature – Glasdach im Grünen?
+DESCRIPTION:Impulse und Austausch zu Female Leadership im Naturschutz mit S
+ venja Schulze MdB (SPD)\, Susanne Baumann (NABU) und Selvi Naidu (WWF Deut
+ schland).
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=578
+END:VEVENT
+BEGIN:VEVENT
+UID:ballet-of-lights-dornroeschen-baeb4a32@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270131T153000
+SUMMARY:Ballet of Lights: Dornröschen
+DESCRIPTION:„Dornröschen“ als atemberaubende Tanz- und Lichtshow\, bei
+  der klassisches Ballett und moderne Technologie verschmelzen. Lokale Tän
+ zer:innen werden die Bühne mit glanzvollen Darbietungen und im Dunkeln fu
+ nkelnden Kostümen buchstäblich zum Leuchten bringen. Das zeitlose Märch
+ en von der verfluchten Prinzessin\, die durch den Kuss ihrer wahren Liebe 
+ erwacht\, entfaltet sich auf der Bühne in voller Pracht\, wenn Pirouetten
+  und der Schwerkraft trotzende Sprünge ein Kaleidoskop von Farben in den 
+ Raum werfen.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=580
+END:VEVENT
+BEGIN:VEVENT
+UID:ballet-of-lights-dornroeschen-d5031b50@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270131T181500
+SUMMARY:Ballet of Lights: Dornröschen
+DESCRIPTION:„Dornröschen“ als atemberaubende Tanz- und Lichtshow\, bei
+  der klassisches Ballett und moderne Technologie verschmelzen. Lokale Tän
+ zer:innen werden die Bühne mit glanzvollen Darbietungen und im Dunkeln fu
+ nkelnden Kostümen buchstäblich zum Leuchten bringen. Das zeitlose Märch
+ en von der verfluchten Prinzessin\, die durch den Kuss ihrer wahren Liebe 
+ erwacht\, entfaltet sich auf der Bühne in voller Pracht\, wenn Pirouetten
+  und der Schwerkraft trotzende Sprünge ein Kaleidoskop von Farben in den 
+ Raum werfen.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=580
+END:VEVENT
+BEGIN:VEVENT
+UID:filzen-fuer-gross-und-klein-392fcd7f@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270205T170000
+DTEND;TZID=Europe/Berlin:20270205T200000
+SUMMARY:Filzen für Groß und Klein
+DESCRIPTION:Filzen für Groß und Klein\n\nEin großer Haufen bunter Wolle\
+ , warmes Wasser\, Seife\, Freude am Handwerk – und schon entstehen die s
+ chönsten Dinge.\nDas Nassfilzen ist ein sehr altes Handwerk. Die Wolle ka
+ nn mit dieser Technik zu einem sehr festen und haltbaren Filz verarbeitet 
+ werden. In den Kursen könnt ihr Taschen\, Sitzkissen\, Kleidung\, Dekorat
+ ionen\, Spielzeuge und vieles mehr selber herstellen.\n\nDie Kurse sind f
+ ür Erwachsene und Kinder ab acht Jahren geeignet. Vorkenntnisse sind nich
+ t erforderlich.\n\nKosten:\n\nFreitags: 33€\nSonnabends: 45€\nbeide Ta
+ ge: 65€\nPreise inklusive Material\nErmäßigung auf Anfrage\n\nAnmeldun
+ g und Infos : Franziska 0177 3265082 (Ermäßigung auf Anfrage)
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:filzen-fuer-gross-und-klein-87acbf3a@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270206T110000
+DTEND;TZID=Europe/Berlin:20270206T160000
+SUMMARY:Filzen für Groß und Klein
+DESCRIPTION:Filzen für Groß und Klein\n\nEin großer Haufen bunter Wolle\
+ , warmes Wasser\, Seife\, Freude am Handwerk – und schon entstehen die s
+ chönsten Dinge.\nDas Nassfilzen ist ein sehr altes Handwerk. Die Wolle ka
+ nn mit dieser Technik zu einem sehr festen und haltbaren Filz verarbeitet 
+ werden. In den Kursen könnt ihr Taschen\, Sitzkissen\, Kleidung\, Dekorat
+ ionen\, Spielzeuge und vieles mehr selber herstellen.\n\nDie Kurse sind f
+ ür Erwachsene und Kinder ab acht Jahren geeignet. Vorkenntnisse sind nich
+ t erforderlich.\n\nKosten:\n\nFreitags: 33€\nSonnabends: 45€\nbeide Ta
+ ge: 65€\nPreise inklusive Material\nErmäßigung auf Anfrage\n\nAnmeldun
+ g und Infos : Franziska 0177 3265082 (Ermäßigung auf Anfrage)
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:tanztee-im-peter-edel-20e76b04@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270207T150000
+SUMMARY:Tanztee im PETER EDEL
+DESCRIPTION:Immer wieder Sonntags - mit Cindy & Norbert
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/tanztee-im-peter-edel-00013/
+END:VEVENT
+BEGIN:VEVENT
+UID:ballet-of-lights-dornroeschen-ee14e92c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270207T153000
+SUMMARY:Ballet of Lights: Dornröschen
+DESCRIPTION:„Dornröschen“ als atemberaubende Tanz- und Lichtshow\, bei
+  der klassisches Ballett und moderne Technologie verschmelzen. Lokale Tän
+ zer:innen werden die Bühne mit glanzvollen Darbietungen und im Dunkeln fu
+ nkelnden Kostümen buchstäblich zum Leuchten bringen. Das zeitlose Märch
+ en von der verfluchten Prinzessin\, die durch den Kuss ihrer wahren Liebe 
+ erwacht\, entfaltet sich auf der Bühne in voller Pracht\, wenn Pirouetten
+  und der Schwerkraft trotzende Sprünge ein Kaleidoskop von Farben in den 
+ Raum werfen.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=580
+END:VEVENT
+BEGIN:VEVENT
+UID:ballet-of-lights-dornroeschen-ea6fe753@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270207T181500
+SUMMARY:Ballet of Lights: Dornröschen
+DESCRIPTION:„Dornröschen“ als atemberaubende Tanz- und Lichtshow\, bei
+  der klassisches Ballett und moderne Technologie verschmelzen. Lokale Tän
+ zer:innen werden die Bühne mit glanzvollen Darbietungen und im Dunkeln fu
+ nkelnden Kostümen buchstäblich zum Leuchten bringen. Das zeitlose Märch
+ en von der verfluchten Prinzessin\, die durch den Kuss ihrer wahren Liebe 
+ erwacht\, entfaltet sich auf der Bühne in voller Pracht\, wenn Pirouetten
+  und der Schwerkraft trotzende Sprünge ein Kaleidoskop von Farben in den 
+ Raum werfen.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=580
+END:VEVENT
+BEGIN:VEVENT
+UID:kraeuterwerkstatt-im-stadtteilzentrum-43ca131e@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270208T160000
+DTEND;TZID=Europe/Berlin:20270208T180000
+SUMMARY:Kräuterwerkstatt im Stadtteilzentrum
+DESCRIPTION:Die Kräuterpädagogin Claudia Scholz gibt in kleiner Runde ihr
+  Kräuterwissen weiter\, z. B. beim Kräuterspaziergang oder bei der Herst
+ ellung von Kräuterwasser\, Kräutersalz und Reinigungsmittel.\n\nDieses M
+ al lädt sie zu einem Kiezspaziergang mit Baumbestimmung im Winter um den 
+ Weißensee .\n\nTreffpunkt ist am Strandbad bereits 15.15 Uhr.\n\nUhrzeit:
+  16:00-18:00 Uhr im Gartensaal\nKursleiterin: Claudia Scholz\, Kräuterpä
+ dagogin\nKosten: 15 € einschließlich Material und Snack\nAnmeldung/Kont
+ akt: cla.h.scholz@gmail.com
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:faschingsdienstag-im-kiezcafe-d022d443@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270209T160000
+DTEND;TZID=Europe/Berlin:20270209T180000
+SUMMARY:Faschingsdienstag im Kiezcafé
+DESCRIPTION:Feiern Sie mit uns den Faschingsdienstag im Kiezcafé! Neben Ka
+ ffee und Kuchen gibt es natürlich auch leckere Pfannkuchen. Wer mag\, kan
+ n gerne verkleidet kommen. Wir freuen uns auf einen bunten und fröhlichen
+  Nachmittag!
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:yannicks-salon-236eaf0a@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270210T193000
+SUMMARY:Yannicks Salon
+DESCRIPTION:Meisterwerke der Kammermusik
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/yannicks-salon-104725/
+END:VEVENT
+BEGIN:VEVENT
+UID:rock-of-ages-1752b625@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270213T150000
+SUMMARY:ROCK OF AGES
+DESCRIPTION:Legendäre 80er-Hits\, eine Live-Band auf der Bühne und Energi
+ e pur. Mitrocken im kompletten 80er-Rock-Look ausdrücklich erlaubt! Das e
+ nglischsprachige Musical Theatre Berlin bringt das ultimative 80er-Rock-Er
+ lebnis auf die Bühne - eine mitreißende Amateurproduktion des Broadway-M
+ usicals Rock of Ages
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=579
+END:VEVENT
+BEGIN:VEVENT
+UID:rock-of-ages-89b4eb07@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270213T190000
+SUMMARY:ROCK OF AGES
+DESCRIPTION:Legendäre 80er-Hits\, eine Live-Band auf der Bühne und Energi
+ e pur. Mitrocken im kompletten 80er-Rock-Look ausdrücklich erlaubt! Das e
+ nglischsprachige Musical Theatre Berlin bringt das ultimative 80er-Rock-Er
+ lebnis auf die Bühne - eine mitreißende Amateurproduktion des Broadway-M
+ usicals Rock of Ages
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=579
+END:VEVENT
+BEGIN:VEVENT
+UID:rock-of-ages-8b7d28d3@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270214T140000
+SUMMARY:ROCK OF AGES
+DESCRIPTION:Legendäre 80er-Hits\, eine Live-Band auf der Bühne und Energi
+ e pur. Mitrocken im kompletten 80er-Rock-Look ausdrücklich erlaubt! Das e
+ nglischsprachige Musical Theatre Berlin bringt das ultimative 80er-Rock-Er
+ lebnis auf die Bühne - eine mitreißende Amateurproduktion des Broadway-M
+ usicals Rock of Ages
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=579
+END:VEVENT
+BEGIN:VEVENT
+UID:rock-of-ages-89fa8a28@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270214T180000
+SUMMARY:ROCK OF AGES
+DESCRIPTION:Legendäre 80er-Hits\, eine Live-Band auf der Bühne und Energi
+ e pur. Mitrocken im kompletten 80er-Rock-Look ausdrücklich erlaubt! Das e
+ nglischsprachige Musical Theatre Berlin bringt das ultimative 80er-Rock-Er
+ lebnis auf die Bühne - eine mitreißende Amateurproduktion des Broadway-M
+ usicals Rock of Ages
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=579
+END:VEVENT
+BEGIN:VEVENT
+UID:fastenbrechen-im-stadtteilzentrum-e3b58536@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270217T183000
+DTEND;TZID=Europe/Berlin:20270217T200000
+SUMMARY:Fastenbrechen im Stadtteilzentrum
+DESCRIPTION:Wir feiern gemeinsam das Fastenbrechen (Ramadan) im Stadtteilze
+ ntrum Weißensee. Alle sind herzlich willkommen\, unabhängig von ihrer re
+ ligiösen Überzeugung. Jede:r bringt etwas zum gemeinsamen Essen mit. Spo
+ ntane Teilnahme möglich\, Rückfragen bei conny.weiland@frei-zeit-haus.de
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:donna-the-show-3ef199d8@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270218T183000
+SUMMARY:Donna The Show
+DESCRIPTION:Entstanden aus dem Drang\, etwas Wagemutiges und Experimentelle
+ s auf die Bühne zu bringen\, lässt Donna The Show das Revue-Theater des 
+ 20. Jahrhundert in einer ungefilterten\, sinnlichen und experimentierfreud
+ igen Form neu aufleben.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=557
+END:VEVENT
+BEGIN:VEVENT
+UID:donna-the-show-84288f04@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270218T210000
+SUMMARY:Donna The Show
+DESCRIPTION:Entstanden aus dem Drang\, etwas Wagemutiges und Experimentelle
+ s auf die Bühne zu bringen\, lässt Donna The Show das Revue-Theater des 
+ 20. Jahrhundert in einer ungefilterten\, sinnlichen und experimentierfreud
+ igen Form neu aufleben.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=557
+END:VEVENT
+BEGIN:VEVENT
+UID:kinogold-berlin-ecke-schoenhauser-8832fd38@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270219T140000
+SUMMARY:Kinogold: Berlin\, Ecke Schönhauser
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/programm/
+END:VEVENT
+BEGIN:VEVENT
+UID:donna-the-show-f85cb9f7@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270219T183000
+SUMMARY:Donna The Show
+DESCRIPTION:Entstanden aus dem Drang\, etwas Wagemutiges und Experimentelle
+ s auf die Bühne zu bringen\, lässt Donna The Show das Revue-Theater des 
+ 20. Jahrhundert in einer ungefilterten\, sinnlichen und experimentierfreud
+ igen Form neu aufleben.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=557
+END:VEVENT
+BEGIN:VEVENT
+UID:donna-the-show-c214a5f5@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270219T210000
+SUMMARY:Donna The Show
+DESCRIPTION:Entstanden aus dem Drang\, etwas Wagemutiges und Experimentelle
+ s auf die Bühne zu bringen\, lässt Donna The Show das Revue-Theater des 
+ 20. Jahrhundert in einer ungefilterten\, sinnlichen und experimentierfreud
+ igen Form neu aufleben.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=557
+END:VEVENT
+BEGIN:VEVENT
+UID:fil-cccf8af1@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270220T200000
+SUMMARY:FIL
+DESCRIPTION:Lieder of the world
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/fil-00007/
+END:VEVENT
+BEGIN:VEVENT
+UID:spatzenkino-am-wochenende-schneevergnueg-7bd50864@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270221T110000
+SUMMARY:Spatzenkino am Wochenende: Schneevergnügen
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/programm/
+END:VEVENT
+BEGIN:VEVENT
+UID:ballet-of-lights-cinderella-472d9abc@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270221T153000
+SUMMARY:Ballet of Lights: Cinderella
+DESCRIPTION:Das klassische Märchen trifft auf modernes Ballett – mit leu
+ chtenden Kostümen\, beeindruckender Lichtinszenierung und einer Show\, di
+ e Magie neu definiert.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=564
+END:VEVENT
+BEGIN:VEVENT
+UID:ballet-of-lights-cinderella-bf55c4f9@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270221T181500
+SUMMARY:Ballet of Lights: Cinderella
+DESCRIPTION:Das klassische Märchen trifft auf modernes Ballett – mit leu
+ chtenden Kostümen\, beeindruckender Lichtinszenierung und einer Show\, di
+ e Magie neu definiert.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=564
+END:VEVENT
+BEGIN:VEVENT
+UID:june-kater-berliner-cocktail-iii-09d8e788@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270224T193000
+SUMMARY:June Kater: Berliner Cocktail III
+DESCRIPTION:Ein BERLINER COCKTAIL – kräftig geschüttelt\, nicht gerühr
+ t. Musik\, Varieté\, Swing & Bond-Sound im 20er-Jahre-Flair mit der fanta
+ stischen June Kater.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=577
+END:VEVENT
+BEGIN:VEVENT
+UID:neu-zeit-f91524f9@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270224T200000
+SUMMARY:Neu-Zeit
+DESCRIPTION:Dr. Neu trifft Gabriele Gysi
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/neu-zeit-104127/
+END:VEVENT
+BEGIN:VEVENT
+UID:sonntagsschoen-c6937fdd@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270228T160000
+SUMMARY:Sonntagsschön
+DESCRIPTION:Indie & Wave Tanzcafé
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/sonntagsschoen-00017/
+END:VEVENT
+BEGIN:VEVENT
+UID:gays-friends-678def3d@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270306T200000
+SUMMARY:Gays & Friends
+DESCRIPTION:Party mit DJ's - 90'ziger Jahre
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/gays-and-friends-00016/
+END:VEVENT
+BEGIN:VEVENT
+UID:spatzenkino-am-wochenende-fruehlingsgefu-4662e089@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270307T110000
+SUMMARY:Spatzenkino am Wochenende: Frühlingsgefühle
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/programm/
+END:VEVENT
+BEGIN:VEVENT
+UID:erika-vikman-a67055ce@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270308T200000
+SUMMARY:ERIKA VIKMAN
+DESCRIPTION:Erika Vikman is one of Finland’s brightest stars and a trailb
+ lazer in feminist pop. Vikman has redefined the modern pop diva with a bol
+ d image that has captivated an international audience. She became a househ
+ o
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/erika-vikman-101942/
+END:VEVENT
+BEGIN:VEVENT
+UID:hops-hopsi-9c1dcd27@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270309T100000
+SUMMARY:Hops & Hopsi
+DESCRIPTION:Hops\, der Oberkellner
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/hops-and-hopsi-00010/
+END:VEVENT
+BEGIN:VEVENT
+UID:secret-screening-mit-beau-miles-65e55961@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270311T200000
+SUMMARY:Secret Screening mit Beau Miles
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/secret-screening-mit-beau-miles-00018/
+END:VEVENT
+BEGIN:VEVENT
+UID:mark-eitzel-our-man-in-e4937194@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270316T200000
+SUMMARY:Mark Eitzel (+ Our Man In The Field)
+DESCRIPTION:Mark Eitzel (American Music Club) kommt für seine erste Tourne
+ e seit zehn Jahren nach Deutschland. Neben älteren Klassikern des America
+ n Music Club\, die auf einem neuen Box-Set erscheinen werden\, wird Mark S
+ ongs aus früheren Soloalben und einer neuen Vinyl-EP spielen.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=566
+END:VEVENT
+BEGIN:VEVENT
+UID:buchgespraeche-9012ee2e@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270322T200000
+SUMMARY:BUCHGESPRÄCHE
+DESCRIPTION:Sören Benn trifft Arne Semsrott
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/buchgespraeche-00014/
+END:VEVENT
+BEGIN:VEVENT
+UID:frack-spitzenhoeschen-19-f4c1aeb5@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270327T190000
+SUMMARY:Frack & Spitzenhöschen #19
+DESCRIPTION:Frack & Spitzenhöschen – die Grüne Fee und ihre Zauberwesen
+  entführen in ein wildes Abenteuer aus Theater\, Varieté und Burlesque. 
+ Magisch\, unsinnig und … nur für Erwachsene! Willkommen im Feenreich!
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=567
+END:VEVENT
+BEGIN:VEVENT
+UID:jordan-prince-royal-highness-comedy-954a361f@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270401T200000
+SUMMARY:Jordan Prince - Royal Highness Comedy Tour 2027
+DESCRIPTION:Mit seiner einzigartigen Sicht auf das Leben in Deutschland hat
+  Comedian und Content-Creator Jordan Prince zunächst Online ein großes P
+ ublikum begeistert\, das schon bald auch zahlreich in seine Live-Auftritte
+  strömte. Im Frühjahr 2027 bringt er seinen bissigen\, selbstironischen 
+ Humor im Rahmen seiner bisher größten Tour erneut auf die Bühne.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=568
+END:VEVENT
+BEGIN:VEVENT
+UID:sinatra-the-swingin-ladies-7d139d5b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270403T200000
+SUMMARY:SINATRA & The Swingin` Ladies
+DESCRIPTION:Für die Saison 2027/28 haben sich Roger Pabst und seine Gesang
+ spartnerinnen etwas ganz Besonderes einfallen lassen: Die Hits von Frankie
+  Boy im Duett!
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/sinatra-and-the-swingin-ladies-101106/
+END:VEVENT
+BEGIN:VEVENT
+UID:flower-face-3e74baaa@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270413T200000
+SUMMARY:Flower Face
+DESCRIPTION:'Kill the Muse'-Tour 2027
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/flower-face-00004/
+END:VEVENT
+BEGIN:VEVENT
+UID:siegfried-joy-las-vegas-fuer-fd84b6e4@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270613T150000
+SUMMARY:Siegfried & Joy Las Vegas für Kinder
+DESCRIPTION:Fabelhafte Tricks\, verblüffende Geschichten und ganz viel Cha
+ rme\, Witz und Liebe für Magie: Die Auftritte von Siegfried & Joy zeigen\
+ , dass Zauberkunst alles andere als eingestaubt ist\, sondern riesigen Spa
+ ß macht. Ihre Auftritte sorgen nicht nur in den Theatern der Welt oder im
+  Internet für große Augen – auch bei ihrer Familienshow nehmen die bei
+ den Berliner Magier alle Generationen mit auf eine glitzernde Reise. Ob ju
+ ng oder alt\, ob früh oder spät: Wenn Siegfried & Joy ihre Illusionen pr
+ äsentieren und für mitreißende Interaktion bei groß und klein sorgen\,
+  bleibt niemand mit Zweifeln an der Magie zurück!\n\nHomepage:\n\nhttps:/
+ /siegfriedandjoy.de\n\nSocial Media:\n\nhttps://www.instagram.com/siegfrie
+ dundjoy/\n\nhttps://www.facebook.com/siegfriedundjoy\nVorverkauf\n[maxbutt
+ on id="1" url="https://shop.siegfriedandjoy.de/product/104361/siegfried-jo
+ y-freilichtbuehne-weissensee-berlin-am-13-06-2027"]
+LOCATION:Große Bühne\, Große Seestraße 10\, Berlin-Weißensee\, Berlin\
+ , 13086\, Deutschland
+CATEGORIES:Kultur
+URL:https://freilichtbuehne-weissensee.de/events/siegfried-joy-las-vegas-fu
+ er-kinder/
+END:VEVENT
+BEGIN:VEVENT
+UID:nach-haus-die-seilschaft-668fead3@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270709T190000
+SUMMARY:Nach Haus – Die Seilschaft
+DESCRIPTION:1997 stand „Die Seilschaft“ zum letzten Mal mit Gerhard Gun
+ dermann auf der Freilichtbühne Weißensee. Ein Jahr später\, nach seinem
+  Tod\, kamen Musiker und Publikum hier noch einmal zu einem allerletzten K
+ onzert zusammen. So dachte man.\n\nJetzt kehrt Die Seilschaft an einen bes
+ onderen Ort ihrer Geschichte zurück und unterbricht für diesen Abend die
+  aktuelle „UNGEFILTERT“-Tour.\n\nAm 09. Juli werden Menschen im Publik
+ um stehen\, die vor 30 Jahren schon dabei waren und solche\, die Gunderman
+ n nie live erleben konnten. Beides gehört zusammen.\n\nSo treffen in Wei
+ ßensee zwei Zeiten aufeinander: die Erinnerung an Konzerte mit Gundermann
+  und die Gegenwart einer Band\, die ihre Geschichte kontinuierlich weiters
+ chreibt.\n\nDie Seilschaft kommt „Nach Haus“: am 09. Juli 2027 auf die
+  Freilichtbühne Weißensee.\nVorverkauf
+LOCATION:Große Bühne\, Große Seestraße 10\, Berlin-Weißensee\, Berlin\
+ , 13086\, Deutschland
+CATEGORIES:Musik
+URL:https://freilichtbuehne-weissensee.de/events/nach-haus-die-seilschaft/
+END:VEVENT
+END:VCALENDAR

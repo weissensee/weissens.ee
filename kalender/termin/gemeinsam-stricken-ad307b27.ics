@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:gemeinsam-stricken-ad307b27@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270203T160000
+DTEND;TZID=Europe/Berlin:20270203T180000
+SUMMARY:Gemeinsam Stricken
+DESCRIPTION:Wir treffen uns in der Bibliothek\, um gemeinsam zu Stricken! D
+ as Angebot richtet sich an *alle Altersgruppen*\, für Anfänger_innen und
+  Fortgeschrittene.\n\nGerne können eigene Materialien mitgebracht werden\
+ , ein Grundstock zum Einstieg ist vorhanden.\n\nWir Stricken in der Kreati
+ vLounge in der 1. Etage\n\n*Anmeldung erwünscht* unter (030) 90295-3867 o
+ der wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\nAlle weiteren 
+ Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalende
+ r/index.php?c=22&detail=253708
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#gemeinsam-stricken-ad307b27
+END:VEVENT
+END:VCALENDAR

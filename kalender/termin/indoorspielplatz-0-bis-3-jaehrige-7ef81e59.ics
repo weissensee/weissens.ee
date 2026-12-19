@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:indoorspielplatz-0-bis-3-jaehrige-7ef81e59@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270104T100000
+DTEND;TZID=Europe/Berlin:20270104T130000
+SUMMARY:Indoorspielplatz (0- bis 3-Jährige)
+DESCRIPTION:Kinder wollen sich bewegen\, toben und unter Kindern sein – a
+ uch bei schlechtem Wetter oder mal in einem kleinen\, geschützten Raum. U
+ nser Indoorspielplatz bietet den Kleinsten die Möglichkeit\, sich in gesc
+ hützter Umgebung auszutoben\, zu spielen und neue Freund*innen kennenzule
+ rnen. Kommt vorbei und genießt gemeinsam mit euren Kindern eine fröhlich
+ e Spielzeit drinnen\, warm und wetterunabhängig. Kinderwägen können par
+ kseitig am hinteren Eingang abgestellt und abgeschlossen werden.\nMontag\,
+  10 – 13 Uhr im Bewegungsraum (UG)\nAnmeldung: nicht erforderlich\nKoste
+ n: 2 € pro Treffen als Spende erwünscht
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Spielen
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+END:VCALENDAR

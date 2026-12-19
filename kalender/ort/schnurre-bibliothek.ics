@@ -1,0 +1,1099 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:weissens.ee – Wolfdietrich-Schnurre-Bibliothek
+X-WR-CALDESC:Der Event-Kalender für Berlin-Weißensee. Finde Märkte\, Kon
+ zerte\, Workshops und mehr in deinem Kiez.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20250330T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20251026T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:coding-co-72d5723f@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T160000
+SUMMARY:Coding & Co.
+DESCRIPTION:MINT-Workshops in der Bibliothek für Kinder - die Altersempfeh
+ lung richtet sich je nach Thema\n\n*Bitte meldet euch an*unter (030) 90295
+  3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow. berlin.de\n\nDie n
+ ächsten Termine:\n\n*14.12. BlueBots*\nab 6 Jahre\n*21.12. Osmo*\nab 6 Ja
+ hre\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.b
+ erlin.de/land/kalender/index.php?c=22&detail=270247
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#coding-co-72d5723f
+END:VEVENT
+BEGIN:VEVENT
+UID:kamishibai-erzaehltheater-ba9ff29f@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261221T163000
+SUMMARY:Kamishibai Erzähltheater
+DESCRIPTION:Immer montags (außer in den Sommerferien) um 16:30 in der Kind
+ erbibliothek am Podest\nWir haben viele spannende und lustige Geschichten 
+ für neugierige Kinder parat - abwechselnd auf Deutsch (jeden 1. und 3. Mo
+ ntag des Monats) und *auch mehrsprachig* (jeden 2. und 4. Montag des Monat
+ s)\n\nEine Anmeldung ist nicht nötig\, kommt einfach vorbei - wir freuen 
+ uns auf euch!\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhtt
+ ps://www.berlin.de/land/kalender/index.php?c=22&detail=241924
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#kamishibai-erzaehltheater-ba9ff29f
+END:VEVENT
+BEGIN:VEVENT
+UID:geschichten-kiste-b4704bff@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261222T150000
+SUMMARY:Geschichten-Kiste
+DESCRIPTION:*Am 29.12. macht das Angebot Winterpause :)*\n\nJeden Dienstag 
+ um 15 Uhr öffnen wir unsere Geschichten-Kiste für euch!\nEinfach hinsetz
+ en\, lauschen und schöne Illustrationen anschauen.\nWir freuen uns auf eu
+ ch!\n\nFür Kinder. Keine Anmeldung nötig\n\nAlle weiteren Veranstaltungs
+ details finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=
+ 22&detail=270517
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#geschichten-kiste-b4704bff
+END:VEVENT
+BEGIN:VEVENT
+UID:dialog-in-deutsch-cc98151c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261222T190000
+SUMMARY:Dialog in Deutsch
+DESCRIPTION:Wir treffen uns einmal pro Woche eine Stunde *online*\, um deut
+ sch zu sprechen. Wir\, das sind Teilnehmer_innen aus aller Welt\, meist ju
+ nge Erwachsene\, die in Deutschland leben und mehr deutsch sprechen wollen
+  und ein bis zwei Moderator_innen mit Muttersprache Deutsch.\n\nUnsere Ges
+ prächsthemen finden wir spontan während der Stunde\, meist Alltagsthemen
+  wie Essen\, Reisen\, Freizeitaktivitäten\, Feiertage etc. Wir wollen ins
+  Sprechen kommen\; Ziel ist\, dass wir uns verstehen\, nicht\, dass wir in
+  Grammatik oder Ausdruck perfekt sind.\n\n*Bitte meldet euch an\, wenn ihr
+  zum ersten mal mitmachen möchtet:*\nPer Telefon unter (030) 90295-3867 o
+ der per Mail an wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\n*W
+ ir suchen eine zweite Person für die Moderation der Gruppe!*\n\nKannst du
+  gut zuhören und redest gerne mit Leuten? Dann mach mit bei Dialog in Deu
+ tsch!\nDu solltest Spaß daran haben\, immer wieder mit unterschiedlichen 
+ Leuten über Alltagsthemen in einfachen Sätzen zu sprechen und die Gruppe
+  zu moderieren. Du kannst gut zuhören und gehst offen auf die Teilnehmer*
+ innen aus verschiedenen Nationen zu. Dein Ziel ist\, sie zum Sprechen zu b
+ ringen\, du musst nicht selbst viel erzählen.\nKlingt das …
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#dialog-in-deutsch-cc98151c
+END:VEVENT
+BEGIN:VEVENT
+UID:repair-cafe-ca2dbe6f@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261223T160000
+SUMMARY:Repair-Café
+DESCRIPTION:*Hilfe zur Selbsthilfe bei der Reparatur kleiner Haushaltsgerä
+ te*\nWer technische und handwerkliche Fähigkeiten hat\, kann sie weiterge
+ ben – wer sie nicht hat\, kann sich das Wissen der Expert_innen zunutze 
+ machen. Reparieren macht Spaß und ist oft einfacher\, als man denkt! In l
+ ockerer Atmosphäre heißt es wieder gemeinsam Tüfteln\, Reparieren oder 
+ sein Wissen weitergeben – darum geht es beim Repair-Café.\n\nWir helfen
+  Ihnen das Problem zu finden und das defekte Gerät zu reparieren.\n\nDas 
+ Angebot richtet sich an alle Altersgruppen\n\n*Anmeldung erwünscht* unter
+  (030) 90295-3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.d
+ e\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.ber
+ lin.de/land/kalender/index.php?c=22&detail=267133
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#repair-cafe-ca2dbe6f
+END:VEVENT
+BEGIN:VEVENT
+UID:kamishibai-erzaehltheater-788e3254@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261228T163000
+SUMMARY:Kamishibai Erzähltheater
+DESCRIPTION:Immer montags (außer in den Sommerferien) um 16:30 in der Kind
+ erbibliothek am Podest\nWir haben viele spannende und lustige Geschichten 
+ für neugierige Kinder parat - abwechselnd auf Deutsch (jeden 1. und 3. Mo
+ ntag des Monats) und *auch mehrsprachig* (jeden 2. und 4. Montag des Monat
+ s)\n\nEine Anmeldung ist nicht nötig\, kommt einfach vorbei - wir freuen 
+ uns auf euch!\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhtt
+ ps://www.berlin.de/land/kalender/index.php?c=22&detail=241924
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#kamishibai-erzaehltheater-788e3254
+END:VEVENT
+BEGIN:VEVENT
+UID:dialog-in-deutsch-83c2f1ad@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261229T190000
+SUMMARY:Dialog in Deutsch
+DESCRIPTION:Wir treffen uns einmal pro Woche eine Stunde *online*\, um deut
+ sch zu sprechen. Wir\, das sind Teilnehmer_innen aus aller Welt\, meist ju
+ nge Erwachsene\, die in Deutschland leben und mehr deutsch sprechen wollen
+  und ein bis zwei Moderator_innen mit Muttersprache Deutsch.\n\nUnsere Ges
+ prächsthemen finden wir spontan während der Stunde\, meist Alltagsthemen
+  wie Essen\, Reisen\, Freizeitaktivitäten\, Feiertage etc. Wir wollen ins
+  Sprechen kommen\; Ziel ist\, dass wir uns verstehen\, nicht\, dass wir in
+  Grammatik oder Ausdruck perfekt sind.\n\n*Bitte meldet euch an\, wenn ihr
+  zum ersten mal mitmachen möchtet:*\nPer Telefon unter (030) 90295-3867 o
+ der per Mail an wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\n*W
+ ir suchen eine zweite Person für die Moderation der Gruppe!*\n\nKannst du
+  gut zuhören und redest gerne mit Leuten? Dann mach mit bei Dialog in Deu
+ tsch!\nDu solltest Spaß daran haben\, immer wieder mit unterschiedlichen 
+ Leuten über Alltagsthemen in einfachen Sätzen zu sprechen und die Gruppe
+  zu moderieren. Du kannst gut zuhören und gehst offen auf die Teilnehmer*
+ innen aus verschiedenen Nationen zu. Dein Ziel ist\, sie zum Sprechen zu b
+ ringen\, du musst nicht selbst viel erzählen.\nKlingt das …
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#dialog-in-deutsch-83c2f1ad
+END:VEVENT
+BEGIN:VEVENT
+UID:montags-spielrunde-2b5ef0c6@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270104T160000
+DTEND;TZID=Europe/Berlin:20270104T180000
+SUMMARY:Montags-Spielrunde
+DESCRIPTION:*Am 21.12. macht das Angebot Winterpause :)*\n*Nächster Termin
+ : 04.01.27*\n\nHast du Lust auf einen gemütlichen Nachmittag in guter Ges
+ ellschaft? Egal ob Klassiker oder moderne Strategiespiele - bei uns kommen
+  alle auf ihre Kosten!\n\n*Was euch erwartet:*\n- *für Erwachsene*: Spann
+ ende Gesellschaftsspiele und neue Kontakte\n- *für Familien und Kinder*: 
+ Pädagogisch wertvolle Spiele\, die Spaß machen und fördern\n- *für all
+ e Generationen*: Jung und alt spielen gemeinsam - für einen lebendigen Au
+ stausch\n\nUnser Angebot: Wir nutzen Spiele aus unserem vielfältigen Bibl
+ iotheksbestand. Gerne könnt ihr aber auch euer eigenes Lieblingsspiel mit
+ bringen und mit anderen teilen!\n\nKommt einfach vorbei - wir freuen uns a
+ uf euch!\n\n*Jeden 1. und 3. Montag in der KreativLounge in der 1. Etage d
+ er Bibliothek*\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nht
+ tps://www.berlin.de/land/kalender/index.php?c=22&detail=279082
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#montags-spielrunde-2b5ef0c6
+END:VEVENT
+BEGIN:VEVENT
+UID:kamishibai-erzaehltheater-9b859a54@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270104T163000
+SUMMARY:Kamishibai Erzähltheater
+DESCRIPTION:Immer montags (außer in den Sommerferien) um 16:30 in der Kind
+ erbibliothek am Podest\nWir haben viele spannende und lustige Geschichten 
+ für neugierige Kinder parat - abwechselnd auf Deutsch (jeden 1. und 3. Mo
+ ntag des Monats) und *auch mehrsprachig* (jeden 2. und 4. Montag des Monat
+ s)\n\nEine Anmeldung ist nicht nötig\, kommt einfach vorbei - wir freuen 
+ uns auf euch!\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhtt
+ ps://www.berlin.de/land/kalender/index.php?c=22&detail=241924
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#kamishibai-erzaehltheater-9b859a54
+END:VEVENT
+BEGIN:VEVENT
+UID:geschichten-kiste-174caee5@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270105T150000
+SUMMARY:Geschichten-Kiste
+DESCRIPTION:*Am 29.12. macht das Angebot Winterpause :)*\n\nJeden Dienstag 
+ um 15 Uhr öffnen wir unsere Geschichten-Kiste für euch!\nEinfach hinsetz
+ en\, lauschen und schöne Illustrationen anschauen.\nWir freuen uns auf eu
+ ch!\n\nFür Kinder. Keine Anmeldung nötig\n\nAlle weiteren Veranstaltungs
+ details finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=
+ 22&detail=270517
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#geschichten-kiste-174caee5
+END:VEVENT
+BEGIN:VEVENT
+UID:dialog-in-deutsch-9c7e2f8f@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270105T190000
+SUMMARY:Dialog in Deutsch
+DESCRIPTION:Wir treffen uns einmal pro Woche eine Stunde *online*\, um deut
+ sch zu sprechen. Wir\, das sind Teilnehmer_innen aus aller Welt\, meist ju
+ nge Erwachsene\, die in Deutschland leben und mehr deutsch sprechen wollen
+  und ein bis zwei Moderator_innen mit Muttersprache Deutsch.\n\nUnsere Ges
+ prächsthemen finden wir spontan während der Stunde\, meist Alltagsthemen
+  wie Essen\, Reisen\, Freizeitaktivitäten\, Feiertage etc. Wir wollen ins
+  Sprechen kommen\; Ziel ist\, dass wir uns verstehen\, nicht\, dass wir in
+  Grammatik oder Ausdruck perfekt sind.\n\n*Bitte meldet euch an\, wenn ihr
+  zum ersten mal mitmachen möchtet:*\nPer Telefon unter (030) 90295-3867 o
+ der per Mail an wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\n*W
+ ir suchen eine zweite Person für die Moderation der Gruppe!*\n\nKannst du
+  gut zuhören und redest gerne mit Leuten? Dann mach mit bei Dialog in Deu
+ tsch!\nDu solltest Spaß daran haben\, immer wieder mit unterschiedlichen 
+ Leuten über Alltagsthemen in einfachen Sätzen zu sprechen und die Gruppe
+  zu moderieren. Du kannst gut zuhören und gehst offen auf die Teilnehmer*
+ innen aus verschiedenen Nationen zu. Dein Ziel ist\, sie zum Sprechen zu b
+ ringen\, du musst nicht selbst viel erzählen.\nKlingt das …
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#dialog-in-deutsch-9c7e2f8f
+END:VEVENT
+BEGIN:VEVENT
+UID:bilderbuchkino-6dece01d@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270106T100000
+SUMMARY:Bilderbuchkino
+DESCRIPTION:Jeden 1. und 3. Mittwoch um 10:00 Uhr (außer im Juli + August)
+  findet unser Bilderbuchkino für Kinder statt - empfohlen ab 4 Jahren.\nD
+ as Bilderbuchkino wird gezeigt im Veranstaltungsraum der Bibliothek in der
+  3. Etage\, Raum 310.\n\nFür einzelne Familien/Begleitpersonen mit Kind(e
+ rn) ist keine Anmeldung nötig\, kommt gern einfach vorbei!\n\n*Gruppen (K
+ iTas\, Schulklassen...) melden sich bitte am 1. Werktag des Vormonats an* 
+ über (030) 90295-3867 oder per Mail an wolfdietrich-schnurre-bibliothek@b
+ a-pankow.berlin.de\n\n*Dezember\n02.12.26 & 16.12.26*\n*Das Weihnachtswuns
+ chtraumbett* von Wolfram Hänel\nWas soll sich Marie nur wünschen? Egal w
+ as es ist\, immer sagen ihre Eltern\, dass es unmöglich wäre. Doch was h
+ at Papa auf einmal für eine Idee?\n\n*Januar\n06.01.27 & 20.01.27*\n*Das 
+ Schneemannskind* von Jörg Hilbert\nKurz vor dem Frühlingsanfang begeiste
+ rt der Bär Schoko seinen Freund\, das Schneemannskind Flocke\, mit Geschi
+ chten vom Sommer. Zu gerne würde Flocke das auch alles einmal sehen. Aber
+  wie soll ein Schneemann den Sommer erleben?\n\n*Februar\n03.02.27 & 17.02
+ .27*\n*Der kleine Käfer Skarabäus* von Werner Holzwart\nMistkäfer drehe
+ n Kugeln\, so ist das nun mal! Aber der kleine Mistkäfer Skarabäus …
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#bilderbuchkino-6dece01d
+END:VEVENT
+BEGIN:VEVENT
+UID:gemeinsam-stricken-2f405397@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270106T160000
+DTEND;TZID=Europe/Berlin:20270106T180000
+SUMMARY:Gemeinsam Stricken
+DESCRIPTION:Wir treffen uns in der Bibliothek\, um gemeinsam zu Stricken! D
+ as Angebot richtet sich an *alle Altersgruppen*\, für Anfänger_innen und
+  Fortgeschrittene.\n\nGerne können eigene Materialien mitgebracht werden\
+ , ein Grundstock zum Einstieg ist vorhanden.\n\nWir Stricken in der Kreati
+ vLounge in der 1. Etage\n\n*Anmeldung erwünscht* unter (030) 90295-3867 o
+ der wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\nAlle weiteren 
+ Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalende
+ r/index.php?c=22&detail=253708
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#gemeinsam-stricken-2f405397
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-zebra-44ab4808@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270107T130000
+DTEND;TZID=Europe/Berlin:20270107T160000
+SUMMARY:Digital-Zebra
+DESCRIPTION:*Am 28.12. macht das Angebot Winterpause :)*\n\nProbleme mit de
+ m Smartphone\, dem Internet oder mit digitalen Formularen?\nDann kommen Si
+ e zum Digital-Zebra!\nIch unterstütze Sie ohne Voranmeldung und kostenfre
+ i.\n\nMeine Servicezeiten in der Wolfdietrich-Schnurre-Bibliothek:\n\n*jed
+ en Donnerstag* von 13.00 - 16.00 Uhr\n*jeden 2. und 4. Montag* von 13.00 -
+  16.00 Uhr\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps:
+ //www.berlin.de/land/kalender/index.php?c=22&detail=294835
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#digital-zebra-44ab4808
+END:VEVENT
+BEGIN:VEVENT
+UID:buchclub-3c54306e@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270107T170000
+SUMMARY:BuchClub
+DESCRIPTION:Monatlicher Literaturkreis in entspannter Atmosphäre\n\n*Bitte
+  melden Sie sich an* unter (030) 90295-3867 oder wolfdietrich-schnurre-bib
+ liothek@ba-pankow.berlin.de\n\nAlle weiteren Veranstaltungsdetails finden 
+ Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22&detail=24199
+ 0
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#buchclub-3c54306e
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-zebra-c21db3aa@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270111T130000
+DTEND;TZID=Europe/Berlin:20270111T160000
+SUMMARY:Digital-Zebra
+DESCRIPTION:*Am 28.12. macht das Angebot Winterpause :)*\n\nProbleme mit de
+ m Smartphone\, dem Internet oder mit digitalen Formularen?\nDann kommen Si
+ e zum Digital-Zebra!\nIch unterstütze Sie ohne Voranmeldung und kostenfre
+ i.\n\nMeine Servicezeiten in der Wolfdietrich-Schnurre-Bibliothek:\n\n*jed
+ en Donnerstag* von 13.00 - 16.00 Uhr\n*jeden 2. und 4. Montag* von 13.00 -
+  16.00 Uhr\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps:
+ //www.berlin.de/land/kalender/index.php?c=22&detail=294835
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#digital-zebra-c21db3aa
+END:VEVENT
+BEGIN:VEVENT
+UID:coding-co-99210140@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270111T160000
+SUMMARY:Coding & Co.
+DESCRIPTION:MINT-Workshops in der Bibliothek für Kinder - die Altersempfeh
+ lung richtet sich je nach Thema\n\n*Bitte meldet euch an*unter (030) 90295
+  3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow. berlin.de\n\nDie n
+ ächsten Termine:\n\n*14.12. BlueBots*\nab 6 Jahre\n*21.12. Osmo*\nab 6 Ja
+ hre\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.b
+ erlin.de/land/kalender/index.php?c=22&detail=270247
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#coding-co-99210140
+END:VEVENT
+BEGIN:VEVENT
+UID:kamishibai-erzaehltheater-3137dfd6@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270111T163000
+SUMMARY:Kamishibai Erzähltheater
+DESCRIPTION:Immer montags (außer in den Sommerferien) um 16:30 in der Kind
+ erbibliothek am Podest\nWir haben viele spannende und lustige Geschichten 
+ für neugierige Kinder parat - abwechselnd auf Deutsch (jeden 1. und 3. Mo
+ ntag des Monats) und *auch mehrsprachig* (jeden 2. und 4. Montag des Monat
+ s)\n\nEine Anmeldung ist nicht nötig\, kommt einfach vorbei - wir freuen 
+ uns auf euch!\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhtt
+ ps://www.berlin.de/land/kalender/index.php?c=22&detail=241924
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#kamishibai-erzaehltheater-3137dfd6
+END:VEVENT
+BEGIN:VEVENT
+UID:geschichten-kiste-fa423973@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270112T150000
+SUMMARY:Geschichten-Kiste
+DESCRIPTION:*Am 29.12. macht das Angebot Winterpause :)*\n\nJeden Dienstag 
+ um 15 Uhr öffnen wir unsere Geschichten-Kiste für euch!\nEinfach hinsetz
+ en\, lauschen und schöne Illustrationen anschauen.\nWir freuen uns auf eu
+ ch!\n\nFür Kinder. Keine Anmeldung nötig\n\nAlle weiteren Veranstaltungs
+ details finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=
+ 22&detail=270517
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#geschichten-kiste-fa423973
+END:VEVENT
+BEGIN:VEVENT
+UID:dialog-in-deutsch-91a65fbb@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270112T190000
+SUMMARY:Dialog in Deutsch
+DESCRIPTION:Wir treffen uns einmal pro Woche eine Stunde *online*\, um deut
+ sch zu sprechen. Wir\, das sind Teilnehmer_innen aus aller Welt\, meist ju
+ nge Erwachsene\, die in Deutschland leben und mehr deutsch sprechen wollen
+  und ein bis zwei Moderator_innen mit Muttersprache Deutsch.\n\nUnsere Ges
+ prächsthemen finden wir spontan während der Stunde\, meist Alltagsthemen
+  wie Essen\, Reisen\, Freizeitaktivitäten\, Feiertage etc. Wir wollen ins
+  Sprechen kommen\; Ziel ist\, dass wir uns verstehen\, nicht\, dass wir in
+  Grammatik oder Ausdruck perfekt sind.\n\n*Bitte meldet euch an\, wenn ihr
+  zum ersten mal mitmachen möchtet:*\nPer Telefon unter (030) 90295-3867 o
+ der per Mail an wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\n*W
+ ir suchen eine zweite Person für die Moderation der Gruppe!*\n\nKannst du
+  gut zuhören und redest gerne mit Leuten? Dann mach mit bei Dialog in Deu
+ tsch!\nDu solltest Spaß daran haben\, immer wieder mit unterschiedlichen 
+ Leuten über Alltagsthemen in einfachen Sätzen zu sprechen und die Gruppe
+  zu moderieren. Du kannst gut zuhören und gehst offen auf die Teilnehmer*
+ innen aus verschiedenen Nationen zu. Dein Ziel ist\, sie zum Sprechen zu b
+ ringen\, du musst nicht selbst viel erzählen.\nKlingt das …
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#dialog-in-deutsch-91a65fbb
+END:VEVENT
+BEGIN:VEVENT
+UID:repair-cafe-500dcd40@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270113T160000
+SUMMARY:Repair-Café
+DESCRIPTION:*Hilfe zur Selbsthilfe bei der Reparatur kleiner Haushaltsgerä
+ te*\nWer technische und handwerkliche Fähigkeiten hat\, kann sie weiterge
+ ben – wer sie nicht hat\, kann sich das Wissen der Expert_innen zunutze 
+ machen. Reparieren macht Spaß und ist oft einfacher\, als man denkt! In l
+ ockerer Atmosphäre heißt es wieder gemeinsam Tüfteln\, Reparieren oder 
+ sein Wissen weitergeben – darum geht es beim Repair-Café.\n\nWir helfen
+  Ihnen das Problem zu finden und das defekte Gerät zu reparieren.\n\nDas 
+ Angebot richtet sich an alle Altersgruppen\n\n*Anmeldung erwünscht* unter
+  (030) 90295-3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.d
+ e\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.ber
+ lin.de/land/kalender/index.php?c=22&detail=267133
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#repair-cafe-500dcd40
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-zebra-382d79c6@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270114T130000
+DTEND;TZID=Europe/Berlin:20270114T160000
+SUMMARY:Digital-Zebra
+DESCRIPTION:*Am 28.12. macht das Angebot Winterpause :)*\n\nProbleme mit de
+ m Smartphone\, dem Internet oder mit digitalen Formularen?\nDann kommen Si
+ e zum Digital-Zebra!\nIch unterstütze Sie ohne Voranmeldung und kostenfre
+ i.\n\nMeine Servicezeiten in der Wolfdietrich-Schnurre-Bibliothek:\n\n*jed
+ en Donnerstag* von 13.00 - 16.00 Uhr\n*jeden 2. und 4. Montag* von 13.00 -
+  16.00 Uhr\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps:
+ //www.berlin.de/land/kalender/index.php?c=22&detail=294835
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#digital-zebra-382d79c6
+END:VEVENT
+BEGIN:VEVENT
+UID:montags-spielrunde-fb74a270@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270118T160000
+DTEND;TZID=Europe/Berlin:20270118T180000
+SUMMARY:Montags-Spielrunde
+DESCRIPTION:*Am 21.12. macht das Angebot Winterpause :)*\n*Nächster Termin
+ : 04.01.27*\n\nHast du Lust auf einen gemütlichen Nachmittag in guter Ges
+ ellschaft? Egal ob Klassiker oder moderne Strategiespiele - bei uns kommen
+  alle auf ihre Kosten!\n\n*Was euch erwartet:*\n- *für Erwachsene*: Spann
+ ende Gesellschaftsspiele und neue Kontakte\n- *für Familien und Kinder*: 
+ Pädagogisch wertvolle Spiele\, die Spaß machen und fördern\n- *für all
+ e Generationen*: Jung und alt spielen gemeinsam - für einen lebendigen Au
+ stausch\n\nUnser Angebot: Wir nutzen Spiele aus unserem vielfältigen Bibl
+ iotheksbestand. Gerne könnt ihr aber auch euer eigenes Lieblingsspiel mit
+ bringen und mit anderen teilen!\n\nKommt einfach vorbei - wir freuen uns a
+ uf euch!\n\n*Jeden 1. und 3. Montag in der KreativLounge in der 1. Etage d
+ er Bibliothek*\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nht
+ tps://www.berlin.de/land/kalender/index.php?c=22&detail=279082
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#montags-spielrunde-fb74a270
+END:VEVENT
+BEGIN:VEVENT
+UID:kamishibai-erzaehltheater-e14b0d8e@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270118T163000
+SUMMARY:Kamishibai Erzähltheater
+DESCRIPTION:Immer montags (außer in den Sommerferien) um 16:30 in der Kind
+ erbibliothek am Podest\nWir haben viele spannende und lustige Geschichten 
+ für neugierige Kinder parat - abwechselnd auf Deutsch (jeden 1. und 3. Mo
+ ntag des Monats) und *auch mehrsprachig* (jeden 2. und 4. Montag des Monat
+ s)\n\nEine Anmeldung ist nicht nötig\, kommt einfach vorbei - wir freuen 
+ uns auf euch!\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhtt
+ ps://www.berlin.de/land/kalender/index.php?c=22&detail=241924
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#kamishibai-erzaehltheater-e14b0d8e
+END:VEVENT
+BEGIN:VEVENT
+UID:geschichten-kiste-0136847e@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270119T150000
+SUMMARY:Geschichten-Kiste
+DESCRIPTION:*Am 29.12. macht das Angebot Winterpause :)*\n\nJeden Dienstag 
+ um 15 Uhr öffnen wir unsere Geschichten-Kiste für euch!\nEinfach hinsetz
+ en\, lauschen und schöne Illustrationen anschauen.\nWir freuen uns auf eu
+ ch!\n\nFür Kinder. Keine Anmeldung nötig\n\nAlle weiteren Veranstaltungs
+ details finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=
+ 22&detail=270517
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#geschichten-kiste-0136847e
+END:VEVENT
+BEGIN:VEVENT
+UID:dialog-in-deutsch-ba8a6ffb@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270119T190000
+SUMMARY:Dialog in Deutsch
+DESCRIPTION:Wir treffen uns einmal pro Woche eine Stunde *online*\, um deut
+ sch zu sprechen. Wir\, das sind Teilnehmer_innen aus aller Welt\, meist ju
+ nge Erwachsene\, die in Deutschland leben und mehr deutsch sprechen wollen
+  und ein bis zwei Moderator_innen mit Muttersprache Deutsch.\n\nUnsere Ges
+ prächsthemen finden wir spontan während der Stunde\, meist Alltagsthemen
+  wie Essen\, Reisen\, Freizeitaktivitäten\, Feiertage etc. Wir wollen ins
+  Sprechen kommen\; Ziel ist\, dass wir uns verstehen\, nicht\, dass wir in
+  Grammatik oder Ausdruck perfekt sind.\n\n*Bitte meldet euch an\, wenn ihr
+  zum ersten mal mitmachen möchtet:*\nPer Telefon unter (030) 90295-3867 o
+ der per Mail an wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\n*W
+ ir suchen eine zweite Person für die Moderation der Gruppe!*\n\nKannst du
+  gut zuhören und redest gerne mit Leuten? Dann mach mit bei Dialog in Deu
+ tsch!\nDu solltest Spaß daran haben\, immer wieder mit unterschiedlichen 
+ Leuten über Alltagsthemen in einfachen Sätzen zu sprechen und die Gruppe
+  zu moderieren. Du kannst gut zuhören und gehst offen auf die Teilnehmer*
+ innen aus verschiedenen Nationen zu. Dein Ziel ist\, sie zum Sprechen zu b
+ ringen\, du musst nicht selbst viel erzählen.\nKlingt das …
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#dialog-in-deutsch-ba8a6ffb
+END:VEVENT
+BEGIN:VEVENT
+UID:bilderbuchkino-d88ce24f@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270120T100000
+SUMMARY:Bilderbuchkino
+DESCRIPTION:Jeden 1. und 3. Mittwoch um 10:00 Uhr (außer im Juli + August)
+  findet unser Bilderbuchkino für Kinder statt - empfohlen ab 4 Jahren.\nD
+ as Bilderbuchkino wird gezeigt im Veranstaltungsraum der Bibliothek in der
+  3. Etage\, Raum 310.\n\nFür einzelne Familien/Begleitpersonen mit Kind(e
+ rn) ist keine Anmeldung nötig\, kommt gern einfach vorbei!\n\n*Gruppen (K
+ iTas\, Schulklassen...) melden sich bitte am 1. Werktag des Vormonats an* 
+ über (030) 90295-3867 oder per Mail an wolfdietrich-schnurre-bibliothek@b
+ a-pankow.berlin.de\n\n*Dezember\n02.12.26 & 16.12.26*\n*Das Weihnachtswuns
+ chtraumbett* von Wolfram Hänel\nWas soll sich Marie nur wünschen? Egal w
+ as es ist\, immer sagen ihre Eltern\, dass es unmöglich wäre. Doch was h
+ at Papa auf einmal für eine Idee?\n\n*Januar\n06.01.27 & 20.01.27*\n*Das 
+ Schneemannskind* von Jörg Hilbert\nKurz vor dem Frühlingsanfang begeiste
+ rt der Bär Schoko seinen Freund\, das Schneemannskind Flocke\, mit Geschi
+ chten vom Sommer. Zu gerne würde Flocke das auch alles einmal sehen. Aber
+  wie soll ein Schneemann den Sommer erleben?\n\n*Februar\n03.02.27 & 17.02
+ .27*\n*Der kleine Käfer Skarabäus* von Werner Holzwart\nMistkäfer drehe
+ n Kugeln\, so ist das nun mal! Aber der kleine Mistkäfer Skarabäus …
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#bilderbuchkino-d88ce24f
+END:VEVENT
+BEGIN:VEVENT
+UID:gemeinsam-stricken-e534e3a8@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270120T160000
+DTEND;TZID=Europe/Berlin:20270120T180000
+SUMMARY:Gemeinsam Stricken
+DESCRIPTION:Wir treffen uns in der Bibliothek\, um gemeinsam zu Stricken! D
+ as Angebot richtet sich an *alle Altersgruppen*\, für Anfänger_innen und
+  Fortgeschrittene.\n\nGerne können eigene Materialien mitgebracht werden\
+ , ein Grundstock zum Einstieg ist vorhanden.\n\nWir Stricken in der Kreati
+ vLounge in der 1. Etage\n\n*Anmeldung erwünscht* unter (030) 90295-3867 o
+ der wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\nAlle weiteren 
+ Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalende
+ r/index.php?c=22&detail=253708
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#gemeinsam-stricken-e534e3a8
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-zebra-ea5ee40c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270121T130000
+DTEND;TZID=Europe/Berlin:20270121T160000
+SUMMARY:Digital-Zebra
+DESCRIPTION:*Am 28.12. macht das Angebot Winterpause :)*\n\nProbleme mit de
+ m Smartphone\, dem Internet oder mit digitalen Formularen?\nDann kommen Si
+ e zum Digital-Zebra!\nIch unterstütze Sie ohne Voranmeldung und kostenfre
+ i.\n\nMeine Servicezeiten in der Wolfdietrich-Schnurre-Bibliothek:\n\n*jed
+ en Donnerstag* von 13.00 - 16.00 Uhr\n*jeden 2. und 4. Montag* von 13.00 -
+  16.00 Uhr\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps:
+ //www.berlin.de/land/kalender/index.php?c=22&detail=294835
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#digital-zebra-ea5ee40c
+END:VEVENT
+BEGIN:VEVENT
+UID:schach-fuer-alle-719fc5d8@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270121T163000
+SUMMARY:Schach für alle!
+DESCRIPTION:*Aufruf: Hast du auch Lust ab und zu die Schachgruppe zu leiten
+ ? Melde dich gern bei uns\, wir suchen noch ehrenamtliche Unterstützung!*
+ \n\nAngebot für Anfänger_innen und Fortgeschrittene *aller Altersgruppen
+ *\n\nWir treffen uns in der Bibliothek um spannende Partien gegeneinander 
+ zu spielen und Neues zu lernen.\nDas Angebot hat einen ehrenamtlichen Leit
+ er der gerne seine Expertise mit euch teilt. Gespielt wird in der LernLoun
+ ge in der 2. Etage der Bibliothek\n\n*Anmeldung erwünscht* unter (030) 90
+ 295-3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\nAlle
+  weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/la
+ nd/kalender/index.php?c=22&detail=253702
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#schach-fuer-alle-719fc5d8
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-zebra-cd01b505@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270125T130000
+DTEND;TZID=Europe/Berlin:20270125T160000
+SUMMARY:Digital-Zebra
+DESCRIPTION:*Am 28.12. macht das Angebot Winterpause :)*\n\nProbleme mit de
+ m Smartphone\, dem Internet oder mit digitalen Formularen?\nDann kommen Si
+ e zum Digital-Zebra!\nIch unterstütze Sie ohne Voranmeldung und kostenfre
+ i.\n\nMeine Servicezeiten in der Wolfdietrich-Schnurre-Bibliothek:\n\n*jed
+ en Donnerstag* von 13.00 - 16.00 Uhr\n*jeden 2. und 4. Montag* von 13.00 -
+  16.00 Uhr\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps:
+ //www.berlin.de/land/kalender/index.php?c=22&detail=294835
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#digital-zebra-cd01b505
+END:VEVENT
+BEGIN:VEVENT
+UID:coding-co-39372e26@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270125T160000
+SUMMARY:Coding & Co.
+DESCRIPTION:MINT-Workshops in der Bibliothek für Kinder - die Altersempfeh
+ lung richtet sich je nach Thema\n\n*Bitte meldet euch an*unter (030) 90295
+  3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow. berlin.de\n\nDie n
+ ächsten Termine:\n\n*14.12. BlueBots*\nab 6 Jahre\n*21.12. Osmo*\nab 6 Ja
+ hre\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.b
+ erlin.de/land/kalender/index.php?c=22&detail=270247
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#coding-co-39372e26
+END:VEVENT
+BEGIN:VEVENT
+UID:kamishibai-erzaehltheater-6e4d77f3@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270125T163000
+SUMMARY:Kamishibai Erzähltheater
+DESCRIPTION:Immer montags (außer in den Sommerferien) um 16:30 in der Kind
+ erbibliothek am Podest\nWir haben viele spannende und lustige Geschichten 
+ für neugierige Kinder parat - abwechselnd auf Deutsch (jeden 1. und 3. Mo
+ ntag des Monats) und *auch mehrsprachig* (jeden 2. und 4. Montag des Monat
+ s)\n\nEine Anmeldung ist nicht nötig\, kommt einfach vorbei - wir freuen 
+ uns auf euch!\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhtt
+ ps://www.berlin.de/land/kalender/index.php?c=22&detail=241924
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#kamishibai-erzaehltheater-6e4d77f3
+END:VEVENT
+BEGIN:VEVENT
+UID:geschichten-kiste-de3d4dc3@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270126T150000
+SUMMARY:Geschichten-Kiste
+DESCRIPTION:*Am 29.12. macht das Angebot Winterpause :)*\n\nJeden Dienstag 
+ um 15 Uhr öffnen wir unsere Geschichten-Kiste für euch!\nEinfach hinsetz
+ en\, lauschen und schöne Illustrationen anschauen.\nWir freuen uns auf eu
+ ch!\n\nFür Kinder. Keine Anmeldung nötig\n\nAlle weiteren Veranstaltungs
+ details finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=
+ 22&detail=270517
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#geschichten-kiste-de3d4dc3
+END:VEVENT
+BEGIN:VEVENT
+UID:dialog-in-deutsch-5f5890cb@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270126T190000
+SUMMARY:Dialog in Deutsch
+DESCRIPTION:Wir treffen uns einmal pro Woche eine Stunde *online*\, um deut
+ sch zu sprechen. Wir\, das sind Teilnehmer_innen aus aller Welt\, meist ju
+ nge Erwachsene\, die in Deutschland leben und mehr deutsch sprechen wollen
+  und ein bis zwei Moderator_innen mit Muttersprache Deutsch.\n\nUnsere Ges
+ prächsthemen finden wir spontan während der Stunde\, meist Alltagsthemen
+  wie Essen\, Reisen\, Freizeitaktivitäten\, Feiertage etc. Wir wollen ins
+  Sprechen kommen\; Ziel ist\, dass wir uns verstehen\, nicht\, dass wir in
+  Grammatik oder Ausdruck perfekt sind.\n\n*Bitte meldet euch an\, wenn ihr
+  zum ersten mal mitmachen möchtet:*\nPer Telefon unter (030) 90295-3867 o
+ der per Mail an wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\n*W
+ ir suchen eine zweite Person für die Moderation der Gruppe!*\n\nKannst du
+  gut zuhören und redest gerne mit Leuten? Dann mach mit bei Dialog in Deu
+ tsch!\nDu solltest Spaß daran haben\, immer wieder mit unterschiedlichen 
+ Leuten über Alltagsthemen in einfachen Sätzen zu sprechen und die Gruppe
+  zu moderieren. Du kannst gut zuhören und gehst offen auf die Teilnehmer*
+ innen aus verschiedenen Nationen zu. Dein Ziel ist\, sie zum Sprechen zu b
+ ringen\, du musst nicht selbst viel erzählen.\nKlingt das …
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#dialog-in-deutsch-5f5890cb
+END:VEVENT
+BEGIN:VEVENT
+UID:repair-cafe-19062fe0@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270127T160000
+SUMMARY:Repair-Café
+DESCRIPTION:*Hilfe zur Selbsthilfe bei der Reparatur kleiner Haushaltsgerä
+ te*\nWer technische und handwerkliche Fähigkeiten hat\, kann sie weiterge
+ ben – wer sie nicht hat\, kann sich das Wissen der Expert_innen zunutze 
+ machen. Reparieren macht Spaß und ist oft einfacher\, als man denkt! In l
+ ockerer Atmosphäre heißt es wieder gemeinsam Tüfteln\, Reparieren oder 
+ sein Wissen weitergeben – darum geht es beim Repair-Café.\n\nWir helfen
+  Ihnen das Problem zu finden und das defekte Gerät zu reparieren.\n\nDas 
+ Angebot richtet sich an alle Altersgruppen\n\n*Anmeldung erwünscht* unter
+  (030) 90295-3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.d
+ e\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.ber
+ lin.de/land/kalender/index.php?c=22&detail=267133
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#repair-cafe-19062fe0
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-zebra-0219c09d@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270128T130000
+DTEND;TZID=Europe/Berlin:20270128T160000
+SUMMARY:Digital-Zebra
+DESCRIPTION:*Am 28.12. macht das Angebot Winterpause :)*\n\nProbleme mit de
+ m Smartphone\, dem Internet oder mit digitalen Formularen?\nDann kommen Si
+ e zum Digital-Zebra!\nIch unterstütze Sie ohne Voranmeldung und kostenfre
+ i.\n\nMeine Servicezeiten in der Wolfdietrich-Schnurre-Bibliothek:\n\n*jed
+ en Donnerstag* von 13.00 - 16.00 Uhr\n*jeden 2. und 4. Montag* von 13.00 -
+  16.00 Uhr\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps:
+ //www.berlin.de/land/kalender/index.php?c=22&detail=294835
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#digital-zebra-0219c09d
+END:VEVENT
+BEGIN:VEVENT
+UID:montags-spielrunde-346aea9a@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270201T160000
+DTEND;TZID=Europe/Berlin:20270201T180000
+SUMMARY:Montags-Spielrunde
+DESCRIPTION:*Am 21.12. macht das Angebot Winterpause :)*\n*Nächster Termin
+ : 04.01.27*\n\nHast du Lust auf einen gemütlichen Nachmittag in guter Ges
+ ellschaft? Egal ob Klassiker oder moderne Strategiespiele - bei uns kommen
+  alle auf ihre Kosten!\n\n*Was euch erwartet:*\n- *für Erwachsene*: Spann
+ ende Gesellschaftsspiele und neue Kontakte\n- *für Familien und Kinder*: 
+ Pädagogisch wertvolle Spiele\, die Spaß machen und fördern\n- *für all
+ e Generationen*: Jung und alt spielen gemeinsam - für einen lebendigen Au
+ stausch\n\nUnser Angebot: Wir nutzen Spiele aus unserem vielfältigen Bibl
+ iotheksbestand. Gerne könnt ihr aber auch euer eigenes Lieblingsspiel mit
+ bringen und mit anderen teilen!\n\nKommt einfach vorbei - wir freuen uns a
+ uf euch!\n\n*Jeden 1. und 3. Montag in der KreativLounge in der 1. Etage d
+ er Bibliothek*\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nht
+ tps://www.berlin.de/land/kalender/index.php?c=22&detail=279082
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#montags-spielrunde-346aea9a
+END:VEVENT
+BEGIN:VEVENT
+UID:kamishibai-erzaehltheater-b824c88a@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270201T163000
+SUMMARY:Kamishibai Erzähltheater
+DESCRIPTION:Immer montags (außer in den Sommerferien) um 16:30 in der Kind
+ erbibliothek am Podest\nWir haben viele spannende und lustige Geschichten 
+ für neugierige Kinder parat - abwechselnd auf Deutsch (jeden 1. und 3. Mo
+ ntag des Monats) und *auch mehrsprachig* (jeden 2. und 4. Montag des Monat
+ s)\n\nEine Anmeldung ist nicht nötig\, kommt einfach vorbei - wir freuen 
+ uns auf euch!\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhtt
+ ps://www.berlin.de/land/kalender/index.php?c=22&detail=241924
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#kamishibai-erzaehltheater-b824c88a
+END:VEVENT
+BEGIN:VEVENT
+UID:geschichten-kiste-22a50a2c@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270202T150000
+SUMMARY:Geschichten-Kiste
+DESCRIPTION:*Am 29.12. macht das Angebot Winterpause :)*\n\nJeden Dienstag 
+ um 15 Uhr öffnen wir unsere Geschichten-Kiste für euch!\nEinfach hinsetz
+ en\, lauschen und schöne Illustrationen anschauen.\nWir freuen uns auf eu
+ ch!\n\nFür Kinder. Keine Anmeldung nötig\n\nAlle weiteren Veranstaltungs
+ details finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=
+ 22&detail=270517
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#geschichten-kiste-22a50a2c
+END:VEVENT
+BEGIN:VEVENT
+UID:dialog-in-deutsch-54e3e008@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270202T190000
+SUMMARY:Dialog in Deutsch
+DESCRIPTION:Wir treffen uns einmal pro Woche eine Stunde *online*\, um deut
+ sch zu sprechen. Wir\, das sind Teilnehmer_innen aus aller Welt\, meist ju
+ nge Erwachsene\, die in Deutschland leben und mehr deutsch sprechen wollen
+  und ein bis zwei Moderator_innen mit Muttersprache Deutsch.\n\nUnsere Ges
+ prächsthemen finden wir spontan während der Stunde\, meist Alltagsthemen
+  wie Essen\, Reisen\, Freizeitaktivitäten\, Feiertage etc. Wir wollen ins
+  Sprechen kommen\; Ziel ist\, dass wir uns verstehen\, nicht\, dass wir in
+  Grammatik oder Ausdruck perfekt sind.\n\n*Bitte meldet euch an\, wenn ihr
+  zum ersten mal mitmachen möchtet:*\nPer Telefon unter (030) 90295-3867 o
+ der per Mail an wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\n*W
+ ir suchen eine zweite Person für die Moderation der Gruppe!*\n\nKannst du
+  gut zuhören und redest gerne mit Leuten? Dann mach mit bei Dialog in Deu
+ tsch!\nDu solltest Spaß daran haben\, immer wieder mit unterschiedlichen 
+ Leuten über Alltagsthemen in einfachen Sätzen zu sprechen und die Gruppe
+  zu moderieren. Du kannst gut zuhören und gehst offen auf die Teilnehmer*
+ innen aus verschiedenen Nationen zu. Dein Ziel ist\, sie zum Sprechen zu b
+ ringen\, du musst nicht selbst viel erzählen.\nKlingt das …
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#dialog-in-deutsch-54e3e008
+END:VEVENT
+BEGIN:VEVENT
+UID:bilderbuchkino-ae4d9663@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270203T100000
+SUMMARY:Bilderbuchkino
+DESCRIPTION:Jeden 1. und 3. Mittwoch um 10:00 Uhr (außer im Juli + August)
+  findet unser Bilderbuchkino für Kinder statt - empfohlen ab 4 Jahren.\nD
+ as Bilderbuchkino wird gezeigt im Veranstaltungsraum der Bibliothek in der
+  3. Etage\, Raum 310.\n\nFür einzelne Familien/Begleitpersonen mit Kind(e
+ rn) ist keine Anmeldung nötig\, kommt gern einfach vorbei!\n\n*Gruppen (K
+ iTas\, Schulklassen...) melden sich bitte am 1. Werktag des Vormonats an* 
+ über (030) 90295-3867 oder per Mail an wolfdietrich-schnurre-bibliothek@b
+ a-pankow.berlin.de\n\n*Dezember\n02.12.26 & 16.12.26*\n*Das Weihnachtswuns
+ chtraumbett* von Wolfram Hänel\nWas soll sich Marie nur wünschen? Egal w
+ as es ist\, immer sagen ihre Eltern\, dass es unmöglich wäre. Doch was h
+ at Papa auf einmal für eine Idee?\n\n*Januar\n06.01.27 & 20.01.27*\n*Das 
+ Schneemannskind* von Jörg Hilbert\nKurz vor dem Frühlingsanfang begeiste
+ rt der Bär Schoko seinen Freund\, das Schneemannskind Flocke\, mit Geschi
+ chten vom Sommer. Zu gerne würde Flocke das auch alles einmal sehen. Aber
+  wie soll ein Schneemann den Sommer erleben?\n\n*Februar\n03.02.27 & 17.02
+ .27*\n*Der kleine Käfer Skarabäus* von Werner Holzwart\nMistkäfer drehe
+ n Kugeln\, so ist das nun mal! Aber der kleine Mistkäfer Skarabäus …
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#bilderbuchkino-ae4d9663
+END:VEVENT
+BEGIN:VEVENT
+UID:gemeinsam-stricken-ad307b27@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270203T160000
+DTEND;TZID=Europe/Berlin:20270203T180000
+SUMMARY:Gemeinsam Stricken
+DESCRIPTION:Wir treffen uns in der Bibliothek\, um gemeinsam zu Stricken! D
+ as Angebot richtet sich an *alle Altersgruppen*\, für Anfänger_innen und
+  Fortgeschrittene.\n\nGerne können eigene Materialien mitgebracht werden\
+ , ein Grundstock zum Einstieg ist vorhanden.\n\nWir Stricken in der Kreati
+ vLounge in der 1. Etage\n\n*Anmeldung erwünscht* unter (030) 90295-3867 o
+ der wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\nAlle weiteren 
+ Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalende
+ r/index.php?c=22&detail=253708
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#gemeinsam-stricken-ad307b27
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-zebra-9486871d@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270204T130000
+DTEND;TZID=Europe/Berlin:20270204T160000
+SUMMARY:Digital-Zebra
+DESCRIPTION:*Am 28.12. macht das Angebot Winterpause :)*\n\nProbleme mit de
+ m Smartphone\, dem Internet oder mit digitalen Formularen?\nDann kommen Si
+ e zum Digital-Zebra!\nIch unterstütze Sie ohne Voranmeldung und kostenfre
+ i.\n\nMeine Servicezeiten in der Wolfdietrich-Schnurre-Bibliothek:\n\n*jed
+ en Donnerstag* von 13.00 - 16.00 Uhr\n*jeden 2. und 4. Montag* von 13.00 -
+  16.00 Uhr\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps:
+ //www.berlin.de/land/kalender/index.php?c=22&detail=294835
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#digital-zebra-9486871d
+END:VEVENT
+BEGIN:VEVENT
+UID:buchclub-da2f0847@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270204T170000
+SUMMARY:BuchClub
+DESCRIPTION:Monatlicher Literaturkreis in entspannter Atmosphäre\n\n*Bitte
+  melden Sie sich an* unter (030) 90295-3867 oder wolfdietrich-schnurre-bib
+ liothek@ba-pankow.berlin.de\n\nAlle weiteren Veranstaltungsdetails finden 
+ Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22&detail=24199
+ 0
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#buchclub-da2f0847
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-zebra-2912157a@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270208T130000
+DTEND;TZID=Europe/Berlin:20270208T160000
+SUMMARY:Digital-Zebra
+DESCRIPTION:*Am 28.12. macht das Angebot Winterpause :)*\n\nProbleme mit de
+ m Smartphone\, dem Internet oder mit digitalen Formularen?\nDann kommen Si
+ e zum Digital-Zebra!\nIch unterstütze Sie ohne Voranmeldung und kostenfre
+ i.\n\nMeine Servicezeiten in der Wolfdietrich-Schnurre-Bibliothek:\n\n*jed
+ en Donnerstag* von 13.00 - 16.00 Uhr\n*jeden 2. und 4. Montag* von 13.00 -
+  16.00 Uhr\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps:
+ //www.berlin.de/land/kalender/index.php?c=22&detail=294835
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#digital-zebra-2912157a
+END:VEVENT
+BEGIN:VEVENT
+UID:coding-co-1f76e9d2@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270208T160000
+SUMMARY:Coding & Co.
+DESCRIPTION:MINT-Workshops in der Bibliothek für Kinder - die Altersempfeh
+ lung richtet sich je nach Thema\n\n*Bitte meldet euch an*unter (030) 90295
+  3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow. berlin.de\n\nDie n
+ ächsten Termine:\n\n*14.12. BlueBots*\nab 6 Jahre\n*21.12. Osmo*\nab 6 Ja
+ hre\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.b
+ erlin.de/land/kalender/index.php?c=22&detail=270247
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#coding-co-1f76e9d2
+END:VEVENT
+BEGIN:VEVENT
+UID:kamishibai-erzaehltheater-9da34940@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270208T163000
+SUMMARY:Kamishibai Erzähltheater
+DESCRIPTION:Immer montags (außer in den Sommerferien) um 16:30 in der Kind
+ erbibliothek am Podest\nWir haben viele spannende und lustige Geschichten 
+ für neugierige Kinder parat - abwechselnd auf Deutsch (jeden 1. und 3. Mo
+ ntag des Monats) und *auch mehrsprachig* (jeden 2. und 4. Montag des Monat
+ s)\n\nEine Anmeldung ist nicht nötig\, kommt einfach vorbei - wir freuen 
+ uns auf euch!\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhtt
+ ps://www.berlin.de/land/kalender/index.php?c=22&detail=241924
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#kamishibai-erzaehltheater-9da34940
+END:VEVENT
+BEGIN:VEVENT
+UID:geschichten-kiste-cfbcf869@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270209T150000
+SUMMARY:Geschichten-Kiste
+DESCRIPTION:*Am 29.12. macht das Angebot Winterpause :)*\n\nJeden Dienstag 
+ um 15 Uhr öffnen wir unsere Geschichten-Kiste für euch!\nEinfach hinsetz
+ en\, lauschen und schöne Illustrationen anschauen.\nWir freuen uns auf eu
+ ch!\n\nFür Kinder. Keine Anmeldung nötig\n\nAlle weiteren Veranstaltungs
+ details finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=
+ 22&detail=270517
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#geschichten-kiste-cfbcf869
+END:VEVENT
+BEGIN:VEVENT
+UID:dialog-in-deutsch-7ca56180@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270209T190000
+SUMMARY:Dialog in Deutsch
+DESCRIPTION:Wir treffen uns einmal pro Woche eine Stunde *online*\, um deut
+ sch zu sprechen. Wir\, das sind Teilnehmer_innen aus aller Welt\, meist ju
+ nge Erwachsene\, die in Deutschland leben und mehr deutsch sprechen wollen
+  und ein bis zwei Moderator_innen mit Muttersprache Deutsch.\n\nUnsere Ges
+ prächsthemen finden wir spontan während der Stunde\, meist Alltagsthemen
+  wie Essen\, Reisen\, Freizeitaktivitäten\, Feiertage etc. Wir wollen ins
+  Sprechen kommen\; Ziel ist\, dass wir uns verstehen\, nicht\, dass wir in
+  Grammatik oder Ausdruck perfekt sind.\n\n*Bitte meldet euch an\, wenn ihr
+  zum ersten mal mitmachen möchtet:*\nPer Telefon unter (030) 90295-3867 o
+ der per Mail an wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\n*W
+ ir suchen eine zweite Person für die Moderation der Gruppe!*\n\nKannst du
+  gut zuhören und redest gerne mit Leuten? Dann mach mit bei Dialog in Deu
+ tsch!\nDu solltest Spaß daran haben\, immer wieder mit unterschiedlichen 
+ Leuten über Alltagsthemen in einfachen Sätzen zu sprechen und die Gruppe
+  zu moderieren. Du kannst gut zuhören und gehst offen auf die Teilnehmer*
+ innen aus verschiedenen Nationen zu. Dein Ziel ist\, sie zum Sprechen zu b
+ ringen\, du musst nicht selbst viel erzählen.\nKlingt das …
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#dialog-in-deutsch-7ca56180
+END:VEVENT
+BEGIN:VEVENT
+UID:repair-cafe-e0605491@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270210T160000
+SUMMARY:Repair-Café
+DESCRIPTION:*Hilfe zur Selbsthilfe bei der Reparatur kleiner Haushaltsgerä
+ te*\nWer technische und handwerkliche Fähigkeiten hat\, kann sie weiterge
+ ben – wer sie nicht hat\, kann sich das Wissen der Expert_innen zunutze 
+ machen. Reparieren macht Spaß und ist oft einfacher\, als man denkt! In l
+ ockerer Atmosphäre heißt es wieder gemeinsam Tüfteln\, Reparieren oder 
+ sein Wissen weitergeben – darum geht es beim Repair-Café.\n\nWir helfen
+  Ihnen das Problem zu finden und das defekte Gerät zu reparieren.\n\nDas 
+ Angebot richtet sich an alle Altersgruppen\n\n*Anmeldung erwünscht* unter
+  (030) 90295-3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.d
+ e\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.ber
+ lin.de/land/kalender/index.php?c=22&detail=267133
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#repair-cafe-e0605491
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-zebra-0c1d137b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270211T130000
+DTEND;TZID=Europe/Berlin:20270211T160000
+SUMMARY:Digital-Zebra
+DESCRIPTION:*Am 28.12. macht das Angebot Winterpause :)*\n\nProbleme mit de
+ m Smartphone\, dem Internet oder mit digitalen Formularen?\nDann kommen Si
+ e zum Digital-Zebra!\nIch unterstütze Sie ohne Voranmeldung und kostenfre
+ i.\n\nMeine Servicezeiten in der Wolfdietrich-Schnurre-Bibliothek:\n\n*jed
+ en Donnerstag* von 13.00 - 16.00 Uhr\n*jeden 2. und 4. Montag* von 13.00 -
+  16.00 Uhr\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps:
+ //www.berlin.de/land/kalender/index.php?c=22&detail=294835
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#digital-zebra-0c1d137b
+END:VEVENT
+BEGIN:VEVENT
+UID:montags-spielrunde-3ed6975b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270215T160000
+DTEND;TZID=Europe/Berlin:20270215T180000
+SUMMARY:Montags-Spielrunde
+DESCRIPTION:*Am 21.12. macht das Angebot Winterpause :)*\n*Nächster Termin
+ : 04.01.27*\n\nHast du Lust auf einen gemütlichen Nachmittag in guter Ges
+ ellschaft? Egal ob Klassiker oder moderne Strategiespiele - bei uns kommen
+  alle auf ihre Kosten!\n\n*Was euch erwartet:*\n- *für Erwachsene*: Spann
+ ende Gesellschaftsspiele und neue Kontakte\n- *für Familien und Kinder*: 
+ Pädagogisch wertvolle Spiele\, die Spaß machen und fördern\n- *für all
+ e Generationen*: Jung und alt spielen gemeinsam - für einen lebendigen Au
+ stausch\n\nUnser Angebot: Wir nutzen Spiele aus unserem vielfältigen Bibl
+ iotheksbestand. Gerne könnt ihr aber auch euer eigenes Lieblingsspiel mit
+ bringen und mit anderen teilen!\n\nKommt einfach vorbei - wir freuen uns a
+ uf euch!\n\n*Jeden 1. und 3. Montag in der KreativLounge in der 1. Etage d
+ er Bibliothek*\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nht
+ tps://www.berlin.de/land/kalender/index.php?c=22&detail=279082
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#montags-spielrunde-3ed6975b
+END:VEVENT
+BEGIN:VEVENT
+UID:kamishibai-erzaehltheater-235b61f2@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270215T163000
+SUMMARY:Kamishibai Erzähltheater
+DESCRIPTION:Immer montags (außer in den Sommerferien) um 16:30 in der Kind
+ erbibliothek am Podest\nWir haben viele spannende und lustige Geschichten 
+ für neugierige Kinder parat - abwechselnd auf Deutsch (jeden 1. und 3. Mo
+ ntag des Monats) und *auch mehrsprachig* (jeden 2. und 4. Montag des Monat
+ s)\n\nEine Anmeldung ist nicht nötig\, kommt einfach vorbei - wir freuen 
+ uns auf euch!\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhtt
+ ps://www.berlin.de/land/kalender/index.php?c=22&detail=241924
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#kamishibai-erzaehltheater-235b61f2
+END:VEVENT
+BEGIN:VEVENT
+UID:geschichten-kiste-5b5782b7@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270216T150000
+SUMMARY:Geschichten-Kiste
+DESCRIPTION:*Am 29.12. macht das Angebot Winterpause :)*\n\nJeden Dienstag 
+ um 15 Uhr öffnen wir unsere Geschichten-Kiste für euch!\nEinfach hinsetz
+ en\, lauschen und schöne Illustrationen anschauen.\nWir freuen uns auf eu
+ ch!\n\nFür Kinder. Keine Anmeldung nötig\n\nAlle weiteren Veranstaltungs
+ details finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=
+ 22&detail=270517
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#geschichten-kiste-5b5782b7
+END:VEVENT
+BEGIN:VEVENT
+UID:dialog-in-deutsch-d4a9a976@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270216T190000
+SUMMARY:Dialog in Deutsch
+DESCRIPTION:Wir treffen uns einmal pro Woche eine Stunde *online*\, um deut
+ sch zu sprechen. Wir\, das sind Teilnehmer_innen aus aller Welt\, meist ju
+ nge Erwachsene\, die in Deutschland leben und mehr deutsch sprechen wollen
+  und ein bis zwei Moderator_innen mit Muttersprache Deutsch.\n\nUnsere Ges
+ prächsthemen finden wir spontan während der Stunde\, meist Alltagsthemen
+  wie Essen\, Reisen\, Freizeitaktivitäten\, Feiertage etc. Wir wollen ins
+  Sprechen kommen\; Ziel ist\, dass wir uns verstehen\, nicht\, dass wir in
+  Grammatik oder Ausdruck perfekt sind.\n\n*Bitte meldet euch an\, wenn ihr
+  zum ersten mal mitmachen möchtet:*\nPer Telefon unter (030) 90295-3867 o
+ der per Mail an wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\n*W
+ ir suchen eine zweite Person für die Moderation der Gruppe!*\n\nKannst du
+  gut zuhören und redest gerne mit Leuten? Dann mach mit bei Dialog in Deu
+ tsch!\nDu solltest Spaß daran haben\, immer wieder mit unterschiedlichen 
+ Leuten über Alltagsthemen in einfachen Sätzen zu sprechen und die Gruppe
+  zu moderieren. Du kannst gut zuhören und gehst offen auf die Teilnehmer*
+ innen aus verschiedenen Nationen zu. Dein Ziel ist\, sie zum Sprechen zu b
+ ringen\, du musst nicht selbst viel erzählen.\nKlingt das …
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#dialog-in-deutsch-d4a9a976
+END:VEVENT
+BEGIN:VEVENT
+UID:bilderbuchkino-4d6ea0c3@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270217T100000
+SUMMARY:Bilderbuchkino
+DESCRIPTION:Jeden 1. und 3. Mittwoch um 10:00 Uhr (außer im Juli + August)
+  findet unser Bilderbuchkino für Kinder statt - empfohlen ab 4 Jahren.\nD
+ as Bilderbuchkino wird gezeigt im Veranstaltungsraum der Bibliothek in der
+  3. Etage\, Raum 310.\n\nFür einzelne Familien/Begleitpersonen mit Kind(e
+ rn) ist keine Anmeldung nötig\, kommt gern einfach vorbei!\n\n*Gruppen (K
+ iTas\, Schulklassen...) melden sich bitte am 1. Werktag des Vormonats an* 
+ über (030) 90295-3867 oder per Mail an wolfdietrich-schnurre-bibliothek@b
+ a-pankow.berlin.de\n\n*Dezember\n02.12.26 & 16.12.26*\n*Das Weihnachtswuns
+ chtraumbett* von Wolfram Hänel\nWas soll sich Marie nur wünschen? Egal w
+ as es ist\, immer sagen ihre Eltern\, dass es unmöglich wäre. Doch was h
+ at Papa auf einmal für eine Idee?\n\n*Januar\n06.01.27 & 20.01.27*\n*Das 
+ Schneemannskind* von Jörg Hilbert\nKurz vor dem Frühlingsanfang begeiste
+ rt der Bär Schoko seinen Freund\, das Schneemannskind Flocke\, mit Geschi
+ chten vom Sommer. Zu gerne würde Flocke das auch alles einmal sehen. Aber
+  wie soll ein Schneemann den Sommer erleben?\n\n*Februar\n03.02.27 & 17.02
+ .27*\n*Der kleine Käfer Skarabäus* von Werner Holzwart\nMistkäfer drehe
+ n Kugeln\, so ist das nun mal! Aber der kleine Mistkäfer Skarabäus …
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#bilderbuchkino-4d6ea0c3
+END:VEVENT
+BEGIN:VEVENT
+UID:gemeinsam-stricken-8399c3fc@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270217T160000
+DTEND;TZID=Europe/Berlin:20270217T180000
+SUMMARY:Gemeinsam Stricken
+DESCRIPTION:Wir treffen uns in der Bibliothek\, um gemeinsam zu Stricken! D
+ as Angebot richtet sich an *alle Altersgruppen*\, für Anfänger_innen und
+  Fortgeschrittene.\n\nGerne können eigene Materialien mitgebracht werden\
+ , ein Grundstock zum Einstieg ist vorhanden.\n\nWir Stricken in der Kreati
+ vLounge in der 1. Etage\n\n*Anmeldung erwünscht* unter (030) 90295-3867 o
+ der wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\nAlle weiteren 
+ Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalende
+ r/index.php?c=22&detail=253708
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+URL:https://weissens.ee/#gemeinsam-stricken-8399c3fc
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,155 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:weissens.ee – HansaMarkt – Trödelmarkt Weißensee
+X-WR-CALDESC:Der Event-Kalender für Berlin-Weißensee. Finde Märkte\, Kon
+ zerte\, Workshops und mehr in deinem Kiez.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20250330T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20251026T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:hansamarkt-troedelmarkt-weissensee-2a0a5106@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261220T090000
+DTEND;TZID=Europe/Berlin:20261220T160000
+SUMMARY:HansaMarkt – Trödelmarkt Weißensee
+DESCRIPTION:Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. F
+ ür Besucher 9–16 Uhr.
+LOCATION:HansaMarkt – Trödelmarkt Weißensee\, Hansastraße 188\, 13088 
+ Berlin
+CATEGORIES:Markt
+URL:https://www.hansamarkt.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:hansamarkt-troedelmarkt-weissensee-8a954a88@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20261227T090000
+DTEND;TZID=Europe/Berlin:20261227T160000
+SUMMARY:HansaMarkt – Trödelmarkt Weißensee
+DESCRIPTION:Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. F
+ ür Besucher 9–16 Uhr.
+LOCATION:HansaMarkt – Trödelmarkt Weißensee\, Hansastraße 188\, 13088 
+ Berlin
+CATEGORIES:Markt
+URL:https://www.hansamarkt.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:hansamarkt-troedelmarkt-weissensee-cc9be30b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270103T090000
+DTEND;TZID=Europe/Berlin:20270103T160000
+SUMMARY:HansaMarkt – Trödelmarkt Weißensee
+DESCRIPTION:Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. F
+ ür Besucher 9–16 Uhr.
+LOCATION:HansaMarkt – Trödelmarkt Weißensee\, Hansastraße 188\, 13088 
+ Berlin
+CATEGORIES:Markt
+URL:https://www.hansamarkt.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:hansamarkt-troedelmarkt-weissensee-4aa148dd@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270110T090000
+DTEND;TZID=Europe/Berlin:20270110T160000
+SUMMARY:HansaMarkt – Trödelmarkt Weißensee
+DESCRIPTION:Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. F
+ ür Besucher 9–16 Uhr.
+LOCATION:HansaMarkt – Trödelmarkt Weißensee\, Hansastraße 188\, 13088 
+ Berlin
+CATEGORIES:Markt
+URL:https://www.hansamarkt.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:hansamarkt-troedelmarkt-weissensee-39376b60@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270117T090000
+DTEND;TZID=Europe/Berlin:20270117T160000
+SUMMARY:HansaMarkt – Trödelmarkt Weißensee
+DESCRIPTION:Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. F
+ ür Besucher 9–16 Uhr.
+LOCATION:HansaMarkt – Trödelmarkt Weißensee\, Hansastraße 188\, 13088 
+ Berlin
+CATEGORIES:Markt
+URL:https://www.hansamarkt.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:hansamarkt-troedelmarkt-weissensee-cfb07634@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270124T090000
+DTEND;TZID=Europe/Berlin:20270124T160000
+SUMMARY:HansaMarkt – Trödelmarkt Weißensee
+DESCRIPTION:Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. F
+ ür Besucher 9–16 Uhr.
+LOCATION:HansaMarkt – Trödelmarkt Weißensee\, Hansastraße 188\, 13088 
+ Berlin
+CATEGORIES:Markt
+URL:https://www.hansamarkt.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:hansamarkt-troedelmarkt-weissensee-8f27702b@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270207T090000
+DTEND;TZID=Europe/Berlin:20270207T160000
+SUMMARY:HansaMarkt – Trödelmarkt Weißensee
+DESCRIPTION:Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. F
+ ür Besucher 9–16 Uhr.
+LOCATION:HansaMarkt – Trödelmarkt Weißensee\, Hansastraße 188\, 13088 
+ Berlin
+CATEGORIES:Markt
+URL:https://www.hansamarkt.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:hansamarkt-troedelmarkt-weissensee-95977364@weissens.ee
+DTSTAMP:20261219T162723Z
+DTSTART;TZID=Europe/Berlin:20270214T090000
+DTEND;TZID=Europe/Berlin:20270214T160000
+SUMMARY:HansaMarkt – Trödelmarkt Weißensee
+DESCRIPTION:Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. F
+ ür Besucher 9–16 Uhr.
+LOCATION:HansaMarkt – Trödelmarkt Weißensee\, Hansastraße 188\, 13088 
+ Berlin
+CATEGORIES:Markt
+URL:https://www.hansamarkt.de/
+END:VEVENT
+END:VCALENDAR
