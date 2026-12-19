@@ -10,8 +10,7 @@
     "": "Kultur"
   },
   "status": {
-    "lastAttempt": "2026-12-18T21:32:00Z",
-    "lastSuccess": "2026-12-18T17:19:01Z",
-    "lastError": "fetch https://www.berlin.de/land/kalender/index.php?ics&v_ort=40313: Get \"https://www.berlin.de/land/kalender/index.php?ics&v_ort=40313\": blocked (rate-limit): https://www.berlin.de/land/kalender/index.php?ics&v_ort=40313: www.berlin.de answered 429 Too Many Requests with Retry-After 2s, no further requests to it until 2026-12-18T21:32:02Z"
+    "lastAttempt": "2026-12-19T03:40:47Z",
+    "lastSuccess": "2026-12-19T03:40:47Z"
   }
 }
