@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-19T16:27:23.737093415Z",
+  "generatedAt": "2026-12-19T20:50:00.261601554Z",
   "events": [
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-1795195a",
@@ -212,66 +212,6 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wild-horse-nine-b28a08a1",
-      "title": "Wild Horse Nine",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-19",
-      "startTime": "19:15",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wild-horse-nine",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "nur-getraeumt-b5fb8ded",
-      "title": "Nur geträumt",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-19",
-      "startTime": "19:45",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/nur-getraeumt",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -15429,6 +15369,130 @@
       "cancelled": false
     },
     {
+      "id": "burning-berlin-das-dyke-musical-e2c79b34",
+      "title": "Burning Berlin – Das Dyke* Musical",
+      "description": "Fast ein Jahrhundert nach Höhepunkt und Untergang der queeren Szene der Weimarer Republik bringt Burning Berlin die unerzählte Geschichte der beiden lesbischen Pionier:innen Lotte Hahm und Käthe Fleischmann erstmals auf die Bühne.",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-03-19",
+      "startTime": "19:30",
+      "endTime": "",
+      "location": {
+        "name": "Theater im Delphi",
+        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Theater im Delphi",
+      "url": "https://theater-im-delphi.de/programm/index.php?prod=582",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/BurningBerlin_Flyer_OnePager_Seite_1.jpg",
+      "source": "theater-im-delphi",
+      "sources": [
+        "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "burning-berlin-das-dyke-musical-89ccf6b7",
+      "title": "Burning Berlin – Das Dyke* Musical",
+      "description": "Fast ein Jahrhundert nach Höhepunkt und Untergang der queeren Szene der Weimarer Republik bringt Burning Berlin die unerzählte Geschichte der beiden lesbischen Pionier:innen Lotte Hahm und Käthe Fleischmann erstmals auf die Bühne.",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-03-20",
+      "startTime": "19:30",
+      "endTime": "",
+      "location": {
+        "name": "Theater im Delphi",
+        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Theater im Delphi",
+      "url": "https://theater-im-delphi.de/programm/index.php?prod=582",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/BurningBerlin_Flyer_OnePager_Seite_1.jpg",
+      "source": "theater-im-delphi",
+      "sources": [
+        "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "burning-berlin-das-dyke-musical-d4d443e3",
+      "title": "Burning Berlin – Das Dyke* Musical",
+      "description": "Fast ein Jahrhundert nach Höhepunkt und Untergang der queeren Szene der Weimarer Republik bringt Burning Berlin die unerzählte Geschichte der beiden lesbischen Pionier:innen Lotte Hahm und Käthe Fleischmann erstmals auf die Bühne.",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-03-21",
+      "startTime": "19:30",
+      "endTime": "",
+      "location": {
+        "name": "Theater im Delphi",
+        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Theater im Delphi",
+      "url": "https://theater-im-delphi.de/programm/index.php?prod=582",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/BurningBerlin_Flyer_OnePager_Seite_1.jpg",
+      "source": "theater-im-delphi",
+      "sources": [
+        "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "burning-berlin-das-dyke-musical-ef8a3e31",
+      "title": "Burning Berlin – Das Dyke* Musical",
+      "description": "Fast ein Jahrhundert nach Höhepunkt und Untergang der queeren Szene der Weimarer Republik bringt Burning Berlin die unerzählte Geschichte der beiden lesbischen Pionier:innen Lotte Hahm und Käthe Fleischmann erstmals auf die Bühne.",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-03-22",
+      "startTime": "19:30",
+      "endTime": "",
+      "location": {
+        "name": "Theater im Delphi",
+        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Theater im Delphi",
+      "url": "https://theater-im-delphi.de/programm/index.php?prod=582",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/BurningBerlin_Flyer_OnePager_Seite_1.jpg",
+      "source": "theater-im-delphi",
+      "sources": [
+        "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "buchgespraeche-9012ee2e",
       "title": "BUCHGESPRÄCHE",
       "description": "Sören Benn trifft Arne Semsrott",
@@ -15453,6 +15517,37 @@
       "source": "peter-edel",
       "sources": [
         "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "burning-berlin-das-dyke-musical-811ca435",
+      "title": "Burning Berlin – Das Dyke* Musical",
+      "description": "Fast ein Jahrhundert nach Höhepunkt und Untergang der queeren Szene der Weimarer Republik bringt Burning Berlin die unerzählte Geschichte der beiden lesbischen Pionier:innen Lotte Hahm und Käthe Fleischmann erstmals auf die Bühne.",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-03-23",
+      "startTime": "19:30",
+      "endTime": "",
+      "location": {
+        "name": "Theater im Delphi",
+        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Theater im Delphi",
+      "url": "https://theater-im-delphi.de/programm/index.php?prod=582",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/BurningBerlin_Flyer_OnePager_Seite_1.jpg",
+      "source": "theater-im-delphi",
+      "sources": [
+        "theater-im-delphi"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
