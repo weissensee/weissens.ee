@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-19T03:40:47.310123031Z",
+  "generatedAt": "2026-12-19T11:25:20.915592303Z",
   "events": [
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-1795195a",
@@ -33,36 +33,6 @@
       "cancelled": false
     },
     {
-      "id": "emil-und-die-detektive-08cb5642",
-      "title": "Emil und die Detektive",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-19",
-      "startTime": "10:45",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/emil-und-die-detektive-2026",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "kalimba-rambazimba-27486c69",
       "title": "KALIMBA RAMBAZIMBA!",
       "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
@@ -87,36 +57,6 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "nur-getraeumt-592468df",
-      "title": "Nur geträumt",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-19",
-      "startTime": "11:45",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/nur-getraeumt",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -14532,6 +14472,68 @@
       "cancelled": false
     },
     {
+      "id": "rock-of-ages-1752b625",
+      "title": "ROCK OF AGES",
+      "description": "Legendäre 80er-Hits, eine Live-Band auf der Bühne und Energie pur. Mitrocken im kompletten 80er-Rock-Look ausdrücklich erlaubt! Das englischsprachige Musical Theatre Berlin bringt das ultimative 80er-Rock-Erlebnis auf die Bühne - eine mitreißende Amateurproduktion des Broadway-Musicals Rock of Ages",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-02-13",
+      "startTime": "15:00",
+      "endTime": "",
+      "location": {
+        "name": "Theater im Delphi",
+        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Theater im Delphi",
+      "url": "https://theater-im-delphi.de/programm/index.php?prod=579",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/Rock_of_Ages_-_Photo_and_Art_Paula_Ruehling.png",
+      "source": "theater-im-delphi",
+      "sources": [
+        "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "rock-of-ages-89b4eb07",
+      "title": "ROCK OF AGES",
+      "description": "Legendäre 80er-Hits, eine Live-Band auf der Bühne und Energie pur. Mitrocken im kompletten 80er-Rock-Look ausdrücklich erlaubt! Das englischsprachige Musical Theatre Berlin bringt das ultimative 80er-Rock-Erlebnis auf die Bühne - eine mitreißende Amateurproduktion des Broadway-Musicals Rock of Ages",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-02-13",
+      "startTime": "19:00",
+      "endTime": "",
+      "location": {
+        "name": "Theater im Delphi",
+        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Theater im Delphi",
+      "url": "https://theater-im-delphi.de/programm/index.php?prod=579",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/Rock_of_Ages_-_Photo_and_Art_Paula_Ruehling.png",
+      "source": "theater-im-delphi",
+      "sources": [
+        "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "hansamarkt-troedelmarkt-weissensee-95977364",
       "title": "HansaMarkt – Trödelmarkt Weißensee",
       "description": "Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. Für Besucher 9–16 Uhr.",
@@ -14616,6 +14618,68 @@
       "source": "stadtteilzentrum-weissensee",
       "sources": [
         "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "rock-of-ages-8b7d28d3",
+      "title": "ROCK OF AGES",
+      "description": "Legendäre 80er-Hits, eine Live-Band auf der Bühne und Energie pur. Mitrocken im kompletten 80er-Rock-Look ausdrücklich erlaubt! Das englischsprachige Musical Theatre Berlin bringt das ultimative 80er-Rock-Erlebnis auf die Bühne - eine mitreißende Amateurproduktion des Broadway-Musicals Rock of Ages",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-02-14",
+      "startTime": "14:00",
+      "endTime": "",
+      "location": {
+        "name": "Theater im Delphi",
+        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Theater im Delphi",
+      "url": "https://theater-im-delphi.de/programm/index.php?prod=579",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/Rock_of_Ages_-_Photo_and_Art_Paula_Ruehling.png",
+      "source": "theater-im-delphi",
+      "sources": [
+        "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "rock-of-ages-89fa8a28",
+      "title": "ROCK OF AGES",
+      "description": "Legendäre 80er-Hits, eine Live-Band auf der Bühne und Energie pur. Mitrocken im kompletten 80er-Rock-Look ausdrücklich erlaubt! Das englischsprachige Musical Theatre Berlin bringt das ultimative 80er-Rock-Erlebnis auf die Bühne - eine mitreißende Amateurproduktion des Broadway-Musicals Rock of Ages",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-02-14",
+      "startTime": "18:00",
+      "endTime": "",
+      "location": {
+        "name": "Theater im Delphi",
+        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Theater im Delphi",
+      "url": "https://theater-im-delphi.de/programm/index.php?prod=579",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/Rock_of_Ages_-_Photo_and_Art_Paula_Ruehling.png",
+      "source": "theater-im-delphi",
+      "sources": [
+        "theater-im-delphi"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
