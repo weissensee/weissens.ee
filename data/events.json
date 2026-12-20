@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-20T11:32:58.894918635Z",
+  "generatedAt": "2026-12-20T16:44:16.032747739Z",
   "events": [
     {
       "id": "hansamarkt-troedelmarkt-weissensee-2a0a5106",
@@ -125,96 +125,6 @@
       "cancelled": false
     },
     {
-      "id": "spatzenkino-am-wochenende-tierisches-fes-b92b5446",
-      "title": "Spatzenkino am Wochenende: Tierisches Fest",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-20",
-      "startTime": "13:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-d4754345",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-20",
-      "startTime": "14:15",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "angry-birds-3-der-film-dfb4cdc7",
-      "title": "Angry Birds 3 - Der Film - Preview",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-20",
-      "startTime": "15:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "das-grosse-advents-rudelsingen-bdae3362",
       "title": "Das große Advents-Rudelsingen",
       "description": "Das Original aus Münster",
@@ -246,36 +156,6 @@
       "cancelled": false
     },
     {
-      "id": "wie-verhext-99b0fd0f",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-20",
-      "startTime": "16:45",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "broken-english-f2e1c018",
       "title": "Broken English",
       "description": "GB 2025 | 98 min | Dokumentarfilm | R: Jane Pollard und Iain Forsyth | OmU | Eine außergewöhnliche Künstlerin bekommt eine außergewöhnliche Doku: »Broken English« über und mit der Musikerin und Schauspielerin Marianne Faithful",
@@ -300,36 +180,6 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "lieblingsmenschen-f020715c",
-      "title": "Lieblingsmenschen",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-20",
-      "startTime": "17:15",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/lieblingsmenschen",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
