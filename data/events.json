@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-21T10:09:27.19059415Z",
+  "generatedAt": "2026-12-21T14:05:00.419579839Z",
   "events": [
     {
       "id": "babysprechstunde-a76eced2",
@@ -30,7 +30,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-88efd5ad",
@@ -90,7 +90,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "indoorspielplatz-0-bis-3-jaehrige-88c342e2",
@@ -151,7 +151,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kalimba-rambazimba-3b592765",
@@ -274,37 +274,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-a160a3c5",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-21",
-      "startTime": "14:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kreative-holzwerkstatt-49a87e96",
@@ -334,37 +304,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "nur-getraeumt-96f5b05e",
-      "title": "Nur geträumt",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-21",
-      "startTime": "15:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/nur-getraeumt",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "strick-cafe-399be558",
@@ -394,7 +334,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "coding-co-72d5723f",
@@ -872,7 +812,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kalimba-rambazimba-e98e5c32",
@@ -1380,7 +1320,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "der-frechste-troll-der-welt-9cb03a0b",
@@ -1501,7 +1441,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "angry-birds-3-der-film-1dc00b61",
@@ -1591,7 +1531,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "wie-verhext-a0541fe0",
@@ -2041,6 +1981,36 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": true
+    },
+    {
+      "id": "der-frechste-troll-der-welt-76bf02d5",
+      "title": "Der frechste Troll der Welt",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-24",
+      "startTime": "12:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/der-frechste-troll-der-welt",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -2136,6 +2106,36 @@
       "cancelled": false
     },
     {
+      "id": "wie-verhext-2a08dbb7",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-24",
+      "startTime": "14:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "angry-birds-3-der-film-c703d365",
       "title": "Angry Birds 3 - Der Film",
       "description": "",
@@ -2193,7 +2193,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "offene-beratung-bd6c750d",
@@ -2223,6 +2223,36 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": true
+    },
+    {
+      "id": "lieblingsmenschen-2c342026",
+      "title": "Lieblingsmenschen",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-24",
+      "startTime": "17:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -2283,6 +2313,36 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-b172425f",
+      "title": "Kochschule Schwarz",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-24",
+      "startTime": "19:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -2373,7 +2433,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "singen-mit-baby-f2d9224e",
@@ -2403,7 +2463,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kita-sprechstunde-67cce3d9",
@@ -2433,6 +2493,36 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": true
+    },
+    {
+      "id": "wie-verhext-68c458a9",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-25",
+      "startTime": "14:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -2497,6 +2587,36 @@
       "cancelled": false
     },
     {
+      "id": "angry-birds-3-der-film-1190543d",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-25",
+      "startTime": "15:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "nur-getraeumt-51f38fae",
       "title": "Nur geträumt",
       "description": "F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toledano | DF | 1985, ein Vorort von Paris: Bei Familie Dayan herrscht der ganz normale Wahnsinn.",
@@ -2528,6 +2648,66 @@
       "cancelled": false
     },
     {
+      "id": "lieblingsmenschen-678f284f",
+      "title": "Lieblingsmenschen",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-25",
+      "startTime": "17:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "nur-getraeumt-2da5b52f",
+      "title": "Nur geträumt",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-25",
+      "startTime": "17:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/nur-getraeumt",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "folies-die-lust-mit-der-725a0f16",
       "title": "Folies – Die Lust mit der Liebe",
       "description": "KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Boulianne | OmU | 16 Jahre, zwei Kinder, ein perfektes Team. Und im Bett? Ist die Luft raus.",
@@ -2552,6 +2732,66 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-51bf3e08",
+      "title": "Kochschule Schwarz",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-25",
+      "startTime": "19:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "comedie-fran-aise-86f99913",
+      "title": "Comédie Française",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-25",
+      "startTime": "20:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/comedie-francaise",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2620,6 +2860,36 @@
       "cancelled": false
     },
     {
+      "id": "angry-birds-3-der-film-07fbfd5d",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-26",
+      "startTime": "10:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kalimba-rambazimba-d22b29e9",
       "title": "KALIMBA RAMBAZIMBA!",
       "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
@@ -2644,6 +2914,126 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wie-verhext-78d2a881",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-26",
+      "startTime": "11:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "angry-birds-3-der-film-ca06c3b8",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-26",
+      "startTime": "12:45",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "die-schatzsuche-im-blaumeisental-602c2638",
+      "title": "Die Schatzsuche im Blaumeisental",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-26",
+      "startTime": "14:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/die-schatzsuche-im-blaumeisental",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "angry-birds-3-der-film-4cfce270",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-26",
+      "startTime": "15:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2682,6 +3072,36 @@
       "cancelled": false
     },
     {
+      "id": "comedie-fran-aise-60b60d7e",
+      "title": "Comédie Française",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-26",
+      "startTime": "16:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/comedie-francaise",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "nur-getraeumt-b69c2736",
       "title": "Nur geträumt",
       "description": "F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toledano | DF | 1985, ein Vorort von Paris: Bei Familie Dayan herrscht der ganz normale Wahnsinn.",
@@ -2713,6 +3133,66 @@
       "cancelled": false
     },
     {
+      "id": "lieblingsmenschen-6d758045",
+      "title": "Lieblingsmenschen",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-26",
+      "startTime": "17:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-da95f6fe",
+      "title": "Kochschule Schwarz",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-26",
+      "startTime": "17:45",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "folies-die-lust-mit-der-2e44be29",
       "title": "Folies – Die Lust mit der Liebe",
       "description": "KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Boulianne | OmU | 16 Jahre, zwei Kinder, ein perfektes Team. Und im Bett? Ist die Luft raus.",
@@ -2737,6 +3217,66 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-a15b5260",
+      "title": "Kochschule Schwarz",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-26",
+      "startTime": "19:45",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "comedie-fran-aise-285492f0",
+      "title": "Comédie Française",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-26",
+      "startTime": "20:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/comedie-francaise",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2835,6 +3375,66 @@
       "cancelled": false
     },
     {
+      "id": "der-frechste-troll-der-welt-4428d2ce",
+      "title": "Der frechste Troll der Welt",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-27",
+      "startTime": "10:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/der-frechste-troll-der-welt",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "angry-birds-3-der-film-34a49cb3",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-27",
+      "startTime": "11:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kalimba-rambazimba-f76a209e",
       "title": "KALIMBA RAMBAZIMBA!",
       "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
@@ -2866,6 +3466,96 @@
       "cancelled": false
     },
     {
+      "id": "angry-birds-3-der-film-33f9706c",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-27",
+      "startTime": "12:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "das-neinhorn-preview-49207a73",
+      "title": "Das Neinhorn - Preview",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-27",
+      "startTime": "13:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "angry-birds-3-der-film-b76c696d",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-27",
+      "startTime": "14:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "wholetrain-abf827b9",
       "title": "Wholetrain",
       "description": "D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Wholetrain« die Geschichte einer Crew von vier Graffiti-Writern",
@@ -2890,6 +3580,36 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wie-verhext-c89e8c7e",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-27",
+      "startTime": "15:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2961,6 +3681,36 @@
       "cancelled": false
     },
     {
+      "id": "lieblingsmenschen-ba6850ba",
+      "title": "Lieblingsmenschen",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-27",
+      "startTime": "16:45",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "nur-getraeumt-a34489a7",
       "title": "Nur geträumt",
       "description": "F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toledano | DF | 1985, ein Vorort von Paris: Bei Familie Dayan herrscht der ganz normale Wahnsinn.",
@@ -2985,6 +3735,66 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-b16bdefc",
+      "title": "Kochschule Schwarz",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-27",
+      "startTime": "17:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "comedie-fran-aise-837e3794",
+      "title": "Comédie Française",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-27",
+      "startTime": "19:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/comedie-francaise",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3081,7 +3891,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-8e6da17b",
@@ -3141,7 +3951,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kalimba-rambazimba-31a3a5c9",
@@ -3168,6 +3978,66 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-28e6f04c",
+      "title": "Kochschule Schwarz",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-28",
+      "startTime": "12:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "angry-birds-3-der-film-528c7994",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-28",
+      "startTime": "13:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3202,6 +4072,36 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": true
+    },
+    {
+      "id": "wie-verhext-3bf7737e",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-28",
+      "startTime": "14:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -3232,7 +4132,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "strick-cafe-bf6a9cdf",
@@ -3262,6 +4162,36 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": true
+    },
+    {
+      "id": "angry-birds-3-der-film-0927f7b3",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-28",
+      "startTime": "15:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -3322,6 +4252,66 @@
       "cancelled": false
     },
     {
+      "id": "lieblingsmenschen-ad4b1db7",
+      "title": "Lieblingsmenschen",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-28",
+      "startTime": "17:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "nur-getraeumt-524b6902",
+      "title": "Nur geträumt",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-28",
+      "startTime": "17:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/nur-getraeumt",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "folies-die-lust-mit-der-90129a27",
       "title": "Folies – Die Lust mit der Liebe",
       "description": "KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Boulianne | OmU | 16 Jahre, zwei Kinder, ein perfektes Team. Und im Bett? Ist die Luft raus.",
@@ -3346,6 +4336,66 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-e7adc0b9",
+      "title": "Kochschule Schwarz",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-28",
+      "startTime": "19:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "comedie-fran-aise-76a448e7",
+      "title": "Comédie Française",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-28",
+      "startTime": "20:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/comedie-francaise",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3530,7 +4580,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kalimba-rambazimba-566f9634",
@@ -3564,6 +4614,126 @@
       "cancelled": false
     },
     {
+      "id": "comedie-fran-aise-63987fab",
+      "title": "Comédie Française",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-29",
+      "startTime": "12:45",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/comedie-francaise",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "angry-birds-3-der-film-f90c49ed",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-29",
+      "startTime": "13:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wie-verhext-0ea674fa",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-29",
+      "startTime": "14:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "angry-birds-3-der-film-8799131f",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-29",
+      "startTime": "15:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "nur-getraeumt-a0f01a02",
       "title": "Nur geträumt",
       "description": "F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toledano | DF | 1985, ein Vorort von Paris: Bei Familie Dayan herrscht der ganz normale Wahnsinn.",
@@ -3588,6 +4758,66 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "lieblingsmenschen-52f0b6e6",
+      "title": "Lieblingsmenschen",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-29",
+      "startTime": "17:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-0303e3b0",
+      "title": "Kochschule Schwarz",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-29",
+      "startTime": "17:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3675,6 +4905,66 @@
       "source": "wolfdietrich-schnurre-bibliothek",
       "sources": [
         "wolfdietrich-schnurre-bibliothek"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-e6ad4ba8",
+      "title": "Kochschule Schwarz",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-29",
+      "startTime": "19:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "comedie-fran-aise-b24288f2",
+      "title": "Comédie Française",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-29",
+      "startTime": "20:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/comedie-francaise",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3801,7 +5091,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kalimba-rambazimba-3e0183e3",
@@ -3862,7 +5152,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kinderphilharmonie-klassik-fuer-kleine-3-e1b36f47",
@@ -3897,6 +5187,36 @@
       "cancelled": false
     },
     {
+      "id": "kochschule-schwarz-bbb5786f",
+      "title": "Kochschule Schwarz",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-30",
+      "startTime": "12:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kinderphilharmonie-klassik-fuer-kleine-1-fd7e72d3",
       "title": "KINDERPHILHARMONIE - Klassik für Kleine (1-3 Jahre)",
       "description": "Der Winterwald und die verlorene Melodie",
@@ -3922,6 +5242,36 @@
       "source": "peter-edel",
       "sources": [
         "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "angry-birds-3-der-film-d4516b81",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3988,6 +5338,36 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": true
+    },
+    {
+      "id": "wie-verhext-2dada872",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-30",
+      "startTime": "14:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -4016,6 +5396,36 @@
       "source": "peter-edel",
       "sources": [
         "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "angry-birds-3-der-film-3d1b3138",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-30",
+      "startTime": "15:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4116,6 +5526,36 @@
       "cancelled": false
     },
     {
+      "id": "lieblingsmenschen-b74446b8",
+      "title": "Lieblingsmenschen",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-30",
+      "startTime": "17:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kinderphilharmonie-klassik-fuer-kleine-1-e55f1587",
       "title": "KINDERPHILHARMONIE - Klassik für Kleine (1-3 Jahre)",
       "description": "Mit Glitzerswing ins neue Jahr",
@@ -4141,6 +5581,36 @@
       "source": "peter-edel",
       "sources": [
         "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "nur-getraeumt-fc9a89ed",
+      "title": "Nur geträumt",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-30",
+      "startTime": "17:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/nur-getraeumt",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4203,6 +5673,66 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-03eae6b3",
+      "title": "Kochschule Schwarz",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-30",
+      "startTime": "19:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "comedie-fran-aise-f88b9ca0",
+      "title": "Comédie Française",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-30",
+      "startTime": "20:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/comedie-francaise",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4359,7 +5889,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kalimba-rambazimba-5eda8c1a",
@@ -4511,7 +6041,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "offene-beratung-65c16f44",
@@ -4541,7 +6071,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "dinner-for-one-not-the-1c8b7357",
@@ -4877,7 +6407,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "singen-mit-baby-18081511",
@@ -4907,7 +6437,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kalimba-rambazimba-ba65feb2",
@@ -4968,6 +6498,66 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": true
+    },
+    {
+      "id": "das-neinhorn-2c27b4a5",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-01",
+      "startTime": "13:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "das-neinhorn-294dbd08",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-01",
+      "startTime": "15:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -5032,6 +6622,36 @@
       "cancelled": false
     },
     {
+      "id": "das-neinhorn-90925c1a",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-01",
+      "startTime": "17:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "nur-getraeumt-58b20d32",
       "title": "Nur geträumt",
       "description": "F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toledano | DF | 1985, ein Vorort von Paris: Bei Familie Dayan herrscht der ganz normale Wahnsinn.",
@@ -5056,6 +6676,36 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-175625df",
+      "title": "Kochschule Schwarz",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-01",
+      "startTime": "19:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -5453,7 +7103,7 @@
         "door": 15
       },
       "organizer": "PETER EDEL",
-      "url": "https://www.peteredel.de/events/tanztee-im-peter-edel-00012/",
+      "url": "https://www.peteredel.de/events/tanztee-im-peter-edel-100137/",
       "image": "https://www.peteredel.de/assets/images/events/00012.jpg",
       "source": "peter-edel",
       "sources": [
@@ -5647,7 +7297,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-2ba85ad3",
@@ -5768,7 +7418,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kalimba-rambazimba-8426fc5e",
@@ -5921,7 +7571,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "strick-cafe-6947d21e",
@@ -6245,7 +7895,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kalimba-rambazimba-60d04daf",
@@ -6599,7 +8249,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kalimba-rambazimba-87658100",
@@ -6660,7 +8310,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "telefon-beratung-2290df1d",
@@ -6690,7 +8340,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "gemeinsam-stricken-2f405397",
@@ -6960,7 +8610,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kalimba-rambazimba-ce6cf573",
@@ -7078,7 +8728,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "offene-beratung-adb2b8a1",
@@ -7108,7 +8758,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "buchclub-3c54306e",
@@ -7469,7 +9119,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "singen-mit-baby-18cebebf",
@@ -7499,7 +9149,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kalimba-rambazimba-50df5bb2",
@@ -7560,7 +9210,7 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
+      "cancelled": true
     },
     {
       "id": "kreative-holzwerkstatt-047526dc",
@@ -7675,8 +9325,8 @@
         "advance": 23.67
       },
       "organizer": "PETER EDEL",
-      "url": "https://www.peteredel.de/events/sip-and-smash-x-deck-2-deck-kollektiv-00015/",
-      "image": "https://www.peteredel.de/assets/images/events/00015.jpg",
+      "url": "https://www.peteredel.de/events/sip-and-smash-x-deck-2-deck-kollektiv-101252/",
+      "image": "https://www.peteredel.de/assets/images/events/101252.jpg",
       "source": "peter-edel",
       "sources": [
         "peter-edel"
@@ -9446,6 +11096,39 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "after-work-videodome-a28ff876",
+      "title": "AFTER WORK VIDEODOME",
+      "description": "Nach der Arbeit ist vor der Party",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-01-14",
+      "startTime": "18:00",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null,
+        "advance": 11.34,
+        "door": 15
+      },
+      "organizer": "PETER EDEL",
+      "url": "https://www.peteredel.de/events/after-work-videodome-100274/",
+      "image": "https://www.peteredel.de/assets/images/events/00011.jpg",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -12553,6 +14236,39 @@
       "cancelled": false
     },
     {
+      "id": "sonntagsschoen-15f7d770",
+      "title": "SONNTAGSSCHÖN",
+      "description": "Indie \u0026 Wave Tanzcafé - mit DJ Clärchen",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-01-31",
+      "startTime": "16:00",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null,
+        "advance": 10,
+        "door": 10
+      },
+      "organizer": "PETER EDEL",
+      "url": "https://www.peteredel.de/events/sonntagsschoen-101405/",
+      "image": "https://www.peteredel.de/assets/images/events/00003.jpg",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "ballet-of-lights-dornroeschen-d5031b50",
       "title": "Ballet of Lights: Dornröschen",
       "description": "„Dornröschen“ als atemberaubende Tanz- und Lichtshow, bei der klassisches Ballett und moderne Technologie verschmelzen. Lokale Tänzer:innen werden die Bühne mit glanzvollen Darbietungen und im Dunkeln funkelnden Kostümen buchstäblich zum Leuchten bringen. Das zeitlose Märchen von der verfluchten Prinzessin, die durch den Kuss ihrer wahren Liebe erwacht, entfaltet sich auf der Bühne in voller Pracht, wenn Pirouetten und der Schwerkraft trotzende Sprünge ein Kaleidoskop von Farben in den Raum werfen.",
@@ -13235,7 +14951,7 @@
         "door": 15
       },
       "organizer": "PETER EDEL",
-      "url": "https://www.peteredel.de/events/tanztee-im-peter-edel-00013/",
+      "url": "https://www.peteredel.de/events/tanztee-im-peter-edel-100138/",
       "image": "https://www.peteredel.de/assets/images/events/00012.jpg",
       "source": "peter-edel",
       "sources": [
@@ -14582,6 +16298,39 @@
       "cancelled": false
     },
     {
+      "id": "after-work-videodome-73fb0941",
+      "title": "AFTER WORK VIDEODOME",
+      "description": "Nach der Arbeit ist vor der Party",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-02-18",
+      "startTime": "18:00",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null,
+        "advance": 11.34,
+        "door": 15
+      },
+      "organizer": "PETER EDEL",
+      "url": "https://www.peteredel.de/events/after-work-videodome-100275/",
+      "image": "https://www.peteredel.de/assets/images/events/00011.jpg",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "donna-the-show-3ef199d8",
       "title": "Donna The Show",
       "description": "Entstanden aus dem Drang, etwas Wagemutiges und Experimentelles auf die Bühne zu bringen, lässt Donna The Show das Revue-Theater des 20. Jahrhundert in einer ungefilterten, sinnlichen und experimentierfreudigen Form neu aufleben.",
@@ -15078,6 +16827,39 @@
       "cancelled": false
     },
     {
+      "id": "tanztee-im-peter-edel-4a2f2c48",
+      "title": "Tanztee im PETER EDEL",
+      "description": "Der Klassiker mit über 50-jähriger Tradition!",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-03-07",
+      "startTime": "15:00",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null,
+        "advance": 11.34,
+        "door": 15
+      },
+      "organizer": "PETER EDEL",
+      "url": "https://www.peteredel.de/events/tanztee-im-peter-edel-100139/",
+      "image": "https://www.peteredel.de/assets/images/events/00012.jpg",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "erika-vikman-a67055ce",
       "title": "ERIKA VIKMAN",
       "description": "Erika Vikman is one of Finland’s brightest stars and a trailblazer in feminist pop. Vikman has redefined the modern pop diva with a bold image that has captivated an international audience. She became a househo",
@@ -15232,6 +17014,39 @@
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "after-work-videodome-a008022c",
+      "title": "AFTER WORK VIDEODOME",
+      "description": "Nach der Arbeit ist vor der Party",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-03-18",
+      "startTime": "18:00",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null,
+        "advance": 11.34,
+        "door": 15
+      },
+      "organizer": "PETER EDEL",
+      "url": "https://www.peteredel.de/events/after-work-videodome-100276/",
+      "image": "https://www.peteredel.de/assets/images/events/00011.jpg",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -15521,6 +17336,39 @@
       "cancelled": false
     },
     {
+      "id": "tanztee-im-peter-edel-fce06549",
+      "title": "Tanztee im PETER EDEL",
+      "description": "Der Klassiker mit über 50-jähriger Tradition!",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-04-04",
+      "startTime": "15:00",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null,
+        "advance": 11.34,
+        "door": 15
+      },
+      "organizer": "PETER EDEL",
+      "url": "https://www.peteredel.de/events/tanztee-im-peter-edel-100140/",
+      "image": "https://www.peteredel.de/assets/images/events/00012.jpg",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "flower-face-3e74baaa",
       "title": "Flower Face",
       "description": "'Kill the Muse'-Tour 2027",
@@ -15543,6 +17391,39 @@
       "organizer": "LOFT Concerts",
       "url": "https://www.peteredel.de/events/flower-face-00004/",
       "image": "https://www.peteredel.de/assets/images/events/00004.webp",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "after-work-videodome-63c371d9",
+      "title": "AFTER WORK VIDEODOME",
+      "description": "Nach der Arbeit ist vor der Party",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-04-15",
+      "startTime": "18:00",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null,
+        "advance": 11.34,
+        "door": 15
+      },
+      "organizer": "PETER EDEL",
+      "url": "https://www.peteredel.de/events/after-work-videodome-100277/",
+      "image": "https://www.peteredel.de/assets/images/events/00011.jpg",
       "source": "peter-edel",
       "sources": [
         "peter-edel"
