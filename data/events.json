@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-21T03:45:23.82526946Z",
+  "generatedAt": "2026-12-21T10:06:42.804197212Z",
   "events": [
     {
       "id": "babysprechstunde-a76eced2",
@@ -9785,6 +9785,37 @@
       "cancelled": false
     },
     {
+      "id": "delphis-orakel-x-hedi-yatouji-4a82ec6d",
+      "title": "Delphis Orakel x Hedi Yatouji",
+      "description": "Delphis Orakel bietet Raum für spontane Begegnungen, leise Gedanken und gute Gespräche mit Nachbarschaft, freier Szene und Freund:innen des Hauses. Dieses besondere Orakel gestaltet der Jazzpianist Hedi Yatouji.",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-01-15",
+      "startTime": "18:00",
+      "endTime": "",
+      "location": {
+        "name": "Theater im Delphi",
+        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Theater im Delphi",
+      "url": "https://theater-im-delphi.de/programm/index.php?prod=581",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/Hedi_korrekt.jpg",
+      "source": "theater-im-delphi",
+      "sources": [
+        "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "am-boden-71c3aa4d",
       "title": "Am Boden",
       "description": "Ein Kampfpilot betritt die Bühne. Macho, Patriot, Kämpfer. Es ist eine Frau.",
@@ -15134,6 +15165,39 @@
       "organizer": "Concert Concept",
       "url": "https://www.peteredel.de/events/secret-screening-mit-beau-miles-00018/",
       "image": "https://www.peteredel.de/assets/images/events/00018.jpg",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "best-of-comedy-die-giganten-ce47c422",
+      "title": "Best of Comedy - Die Giganten des Slapstick",
+      "description": "Stummfilmkonzert mit Stephan Graf v. Bothmer",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-03-16",
+      "startTime": "20:00",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null,
+        "advance": 26.87,
+        "door": 30
+      },
+      "organizer": "PETER EDEL",
+      "url": "https://www.peteredel.de/events/best-of-comedy-die-giganten-des-slapstick-104659/",
+      "image": "https://www.peteredel.de/assets/images/events/104659.jpg",
       "source": "peter-edel",
       "sources": [
         "peter-edel"

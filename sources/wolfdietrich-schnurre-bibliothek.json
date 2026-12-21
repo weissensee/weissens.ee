@@ -7,10 +7,15 @@
   "organizer": "Stadtbibliothek Pankow",
   "locationDefault": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin",
   "categoryRules": [
-    { "field": "category", "regex": "^$", "category": "Kultur" }
+    {
+      "field": "category",
+      "regex": "^$",
+      "category": "Kultur"
+    }
   ],
   "status": {
-    "lastAttempt": "2026-12-21T03:45:22Z",
-    "lastSuccess": "2026-12-21T03:45:22Z"
+    "lastAttempt": "2026-12-21T10:06:41Z",
+    "lastSuccess": "2026-12-21T03:45:22Z",
+    "lastError": "fetch https://www.berlin.de/land/kalender/index.php?ics&v_ort=40313: Get \"https://www.berlin.de/land/kalender/index.php?ics&v_ort=40313\": blocked (rate-limit): https://www.berlin.de/land/kalender/index.php?ics&v_ort=40313: www.berlin.de answered 429 Too Many Requests with Retry-After 2s, no further requests to it until 2026-12-21T10:06:43Z"
   }
 }
