@@ -1,254 +1,7 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-20T21:01:39.047453256Z",
+  "generatedAt": "2026-12-21T00:30:45.849428102Z",
   "events": [
-    {
-      "id": "kinderbauernhof-knirpsenfarm-geoeffnet-14fcedda",
-      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
-      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.",
-      "category": "Natur",
-      "categories": [
-        "Natur"
-      ],
-      "date": "2026-12-20",
-      "startTime": "09:00",
-      "endTime": "16:00",
-      "location": {
-        "name": "Kinderbauernhof Knirpsenfarm",
-        "address": "Malchower Chaussee 2, 13051 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Malchower Grashüpfer e.V.",
-      "url": "https://knirpsenfarm-berlin.de/",
-      "source": "inbox",
-      "sources": [
-        "inbox"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "kalimba-rambazimba-bb8261b6",
-      "title": "KALIMBA RAMBAZIMBA!",
-      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-20",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-20/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "klassische-adventsmatinee-mit-yannick-ra-f6ba833f",
-      "title": "Klassische Adventsmatinee mit Yannick Rafalimanana",
-      "description": "Vorfestliche Klänge mit Flügel und Violine",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-20",
-      "startTime": "11:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 19
-      },
-      "organizer": "PETER EDEL",
-      "url": "https://www.peteredel.de/events/klassische-adventsmatinee-mit-yannick-rafalimanana-104403/",
-      "image": "https://www.peteredel.de/assets/images/events/104403.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "das-grosse-advents-rudelsingen-bdae3362",
-      "title": "Das große Advents-Rudelsingen",
-      "description": "Das Original aus Münster",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-20",
-      "startTime": "16:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 17
-      },
-      "organizer": "Rudelsingen",
-      "url": "https://www.peteredel.de/events/das-grosse-advents-rudelsingen-00001/",
-      "image": "https://www.peteredel.de/assets/images/events/00001.jpg",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "broken-english-f2e1c018",
-      "title": "Broken English",
-      "description": "GB 2025 | 98 min | Dokumentarfilm | R: Jane Pollard und Iain Forsyth | OmU | Eine außergewöhnliche Künstlerin bekommt eine außergewöhnliche Doku: »Broken English« über und mit der Musikerin und Schauspielerin Marianne Faithful",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-20",
-      "startTime": "17:15",
-      "endTime": "19:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/broken-english/2026-12-20/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Broken-English.png",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "zwischen-den-welten-938104ea",
-      "title": "Zwischen den Welten",
-      "description": "D 2026 | 103 min | Spielfilm | R: Nader Saeivar | Murad lebt mit seiner Frau Leyla und dem gemeinsamen Sohn in Berlin.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-20",
-      "startTime": "19:15",
-      "endTime": "21:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/zwischen-den-welten/2026-12-20/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Zwischen-den-Welten_copyright.Neue-Visonen-Filmverleih.png",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "patrick-wolf-yulenite-ausverkauft-4efdedb6",
-      "title": "Patrick Wolf - Yulenite (Ausverkauft)",
-      "description": "Patrick Wolfs mittlerweile traditionelles, jährliches Wintersonnenwende-Konzert mit akustische Neuinterpretationen einiger seiner beliebtesten Werke neben traditionellen Winter- und Weihnachtsliedern, die zusammen einen weitreichenden, ganzheitlichen Liederzyklus aus Glocken, Klavier und Streichern bilden.",
-      "category": "Theater",
-      "categories": [
-        "Theater"
-      ],
-      "date": "2026-12-20",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Theater im Delphi",
-        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Theater im Delphi",
-      "url": "https://theater-im-delphi.de/programm/index.php?prod=563",
-      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/Patrick_Wolf_Prince_of_The_Rose.jpg",
-      "source": "theater-im-delphi",
-      "sources": [
-        "theater-im-delphi"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "nur-getraeumt-ddc0bf80",
-      "title": "Nur geträumt",
-      "description": "F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toledano | DF | 1985, ein Vorort von Paris: Bei Familie Dayan herrscht der ganz normale Wahnsinn.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-20",
-      "startTime": "21:15",
-      "endTime": "23:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-20/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Nur-getrauumt_copyright.Weltkino-Filmverleih.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
     {
       "id": "babysprechstunde-a76eced2",
       "title": "Babysprechstunde",
@@ -834,7 +587,9 @@
       },
       "price": {
         "free": false,
-        "amount": 13.5
+        "amount": null,
+        "advance": 13.5,
+        "door": 15
       },
       "organizer": "PETER EDEL",
       "url": "https://www.peteredel.de/events/defa-filmkueche-klubgespraech-00002/",
@@ -3189,7 +2944,9 @@
       },
       "price": {
         "free": false,
-        "amount": 10
+        "amount": null,
+        "advance": 10,
+        "door": 10
       },
       "organizer": "PETER EDEL",
       "url": "https://www.peteredel.de/events/sonntagsschoen-00003/",
@@ -4124,7 +3881,8 @@
       },
       "price": {
         "free": false,
-        "amount": 14.5
+        "amount": null,
+        "advance": 14.5
       },
       "organizer": "Kinderphilharmonie Berlin",
       "url": "https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-3-7-jahre-104717/",
@@ -4155,7 +3913,8 @@
       },
       "price": {
         "free": false,
-        "amount": 14.5
+        "amount": null,
+        "advance": 14.5
       },
       "organizer": "Kinderphilharmonie Berlin",
       "url": "https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-1-3-jahre-104791/",
@@ -4186,7 +3945,8 @@
       },
       "price": {
         "free": false,
-        "amount": 14.5
+        "amount": null,
+        "advance": 14.5
       },
       "organizer": "Kinderphilharmonie",
       "url": "https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-0-18-monate-104794/",
@@ -4247,7 +4007,8 @@
       },
       "price": {
         "free": false,
-        "amount": 14.5
+        "amount": null,
+        "advance": 14.5
       },
       "organizer": "Kinderphilharmonie",
       "url": "https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-1-3-jahre-104796/",
@@ -4278,7 +4039,8 @@
       },
       "price": {
         "free": false,
-        "amount": 14.5
+        "amount": null,
+        "advance": 14.5
       },
       "organizer": "Kinderphilharmonie",
       "url": "https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-3-7-jahre-104797/",
@@ -4370,7 +4132,8 @@
       },
       "price": {
         "free": false,
-        "amount": 14.5
+        "amount": null,
+        "advance": 14.5
       },
       "organizer": "Kinderphilharmonie",
       "url": "https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-1-3-jahre-104798/",
@@ -5685,7 +5448,9 @@
       },
       "price": {
         "free": false,
-        "amount": 11.34
+        "amount": null,
+        "advance": 11.34,
+        "door": 15
       },
       "organizer": "PETER EDEL",
       "url": "https://www.peteredel.de/events/tanztee-im-peter-edel-00012/",
@@ -7906,7 +7671,8 @@
       },
       "price": {
         "free": false,
-        "amount": 23.67
+        "amount": null,
+        "advance": 23.67
       },
       "organizer": "PETER EDEL",
       "url": "https://www.peteredel.de/events/sip-and-smash-x-deck-2-deck-kollektiv-00015/",
@@ -10433,7 +10199,9 @@
       },
       "price": {
         "free": false,
-        "amount": 13.99
+        "amount": null,
+        "advance": 13.99,
+        "door": 15
       },
       "organizer": "Hops \u0026 Hopsi Kinderprogramm",
       "url": "https://www.peteredel.de/events/hops-and-hopsi-00009/",
@@ -10941,7 +10709,9 @@
       },
       "price": {
         "free": false,
-        "amount": 27
+        "amount": null,
+        "advance": 27,
+        "door": 30
       },
       "organizer": "Trinity Music",
       "url": "https://www.peteredel.de/events/bad-meditators-club-00008/",
@@ -11398,6 +11168,96 @@
       "cancelled": false
     },
     {
+      "id": "krabbelgruppe-934f747c",
+      "title": "Krabbelgruppe",
+      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren\n\nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
+      "category": "Sport",
+      "categories": [
+        "Sport"
+      ],
+      "date": "2027-01-20",
+      "startTime": "10:00",
+      "endTime": "10:45",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kinder-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1800439200",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "krabbelgruppe-610b50e2",
+      "title": "Krabbelgruppe",
+      "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren\n\nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
+      "category": "Sport",
+      "categories": [
+        "Sport"
+      ],
+      "date": "2027-01-20",
+      "startTime": "11:00",
+      "endTime": "11:45",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kinder-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1800442800",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "telefon-beratung-91b58617",
+      "title": "Telefon-Beratung",
+      "description": "Für alle die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
+      "category": "Beratung",
+      "categories": [
+        "Beratung"
+      ],
+      "date": "2027-01-20",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/sprechstunde-familienrecht-2/?wcs_timestamp=1800453600",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
       "id": "gemeinsam-stricken-e534e3a8",
       "title": "Gemeinsam Stricken",
       "description": "Wir treffen uns in der Bibliothek, um gemeinsam zu Stricken! Das Angebot richtet sich an *alle Altersgruppen*, für Anfänger_innen und Fortgeschrittene.\n\nGerne können eigene Materialien mitgebracht werden, ein Grundstock zum Einstieg ist vorhanden.\n\nWir Stricken in der KreativLounge in der 1. Etage\n\n*Anmeldung erwünscht* unter (030) 90295-3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=253708",
@@ -11417,6 +11277,160 @@
       "source": "wolfdietrich-schnurre-bibliothek",
       "sources": [
         "wolfdietrich-schnurre-bibliothek"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "queer-cafe-21b17cf5",
+      "title": "Queer Café",
+      "description": "Für queere Menschen in Familien und in Familienplanung\n\nOhne Anmeldung\n\nDas Queer Café ist ein offener Treff und ein safer space für queere …",
+      "category": "Beratung",
+      "categories": [
+        "Beratung"
+      ],
+      "date": "2027-01-20",
+      "startTime": "16:30",
+      "endTime": "18:00",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Café, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/queer-cafe/?wcs_timestamp=1800462610",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "das-land-in-dem-ich-56104c88",
+      "title": "Das Land, in dem ich geboren bin",
+      "description": "D 2001 | 77 min | Dokumentarfilm | R: Marc Becker | Hansi Breier | OmU | Ein Film über Rumänien, über den Osten und den Westen, über Gott und die Welt, über zwei Mönche und vier Rumänen.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-20",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/das-land-in-dem-ich-geboren-bin-2/2027-01-20/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/07/Das-Land-in-dem-ich-geboren-bin_%C2%A9Hansi-Breier.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "guten-abend-du-schoene-0de053ce",
+      "title": "Guten Abend, du Schöne",
+      "description": "D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 erschien Maxie Wanders »Guten Morgen, du Schöne« und wurde zu einem der berühmtesten Bücher der DDR.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-20",
+      "startTime": "18:30",
+      "endTime": "20:30",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027-01-20/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Guten-Abend_copyright.Salzgeber.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "arm-queer-in-literatur-literaturbetrieb-eae012c8",
+      "title": "Arm \u0026 queer in Literatur \u0026 Literaturbetrieb. Lesung \u0026 Gespräch mit Sonja M. Schultz, Jasper Nicolaisen, Myriam Sauer \u0026 Stephanie Kuhnen",
+      "description": "Mehr als 2,1 Millionen queere Menschen in Deutschland sind armutsgefährdet. Armut zeigt sich dabei auch dort, wo Räume, gesellschaftliche Teilhabe und Sichtbarkeit fehlen.",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-01-20",
+      "startTime": "19:30",
+      "endTime": "21:30",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 1
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/arm-queer-in-literatur-literaturbetrieb-lesung-gespraech-mit-sonja-m-schultz-jasper-nicolaisen-myriam-sauer-stephanie-kuhnen/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Armut-Literatur.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "ink-1bd88251",
+      "title": "Ink",
+      "description": "UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU | London im November 1969: Als der Journalist und Außenseiter Larry Lamb (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens Rupert Murdoch (Guy Pearce) trifft",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-20",
+      "startTime": "21:00",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-20/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Ink_copyright.studiocanal.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -11856,7 +11870,9 @@
       },
       "price": {
         "free": false,
-        "amount": 27
+        "amount": null,
+        "advance": 27,
+        "door": 30
       },
       "organizer": "PETER EDEL",
       "url": "https://www.peteredel.de/events/woher-wohin-veronika-fischer-persoenlich-00006/",
@@ -13183,7 +13199,9 @@
       },
       "price": {
         "free": false,
-        "amount": 11.34
+        "amount": null,
+        "advance": 11.34,
+        "door": 15
       },
       "organizer": "PETER EDEL",
       "url": "https://www.peteredel.de/events/tanztee-im-peter-edel-00013/",
@@ -13644,7 +13662,9 @@
       },
       "price": {
         "free": false,
-        "amount": 19.62
+        "amount": null,
+        "advance": 19.62,
+        "door": 23
       },
       "organizer": "PETER EDEL",
       "url": "https://www.peteredel.de/events/yannicks-salon-104725/",
@@ -14593,6 +14613,65 @@
       "cancelled": false
     },
     {
+      "id": "kinderbauernhof-knirpsenfarm-geoeffnet-c41caa44",
+      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
+      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
+      "category": "Natur",
+      "categories": [
+        "Natur"
+      ],
+      "date": "2027-02-19",
+      "startTime": "09:00",
+      "endTime": "16:30",
+      "location": {
+        "name": "Kinderbauernhof Knirpsenfarm",
+        "address": "Malchower Chaussee 2, 13051 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Malchower Grashüpfer e.V.",
+      "url": "https://knirpsenfarm-berlin.de/",
+      "source": "inbox",
+      "sources": [
+        "inbox"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "wochenmarkt-antonplatz-3b38dd99",
+      "title": "Wochenmarkt Antonplatz",
+      "description": "Wochenmarkt auf dem Antonplatz, dienstags und freitags. An Feiertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter bestätigt).",
+      "category": "Markt",
+      "categories": [
+        "Markt"
+      ],
+      "date": "2027-02-19",
+      "startTime": "09:00",
+      "endTime": "18:00",
+      "location": {
+        "name": "Wochenmarkt Antonplatz",
+        "address": "Antonplatz, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "url": "https://www.openstreetmap.org/node/12356318726",
+      "source": "inbox",
+      "sources": [
+        "inbox"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kinogold-berlin-ecke-schoenhauser-8832fd38",
       "title": "Kinogold: Berlin, Ecke Schönhauser",
       "description": "",
@@ -14701,7 +14780,8 @@
       },
       "price": {
         "free": false,
-        "amount": 27
+        "amount": null,
+        "advance": 27
       },
       "organizer": "PETER EDEL",
       "url": "https://www.peteredel.de/events/fil-00007/",
@@ -14855,7 +14935,9 @@
       },
       "price": {
         "free": false,
-        "amount": 15
+        "amount": null,
+        "advance": 15,
+        "door": 18
       },
       "organizer": "Bildungs- und Kulturzentrum Peter Edel",
       "url": "https://www.peteredel.de/events/neu-zeit-104127/",
@@ -14886,7 +14968,9 @@
       },
       "price": {
         "free": false,
-        "amount": 10
+        "amount": null,
+        "advance": 10,
+        "door": 10
       },
       "organizer": "PETER EDEL",
       "url": "https://www.peteredel.de/events/sonntagsschoen-00017/",
@@ -14917,7 +15001,8 @@
       },
       "price": {
         "free": false,
-        "amount": 23.67
+        "amount": null,
+        "advance": 23.67
       },
       "organizer": "PETER EDEL",
       "url": "https://www.peteredel.de/events/gays-and-friends-00016/",
@@ -14978,7 +15063,8 @@
       },
       "price": {
         "free": false,
-        "amount": 33.7
+        "amount": null,
+        "advance": 33.7
       },
       "organizer": "Concert Concept",
       "url": "https://www.peteredel.de/events/erika-vikman-101942/",
@@ -15009,7 +15095,9 @@
       },
       "price": {
         "free": false,
-        "amount": 13.99
+        "amount": null,
+        "advance": 13.99,
+        "door": 15
       },
       "organizer": "Hops \u0026 Hopsi Kinderprogramm",
       "url": "https://www.peteredel.de/events/hops-and-hopsi-00010/",
@@ -15040,7 +15128,8 @@
       },
       "price": {
         "free": false,
-        "amount": 32.9
+        "amount": null,
+        "advance": 32.9
       },
       "organizer": "Concert Concept",
       "url": "https://www.peteredel.de/events/secret-screening-mit-beau-miles-00018/",
@@ -15226,7 +15315,8 @@
       },
       "price": {
         "free": false,
-        "amount": 23.67
+        "amount": null,
+        "advance": 23.67
       },
       "organizer": "PETER EDEL",
       "url": "https://www.peteredel.de/events/buchgespraeche-00014/",
@@ -15350,7 +15440,9 @@
       },
       "price": {
         "free": false,
-        "amount": 39
+        "amount": null,
+        "advance": 39,
+        "door": 43
       },
       "organizer": "Bildungs- und Kulturzentrum Peter Edel",
       "url": "https://www.peteredel.de/events/sinatra-and-the-swingin-ladies-101106/",
@@ -15381,7 +15473,8 @@
       },
       "price": {
         "free": false,
-        "amount": 27
+        "amount": null,
+        "advance": 27
       },
       "organizer": "LOFT Concerts",
       "url": "https://www.peteredel.de/events/flower-face-00004/",
