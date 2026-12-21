@@ -6,9 +6,9 @@
   "daysAhead": 60,
   "organizer": "Stadtbibliothek Pankow",
   "locationDefault": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin",
-  "categoryMap": {
-    "": "Kultur"
-  },
+  "categoryRules": [
+    { "field": "category", "regex": "^$", "category": "Kultur" }
+  ],
   "status": {
     "lastAttempt": "2026-12-21T03:45:22Z",
     "lastSuccess": "2026-12-21T03:45:22Z"
