@@ -2,15 +2,14 @@
 # weekly pull requests. Built into GitHub: no token, no third-party app.
 version: 2
 updates:
-  # The openLitfass image (.github/openlitfass/Dockerfile): version tag and
-  # digest. Proposed 7 days after the release (cooldown, as for the
-  # actions); for a security release, update the FROM line by hand.
+  # The openLitfass image (.github/openlitfass/Dockerfile): digest of the edge
+  # tag, proposed weekly when the tag moved. No cooldown: it is our own
+  # image and edge is meant to stay current. For an urgent fix, update the
+  # FROM line by hand.
   - package-ecosystem: docker
     directory: /.github/openlitfass
     schedule:
       interval: weekly
-    cooldown:
-      default-days: 7
     commit-message:
       prefix: chore
       include: scope
