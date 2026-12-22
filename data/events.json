@@ -1,670 +1,7 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-21T14:05:00.419579839Z",
+  "generatedAt": "2026-12-22T00:15:31.81698403Z",
   "events": [
-    {
-      "id": "babysprechstunde-a76eced2",
-      "title": "Babysprechstunde",
-      "description": "Für Familien mit Babys und Kleinkindern bis 1,5 Jahre\n\nMit Anmeldung\n\nEuer Baby schreit sehr viel oder schläft sehr wenig?\n\n\u003c!...",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-21",
-      "startTime": "08:00",
-      "endTime": "14:00",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/babysprechstunde/?wcs_timestamp=1797840015",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": true
-    },
-    {
-      "id": "kinderbauernhof-knirpsenfarm-geoeffnet-88efd5ad",
-      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
-      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
-      "category": "Natur",
-      "categories": [
-        "Natur"
-      ],
-      "date": "2026-12-21",
-      "startTime": "09:00",
-      "endTime": "16:30",
-      "location": {
-        "name": "Kinderbauernhof Knirpsenfarm",
-        "address": "Malchower Chaussee 2, 13051 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Malchower Grashüpfer e.V.",
-      "url": "https://knirpsenfarm-berlin.de/",
-      "source": "inbox",
-      "sources": [
-        "inbox"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "offene-beratung-e78a7843",
-      "title": "Offene Beratung",
-      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-21",
-      "startTime": "09:30",
-      "endTime": "10:30",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/offene-beratung-2/?wcs_timestamp=1797845400",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": true
-    },
-    {
-      "id": "indoorspielplatz-0-bis-3-jaehrige-88c342e2",
-      "title": "Indoorspielplatz (0- bis 3-Jährige)",
-      "description": "Kinder wollen sich bewegen, toben und unter Kindern sein – auch bei schlechtem Wetter oder mal in einem kleinen, geschützten Raum. Unser Indoorspielplatz bietet den Kleinsten die Möglichkeit, sich in geschützter Umgebung auszutoben, zu spielen und neue Freund*innen kennenzulernen. Kommt vorbei und genießt gemeinsam mit euren Kindern eine fröhliche Spielzeit drinnen, warm und wetterunabhängig. Kinderwägen können parkseitig am hinteren Eingang abgestellt und abgeschlossen werden.\nMontag, 10 – 13 Uhr im Bewegungsraum (UG)\nAnmeldung: nicht erforderlich\nKosten: 2 € pro Treffen als Spende erwünscht",
-      "category": "Spielen",
-      "categories": [
-        "Spielen"
-      ],
-      "date": "2026-12-21",
-      "startTime": "10:00",
-      "endTime": "13:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 2
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/winterspielplatz-pexels-goumbik.jpg",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "unser-dorf-435ac081",
-      "title": "Unser Dorf",
-      "description": "Austauschgruppe für Eltern und Bezugspersonen von Babys, die viel Begleitung brauchen\n\nOhne Anmeldung\n\nDein Baby weint viel, schläft schlecht oder lässt sich schwer …",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-21",
-      "startTime": "10:30",
-      "endTime": "11:30",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/regulations-gruppe/?wcs_timestamp=1797849000",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": true
-    },
-    {
-      "id": "kalimba-rambazimba-3b592765",
-      "title": "KALIMBA RAMBAZIMBA!",
-      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-21",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-21/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "mittagstisch-fuer-alle-3c3a7002",
-      "title": "Mittagstisch für alle",
-      "description": "Kommen Sie vorbei und genießen Sie eine warme Suppe. Wir laden alle Nachbar*innen zum Mittagstisch ein.\nMontag von 12 - 13.30 Uhr im Saal (OG)\nKostenbeitrag: 1 €, Ermäßigung möglich\nAnmeldung: nicht erforderlich",
-      "category": "Nachbarschaft",
-      "categories": [
-        "Nachbarschaft"
-      ],
-      "date": "2026-12-21",
-      "startTime": "12:00",
-      "endTime": "13:30",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 1
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/mittagstisch.jpg",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "karten-und-brettspiele-fuer-alle-ad7766ee",
-      "title": "Karten- und Brettspiele für alle",
-      "description": "Wöchentlich findet unser geselliger Spiele-Nachmittag mit Hauscafé im Stadtteilzentrum statt.\nSchauen Sie gerne einfach vorbei, ob allein oder mit anderen Spielern im Gepäck.\nWann: Montag, 13.00 – 18.00 Uhr im Saal\nKosten: 2 € (1,50 €)",
-      "category": "Spielen",
-      "categories": [
-        "Spielen"
-      ],
-      "date": "2026-12-21",
-      "startTime": "13:00",
-      "endTime": "18:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 2
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/senioren._64b0fa38971df1.75369667.png",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "baby-massage-kurs-9f58f569",
-      "title": "Baby-Massage-Kurs",
-      "description": "Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten\n\nMit Anmeldung\n\nIm Baby-Massage-Kurs lernen Bezugspersonen mit Kindern im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-21",
-      "startTime": "14:00",
-      "endTime": "15:00",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/selbstorganisierter-babytreff/?wcs_timestamp=1797861600",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": true
-    },
-    {
-      "id": "kreative-holzwerkstatt-49a87e96",
-      "title": "Kreative Holzwerkstatt",
-      "description": "Für Kinder ab 4 Jahren in Begleitung einer erwachsenen Person\n\nOhne Anmeldung\n\nKosten : Solidarische Materialkostenspende 1-5€\n\n\u003c!-- wp:paragraph ...",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-21",
-      "startTime": "15:00",
-      "endTime": "18:00",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Holzwerkstatt (Untergeschoss), Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/winterliches-werken-und-gestalten/?wcs_timestamp=1797865200",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": true
-    },
-    {
-      "id": "strick-cafe-399be558",
-      "title": "Strick-Café",
-      "description": "Für alle, die Freude am Stricken haben\n\nOhne Anmeldung\n\nHast du Freude am Stricken und suchst Gleichgesinnte? Liegt bei dir zu Hause vielleicht ein angefangenes …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-21",
-      "startTime": "15:00",
-      "endTime": "17:00",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Café, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/strickcafe/?wcs_timestamp=1797865200",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": true
-    },
-    {
-      "id": "coding-co-72d5723f",
-      "title": "Coding \u0026 Co.",
-      "description": "MINT-Workshops in der Bibliothek für Kinder - die Altersempfehlung richtet sich je nach Thema\n\n*Bitte meldet euch an*unter (030) 90295 3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow. berlin.de\n\nDie nächsten Termine:\n\n*14.12. BlueBots*\nab 6 Jahre\n*21.12. Osmo*\nab 6 Jahre\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=270247",
-      "category": "Kultur",
-      "date": "2026-12-21",
-      "startTime": "16:00",
-      "endTime": "",
-      "location": {
-        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtbibliothek Pankow",
-      "url": "https://weissens.ee/#coding-co-72d5723f",
-      "source": "wolfdietrich-schnurre-bibliothek",
-      "sources": [
-        "wolfdietrich-schnurre-bibliothek"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "kamishibai-erzaehltheater-ba9ff29f",
-      "title": "Kamishibai Erzähltheater",
-      "description": "Immer montags (außer in den Sommerferien) um 16:30 in der Kinderbibliothek am Podest\nWir haben viele spannende und lustige Geschichten für neugierige Kinder parat - abwechselnd auf Deutsch (jeden 1. und 3. Montag des Monats) und *auch mehrsprachig* (jeden 2. und 4. Montag des Monats)\n\nEine Anmeldung ist nicht nötig, kommt einfach vorbei - wir freuen uns auf euch!\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=241924",
-      "category": "Kultur",
-      "date": "2026-12-21",
-      "startTime": "16:30",
-      "endTime": "",
-      "location": {
-        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtbibliothek Pankow",
-      "url": "https://weissens.ee/#kamishibai-erzaehltheater-ba9ff29f",
-      "source": "wolfdietrich-schnurre-bibliothek",
-      "sources": [
-        "wolfdietrich-schnurre-bibliothek"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "inklusiver-musikalischer-salon-68468061",
-      "title": "Inklusiver Musikalischer Salon",
-      "description": "",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-21",
-      "startTime": "17:00",
-      "endTime": "19:00",
-      "location": {
-        "name": "Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/inklusiver-musikalischer-salon-2-2-2/2026-12-21/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2025/08/Inklusiver_Musiksalon.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-bd392c04",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-21",
-      "startTime": "17:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "kurzfilmtag-weihnachten-auf-duennem-eis-ea9fef8b",
-      "title": "Kurzfilmtag – Weihnachten auf dünnem Eis",
-      "description": "Vorreude, schönste Freude: Das Weihnachtsfilmfestival präsentiert eine besondere Auswahl an Kurzfilmen aus dem deutschsprachigen Raum, die das traditionelle Bild der winterlichen Feiertage ordentlich auf den Kopf stellen",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-21",
-      "startTime": "17:30",
-      "endTime": "19:30",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/kurzfilmtag-weihnachten-auf-duennem-eis/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Kurzfilmtag_Weihnachtsfilme_copyright.Max-Christmann.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "lieblingsmenschen-1a80b5bc",
-      "title": "Lieblingsmenschen",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-21",
-      "startTime": "17:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/lieblingsmenschen",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "defa-filmkueche-klubgespraech-76c363f5",
-      "title": "DEFA-Filmküche - Klubgespräch",
-      "description": "mit Paul-Werner Wagner",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-21",
-      "startTime": "19:00",
-      "endTime": "",
-      "location": {
-        "name": "Peter Edel",
-        "address": "Berliner Allee 125, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null,
-        "advance": 13.5,
-        "door": 15
-      },
-      "organizer": "PETER EDEL",
-      "url": "https://www.peteredel.de/events/defa-filmkueche-klubgespraech-00002/",
-      "image": "https://www.peteredel.de/assets/images/events/00002.webp",
-      "source": "peter-edel",
-      "sources": [
-        "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "kurzfilmtag-flip-001-berlin-indie-42d4518b",
-      "title": "Kurzfilmtag Flip #001: Berlin Indie Animation Serie – Unabhängige Animationen aus aller Welt",
-      "description": "Die Auftaktveranstaltung der neuen Berliner Filmreihe flip präsentiert eine facettenreiche Auswahl unabhängiger, künstlerischer und experimenteller Animationsfilme aus Ägypten, Brasilien, Bulgarien, China, Großbritannien, Österreich, der Schweiz, der Türkei und Belgien.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-21",
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/kurzfilmtag-flip-001-berlin-indie-animation-serie-unabhaengige-animationen-aus-aller-welt/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Kurzfilmtag-flip.png",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wild-horse-nine-97165e57",
-      "title": "Wild Horse Nine",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-21",
-      "startTime": "19:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wild-horse-nine",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "nur-getraeumt-108f7401",
-      "title": "Nur geträumt",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-21",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/nur-getraeumt",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "nur-getraeumt-abe4535b",
-      "title": "Nur geträumt",
-      "description": "F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toledano | DF | 1985, ein Vorort von Paris: Bei Familie Dayan herrscht der ganz normale Wahnsinn.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-21",
-      "startTime": "21:45",
-      "endTime": "23:45",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-21/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Nur-getrauumt_copyright.Weltkino-Filmverleih.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-c74652a3",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
@@ -3954,6 +3291,37 @@
       "cancelled": true
     },
     {
+      "id": "indoorspielplatz-0-bis-3-jaehrige-b67d61bd",
+      "title": "Indoorspielplatz (0- bis 3-Jährige)",
+      "description": "Kinder wollen sich bewegen, toben und unter Kindern sein – auch bei schlechtem Wetter oder mal in einem kleinen, geschützten Raum. Unser Indoorspielplatz bietet den Kleinsten die Möglichkeit, sich in geschützter Umgebung auszutoben, zu spielen und neue Freund*innen kennenzulernen. Kommt vorbei und genießt gemeinsam mit euren Kindern eine fröhliche Spielzeit drinnen, warm und wetterunabhängig. Kinderwägen können parkseitig am hinteren Eingang abgestellt und abgeschlossen werden.\nMontag, 10 – 13 Uhr im Bewegungsraum (UG)\nAnmeldung: nicht erforderlich\nKosten: 2 € pro Treffen als Spende erwünscht",
+      "category": "Spielen",
+      "categories": [
+        "Spielen"
+      ],
+      "date": "2026-12-28",
+      "startTime": "10:00",
+      "endTime": "13:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 2
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/winterspielplatz-pexels-goumbik.jpg",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kalimba-rambazimba-31a3a5c9",
       "title": "KALIMBA RAMBAZIMBA!",
       "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
@@ -4015,6 +3383,37 @@
       "cancelled": false
     },
     {
+      "id": "mittagstisch-fuer-alle-1e4923cf",
+      "title": "Mittagstisch für alle",
+      "description": "Kommen Sie vorbei und genießen Sie eine warme Suppe. Wir laden alle Nachbar*innen zum Mittagstisch ein.\nMontag von 12 - 13.30 Uhr im Saal (OG)\nKostenbeitrag: 1 €, Ermäßigung möglich\nAnmeldung: nicht erforderlich",
+      "category": "Nachbarschaft",
+      "categories": [
+        "Nachbarschaft"
+      ],
+      "date": "2026-12-28",
+      "startTime": "12:00",
+      "endTime": "13:30",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 1
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/mittagstisch.jpg",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "angry-birds-3-der-film-528c7994",
       "title": "Angry Birds 3 - Der Film",
       "description": "",
@@ -4038,6 +3437,37 @@
       "source": "kino-toni",
       "sources": [
         "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "karten-und-brettspiele-fuer-alle-807e3759",
+      "title": "Karten- und Brettspiele für alle",
+      "description": "Wöchentlich findet unser geselliger Spiele-Nachmittag mit Hauscafé im Stadtteilzentrum statt.\nSchauen Sie gerne einfach vorbei, ob allein oder mit anderen Spielern im Gepäck.\nWann: Montag, 13.00 – 18.00 Uhr im Saal\nKosten: 2 € (1,50 €)",
+      "category": "Spielen",
+      "categories": [
+        "Spielen"
+      ],
+      "date": "2026-12-28",
+      "startTime": "13:00",
+      "endTime": "18:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 2
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/senioren._64b0fa38971df1.75369667.png",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -10098,7 +9528,7 @@
     {
       "id": "coding-co-99210140",
       "title": "Coding \u0026 Co.",
-      "description": "MINT-Workshops in der Bibliothek für Kinder - die Altersempfehlung richtet sich je nach Thema\n\n*Bitte meldet euch an*unter (030) 90295 3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow. berlin.de\n\nDie nächsten Termine:\n\n*14.12. BlueBots*\nab 6 Jahre\n*21.12. Osmo*\nab 6 Jahre\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=270247",
+      "description": "MINT-Workshops in der Bibliothek für Kinder - die Altersempfehlung richtet sich je nach Thema\n\n*Bitte meldet euch an*unter (030) 90295 3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow. berlin.de\n\nDie nächsten Termine:\n\n*14.12. BlueBots*\nab 6 Jahre\n*21.12. Osmo*\nab 6 Jahre\n*11.01. Scratch*\nab 8 Jahre\n*25.01. Bluebots*\nab 6 Jahre\n*08.02. Osmo*\nab 6 Jahre*\n*22.02. Scratch*\nab 8 Jahre\n*08.03. Kein Coding - Feiertag*\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=270247",
       "category": "Kultur",
       "date": "2027-01-11",
       "startTime": "16:00",
@@ -11039,6 +10469,32 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "canasta-spielen-lernen-521dbcdb",
+      "title": "Canasta Spielen + Lernen",
+      "description": "Canasta ist ein Kartenspiel aus der Rommé-Familie (meist für 4 Personen in zwei Teams, aber auch zu zweit, dritt oder sechst spielbar), bei dem ihr Karten gleichen Werts sammelt, auslegt und so schnell wie möglich 5.000 Punkte erreicht.\n\nWir spielen und lernen gemeinsam, alle Altersgruppen sind willkommen!\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=301085",
+      "category": "Kultur",
+      "date": "2027-01-14",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "location": {
+        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtbibliothek Pankow",
+      "url": "https://weissens.ee/#canasta-spielen-lernen-521dbcdb",
+      "source": "wolfdietrich-schnurre-bibliothek",
+      "sources": [
+        "wolfdietrich-schnurre-bibliothek"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -13182,6 +12638,66 @@
       "cancelled": false
     },
     {
+      "id": "baby-cafe-0c525baa",
+      "title": "Baby-Café",
+      "description": "Für Menschen mit Babys in allen Familienkonstellationen\n\nOhne Anmeldung\n\nDas Babycafé ist ein offenes Austauschformat für frisch gewordene oder werdende Eltern. Hier …",
+      "category": "Beratung",
+      "categories": [
+        "Beratung"
+      ],
+      "date": "2027-01-21",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Café, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/baby-cafe/?wcs_timestamp=1800525600",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "singen-mit-kleinkind-0d81967c",
+      "title": "Singen mit Kleinkind",
+      "description": "Für Erwachsene mit Kleinkindern von 1-2 Jahren\n\nWir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Es gibt klingendes Spielzeug und Percussion-Instrumente. Noten und Texte sind vorhanden, bringt aber gerne eure Liedideen mit.\n\n\u003c!-- /...",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-01-21",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/singen-klingen-2-2/?wcs_timestamp=1800525630",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
       "id": "digital-zebra-ea5ee40c",
       "title": "Digital-Zebra",
       "description": "*Am 28.12. macht das Angebot Winterpause :)*\n\nProbleme mit dem Smartphone, dem Internet oder mit digitalen Formularen?\nDann kommen Sie zum Digital-Zebra!\nIch unterstütze Sie ohne Voranmeldung und kostenfrei.\n\nMeine Servicezeiten in der Wolfdietrich-Schnurre-Bibliothek:\n\n*jeden Donnerstag* von 13.00 - 16.00 Uhr\n*jeden 2. und 4. Montag* von 13.00 - 16.00 Uhr\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=294835",
@@ -13208,6 +12724,66 @@
       "cancelled": false
     },
     {
+      "id": "aus-der-tonne-f3da438e",
+      "title": "Aus der Tonne",
+      "description": "Ein Upcycling- und Kreativangebot für Kinder ab 4 Jahren und Bezugspersonen\n\nOhne Anmeldung\n\nHolt euren Müll, Rammsch und Schrott aus der Tonne! Gemeinsam machen wir …",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-01-21",
+      "startTime": "16:00",
+      "endTime": "17:30",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Kreativwerkstatt (Untergeschoss), Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/sprechstunde-familienrecht/?wcs_timestamp=1800547200",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "offene-beratung-d823d06f",
+      "title": "Offene Beratung",
+      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
+      "category": "Beratung",
+      "categories": [
+        "Beratung"
+      ],
+      "date": "2027-01-21",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/offene-beratung/?wcs_timestamp=1800547200",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
       "id": "schach-fuer-alle-719fc5d8",
       "title": "Schach für alle!",
       "description": "*Aufruf: Hast du auch Lust ab und zu die Schachgruppe zu leiten? Melde dich gern bei uns, wir suchen noch ehrenamtliche Unterstützung!*\n\nAngebot für Anfänger_innen und Fortgeschrittene *aller Altersgruppen*\n\nWir treffen uns in der Bibliothek um spannende Partien gegeneinander zu spielen und Neues zu lernen.\nDas Angebot hat einen ehrenamtlichen Leiter der gerne seine Expertise mit euch teilt. Gespielt wird in der LernLounge in der 2. Etage der Bibliothek\n\n*Anmeldung erwünscht* unter (030) 90295-3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=253702",
@@ -13227,6 +12803,159 @@
       "source": "wolfdietrich-schnurre-bibliothek",
       "sources": [
         "wolfdietrich-schnurre-bibliothek"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "roma-elastica-c3596cc7",
+      "title": "Roma Elastica",
+      "description": "F/I 2026 | 107 min | Spielfilm | R: Bertrand Mandico | OmU | Bertrand Mandico (Wild Boys) ist einer der ungewöhnlichsten Filmemacher der Gegenwart.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-21",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/roma-elastica/2027-01-21/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Roma-Elastica_copyright.Real-Fiction-Filmverleih.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "schwangerengruppe-3e7d98b0",
+      "title": "Schwangerengruppe",
+      "description": "Austausch und Impulse für alle schwangere Menschen\n\nMit Anmeldung\n\nKostenfrei\n\nDie Schwangerengruppe bietet …",
+      "category": "Beratung",
+      "categories": [
+        "Beratung"
+      ],
+      "date": "2027-01-21",
+      "startTime": "18:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/schwangerengruppe/?wcs_timestamp=1800554400",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "alfie-der-verfuehrer-laesst-schoen-b620e442",
+      "title": "Alfie – Der Verführer lässt schön grüßen",
+      "description": "UK 1966 | 114 min | Spielfilm | R: Lewis Gilbert | Ein bissiges, unwiderstehliches Meisterwerk des Swinging London – getragen von einer elektrisierenden Glanzleistung des jungen Michael Caine, der mit diesem Film zum Weltstar aufstieg.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-21",
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/alfie-der-verfuehrer-laesst-schoen-gruessen/2027-01-21/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Alfie_copyright.Park-Circus.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "lea-streisand-trifft-den-schauspieler-d053fb91",
+      "title": "Lea Streisand trifft den Schauspieler Florian Stetter",
+      "description": "Ein Gespräch über Schauspiel, Geschichten und die Kunst, in andere Leben zu schlüpfen.",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-01-21",
+      "startTime": "20:00",
+      "endTime": "22:00",
+      "location": {
+        "name": "BÜHNE Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 12
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/lea-streisand-trifft-den-schauspieler-florian-stetter/",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "ink-143d3fdf",
+      "title": "Ink",
+      "description": "UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU | London im November 1969: Als der Journalist und Außenseiter Larry Lamb (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens Rupert Murdoch (Guy Pearce) trifft",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-21",
+      "startTime": "21:15",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-21/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Ink_copyright.studiocanal.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -13659,7 +13388,7 @@
     {
       "id": "coding-co-39372e26",
       "title": "Coding \u0026 Co.",
-      "description": "MINT-Workshops in der Bibliothek für Kinder - die Altersempfehlung richtet sich je nach Thema\n\n*Bitte meldet euch an*unter (030) 90295 3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow. berlin.de\n\nDie nächsten Termine:\n\n*14.12. BlueBots*\nab 6 Jahre\n*21.12. Osmo*\nab 6 Jahre\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=270247",
+      "description": "MINT-Workshops in der Bibliothek für Kinder - die Altersempfehlung richtet sich je nach Thema\n\n*Bitte meldet euch an*unter (030) 90295 3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow. berlin.de\n\nDie nächsten Termine:\n\n*14.12. BlueBots*\nab 6 Jahre\n*21.12. Osmo*\nab 6 Jahre\n*11.01. Scratch*\nab 8 Jahre\n*25.01. Bluebots*\nab 6 Jahre\n*08.02. Osmo*\nab 6 Jahre*\n*22.02. Scratch*\nab 8 Jahre\n*08.03. Kein Coding - Feiertag*\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=270247",
       "category": "Kultur",
       "date": "2027-01-25",
       "startTime": "16:00",
@@ -15083,7 +14812,7 @@
     {
       "id": "coding-co-1f76e9d2",
       "title": "Coding \u0026 Co.",
-      "description": "MINT-Workshops in der Bibliothek für Kinder - die Altersempfehlung richtet sich je nach Thema\n\n*Bitte meldet euch an*unter (030) 90295 3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow. berlin.de\n\nDie nächsten Termine:\n\n*14.12. BlueBots*\nab 6 Jahre\n*21.12. Osmo*\nab 6 Jahre\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=270247",
+      "description": "MINT-Workshops in der Bibliothek für Kinder - die Altersempfehlung richtet sich je nach Thema\n\n*Bitte meldet euch an*unter (030) 90295 3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow. berlin.de\n\nDie nächsten Termine:\n\n*14.12. BlueBots*\nab 6 Jahre\n*21.12. Osmo*\nab 6 Jahre\n*11.01. Scratch*\nab 8 Jahre\n*25.01. Bluebots*\nab 6 Jahre\n*08.02. Osmo*\nab 6 Jahre*\n*22.02. Scratch*\nab 8 Jahre\n*08.03. Kein Coding - Feiertag*\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=270247",
       "category": "Kultur",
       "date": "2027-02-08",
       "startTime": "16:00",
@@ -15386,6 +15115,36 @@
       "source": "stadtteilzentrum-weissensee",
       "sources": [
         "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "roland-preview-3ec5d3f7",
+      "title": "Roland - Preview",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-02-10",
+      "startTime": "19:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/roland",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -16544,6 +16303,36 @@
       "cancelled": false
     },
     {
+      "id": "kinderbauernhof-knirpsenfarm-geoeffnet-8e43368e",
+      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
+      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.",
+      "category": "Natur",
+      "categories": [
+        "Natur"
+      ],
+      "date": "2027-02-20",
+      "startTime": "09:00",
+      "endTime": "16:00",
+      "location": {
+        "name": "Kinderbauernhof Knirpsenfarm",
+        "address": "Malchower Chaussee 2, 13051 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Malchower Grashüpfer e.V.",
+      "url": "https://knirpsenfarm-berlin.de/",
+      "source": "inbox",
+      "sources": [
+        "inbox"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
       "id": "fil-cccf8af1",
       "title": "FIL",
       "description": "Lieder of the world",
@@ -17074,7 +16863,7 @@
       },
       "organizer": "Theater im Delphi",
       "url": "https://theater-im-delphi.de/programm/index.php?prod=582",
-      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/BurningBerlin_Flyer_OnePager_Seite_1.jpg",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/Burning_Berlin_Presskit_1.jpg",
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
@@ -17105,7 +16894,7 @@
       },
       "organizer": "Theater im Delphi",
       "url": "https://theater-im-delphi.de/programm/index.php?prod=582",
-      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/BurningBerlin_Flyer_OnePager_Seite_1.jpg",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/Burning_Berlin_Presskit_1.jpg",
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
@@ -17136,7 +16925,7 @@
       },
       "organizer": "Theater im Delphi",
       "url": "https://theater-im-delphi.de/programm/index.php?prod=582",
-      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/BurningBerlin_Flyer_OnePager_Seite_1.jpg",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/Burning_Berlin_Presskit_1.jpg",
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
@@ -17167,7 +16956,7 @@
       },
       "organizer": "Theater im Delphi",
       "url": "https://theater-im-delphi.de/programm/index.php?prod=582",
-      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/BurningBerlin_Flyer_OnePager_Seite_1.jpg",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/Burning_Berlin_Presskit_1.jpg",
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
@@ -17230,7 +17019,7 @@
       },
       "organizer": "Theater im Delphi",
       "url": "https://theater-im-delphi.de/programm/index.php?prod=582",
-      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/BurningBerlin_Flyer_OnePager_Seite_1.jpg",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/Burning_Berlin_Presskit_1.jpg",
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"

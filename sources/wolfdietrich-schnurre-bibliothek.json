@@ -14,8 +14,7 @@
     }
   ],
   "status": {
-    "lastAttempt": "2026-12-21T14:04:58Z",
-    "lastSuccess": "2026-12-21T10:09:27Z",
-    "lastError": "fetch https://www.berlin.de/land/kalender/index.php?ics&v_ort=40313: Get \"https://www.berlin.de/land/kalender/index.php?ics&v_ort=40313\": blocked (rate-limit): https://www.berlin.de/land/kalender/index.php?ics&v_ort=40313: www.berlin.de answered 429 Too Many Requests with Retry-After 2s, no further requests to it until 2026-12-21T14:05:00Z"
+    "lastAttempt": "2026-12-22T00:15:31Z",
+    "lastSuccess": "2026-12-22T00:15:31Z"
   }
 }
