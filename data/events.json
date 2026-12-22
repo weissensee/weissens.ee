@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-22T18:41:03.331049141Z",
+  "generatedAt": "2026-12-22T21:11:02.399959811Z",
   "events": [
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-c74652a3",
@@ -382,36 +382,6 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "nur-getraeumt-f19671a9",
-      "title": "Nur geträumt",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-22",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/nur-getraeumt",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -14469,7 +14439,7 @@
       },
       "organizer": "Theater im Delphi",
       "url": "https://theater-im-delphi.de/programm/index.php?prod=585",
-      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/Unverdeckt.jpeg",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/Unverdeckt2.jpeg",
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
