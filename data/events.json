@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-22T06:15:02.214647064Z",
+  "generatedAt": "2026-12-22T18:41:03.331049141Z",
   "events": [
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-c74652a3",
@@ -214,36 +214,6 @@
       "cancelled": false
     },
     {
-      "id": "wie-verhext-e83c21e0",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-22",
-      "startTime": "14:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "geschichten-kiste-b4704bff",
       "title": "Geschichten-Kiste",
       "description": "*Am 29.12. macht das Angebot Winterpause :)*\n\nJeden Dienstag um 15 Uhr öffnen wir unsere Geschichten-Kiste für euch!\nEinfach hinsetzen, lauschen und schöne Illustrationen anschauen.\nWir freuen uns auf euch!\n\nFür Kinder. Keine Anmeldung nötig\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=270517",
@@ -263,36 +233,6 @@
       "source": "wolfdietrich-schnurre-bibliothek",
       "sources": [
         "wolfdietrich-schnurre-bibliothek"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "nur-getraeumt-684d9e41",
-      "title": "Nur geträumt",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-22",
-      "startTime": "15:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/nur-getraeumt",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -355,66 +295,6 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-dc30474a",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-22",
-      "startTime": "17:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "lieblingsmenschen-388d28e3",
-      "title": "Lieblingsmenschen",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-22",
-      "startTime": "17:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/lieblingsmenschen",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -502,36 +382,6 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "heimsuchung-eine-jahrhundertgeschichte-cb62f2a3",
-      "title": "Heimsuchung - Eine Jahrhundertgeschichte",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-22",
-      "startTime": "19:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/heimsuchung",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -13085,7 +12935,7 @@
     {
       "id": "odeum-pro-wrestling-5395e608",
       "title": "Odeum Pro Wrestling",
-      "description": "Odeum Pro Wrestling und WrestlingSports begrüßen das Neue Jahr mit ihrer 15. Show OPW Kick in the Doors !",
+      "description": "Odeum Pro Wrestling und WrestlingSports begrüßen das Neue Jahr mit ihrer 15. Show OPW Kick in the Doors! Auf der Card: Kadir Akela vs. Roux, Romero (c) vs. Adam Krueger u.v.m.",
       "category": "Theater",
       "categories": [
         "Theater"
@@ -13936,7 +13786,7 @@
     {
       "id": "ballet-of-lights-dornroeschen-baeb4a32",
       "title": "Ballet of Lights: Dornröschen",
-      "description": "„Dornröschen“ als atemberaubende Tanz- und Lichtshow, bei der klassisches Ballett und moderne Technologie verschmelzen. Lokale Tänzer:innen werden die Bühne mit glanzvollen Darbietungen und im Dunkeln funkelnden Kostümen buchstäblich zum Leuchten bringen. Das zeitlose Märchen von der verfluchten Prinzessin, die durch den Kuss ihrer wahren Liebe erwacht, entfaltet sich auf der Bühne in voller Pracht, wenn Pirouetten und der Schwerkraft trotzende Sprünge ein Kaleidoskop von Farben in den Raum werfen.",
+      "description": "„Dornröschen“ als atemberaubende Tanz- und Lichtshow, bei der klassisches Ballett und moderne Technologie verschmelzen. Lokale Tänzer:innen werden die Bühne mit glanzvollen Darbietungen und im Dunkeln funkelnden Kostümen buchstäblich zum Leuchten bringen.",
       "category": "Theater",
       "categories": [
         "Theater"
@@ -14000,7 +13850,7 @@
     {
       "id": "ballet-of-lights-dornroeschen-d5031b50",
       "title": "Ballet of Lights: Dornröschen",
-      "description": "„Dornröschen“ als atemberaubende Tanz- und Lichtshow, bei der klassisches Ballett und moderne Technologie verschmelzen. Lokale Tänzer:innen werden die Bühne mit glanzvollen Darbietungen und im Dunkeln funkelnden Kostümen buchstäblich zum Leuchten bringen. Das zeitlose Märchen von der verfluchten Prinzessin, die durch den Kuss ihrer wahren Liebe erwacht, entfaltet sich auf der Bühne in voller Pracht, wenn Pirouetten und der Schwerkraft trotzende Sprünge ein Kaleidoskop von Farben in den Raum werfen.",
+      "description": "„Dornröschen“ als atemberaubende Tanz- und Lichtshow, bei der klassisches Ballett und moderne Technologie verschmelzen. Lokale Tänzer:innen werden die Bühne mit glanzvollen Darbietungen und im Dunkeln funkelnden Kostümen buchstäblich zum Leuchten bringen.",
       "category": "Theater",
       "categories": [
         "Theater"
@@ -14599,6 +14449,37 @@
       "cancelled": false
     },
     {
+      "id": "delphis-orakel-unverdeckt-71cb86e0",
+      "title": "Delphis Orakel – UNVERDECKT",
+      "description": "Delphis Orakel bietet Raum für spontane Begegnungen, leise Gedanken und gute Gespräche mit Nachbarschaft, freier Szene und Freund:innen des Hauses. Unser künstlerischer Beitrag im Februar stellt die Frage, wie viel von uns selbst wir bereit sind aufzugeben, um eine Verbindung herzustellen? Konzept \u0026 Performance von Anita Depaoli und Dalila di Gennaro, Ambient-Drone-Klanglandschaft von ASERET.",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-02-06",
+      "startTime": "18:00",
+      "endTime": "",
+      "location": {
+        "name": "Theater im Delphi",
+        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Theater im Delphi",
+      "url": "https://theater-im-delphi.de/programm/index.php?prod=585",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/Unverdeckt.jpeg",
+      "source": "theater-im-delphi",
+      "sources": [
+        "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "hansamarkt-troedelmarkt-weissensee-8f27702b",
       "title": "HansaMarkt – Trödelmarkt Weißensee",
       "description": "Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. Für Besucher 9–16 Uhr.",
@@ -14694,7 +14575,7 @@
     {
       "id": "ballet-of-lights-dornroeschen-ee14e92c",
       "title": "Ballet of Lights: Dornröschen",
-      "description": "„Dornröschen“ als atemberaubende Tanz- und Lichtshow, bei der klassisches Ballett und moderne Technologie verschmelzen. Lokale Tänzer:innen werden die Bühne mit glanzvollen Darbietungen und im Dunkeln funkelnden Kostümen buchstäblich zum Leuchten bringen. Das zeitlose Märchen von der verfluchten Prinzessin, die durch den Kuss ihrer wahren Liebe erwacht, entfaltet sich auf der Bühne in voller Pracht, wenn Pirouetten und der Schwerkraft trotzende Sprünge ein Kaleidoskop von Farben in den Raum werfen.",
+      "description": "„Dornröschen“ als atemberaubende Tanz- und Lichtshow, bei der klassisches Ballett und moderne Technologie verschmelzen. Lokale Tänzer:innen werden die Bühne mit glanzvollen Darbietungen und im Dunkeln funkelnden Kostümen buchstäblich zum Leuchten bringen.",
       "category": "Theater",
       "categories": [
         "Theater"
@@ -14725,7 +14606,7 @@
     {
       "id": "ballet-of-lights-dornroeschen-ea6fe753",
       "title": "Ballet of Lights: Dornröschen",
-      "description": "„Dornröschen“ als atemberaubende Tanz- und Lichtshow, bei der klassisches Ballett und moderne Technologie verschmelzen. Lokale Tänzer:innen werden die Bühne mit glanzvollen Darbietungen und im Dunkeln funkelnden Kostümen buchstäblich zum Leuchten bringen. Das zeitlose Märchen von der verfluchten Prinzessin, die durch den Kuss ihrer wahren Liebe erwacht, entfaltet sich auf der Bühne in voller Pracht, wenn Pirouetten und der Schwerkraft trotzende Sprünge ein Kaleidoskop von Farben in den Raum werfen.",
+      "description": "„Dornröschen“ als atemberaubende Tanz- und Lichtshow, bei der klassisches Ballett und moderne Technologie verschmelzen. Lokale Tänzer:innen werden die Bühne mit glanzvollen Darbietungen und im Dunkeln funkelnden Kostümen buchstäblich zum Leuchten bringen.",
       "category": "Theater",
       "categories": [
         "Theater"
@@ -16736,6 +16617,200 @@
       "organizer": "Concert Concept",
       "url": "https://www.peteredel.de/events/secret-screening-mit-beau-miles-00018/",
       "image": "https://www.peteredel.de/assets/images/events/00018.jpg",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "klavierfest-berlin-weissensee-2027-375049be",
+      "title": "Klavierfest Berlin-Weißensee 2027",
+      "description": "Franz Schubert - Zwischenwelten",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-03-12",
+      "startTime": "20:00",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Klavierfest Berlin-Weißensee",
+      "url": "https://www.peteredel.de/events/klavierfest-berlin-weissensee-2027-94390/",
+      "image": "https://www.peteredel.de/assets/images/events/94390.jpg",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "von-hier-in-die-weite-54b6aa35",
+      "title": "Von hier in die Weite - Schubert in der Zeit",
+      "description": "Klavierfest Berlin-Weißensee 2027",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-03-12",
+      "startTime": "20:00",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null,
+        "advance": 23.76,
+        "door": 26
+      },
+      "organizer": "Klavierfest Berlin-Weißensee",
+      "url": "https://www.peteredel.de/events/von-hier-in-die-weite-schubert-in-der-zeit-104469/",
+      "image": "https://www.peteredel.de/assets/images/events/104469.jpg",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "familienkonzert-schubertiade-fuer-kinder-466ef649",
+      "title": "Familienkonzert - Schubertiade für Kinder",
+      "description": "Klavierfest Berlin-Weißensee 2027",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-03-13",
+      "startTime": "14:00",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null,
+        "advance": 9.27,
+        "door": 11
+      },
+      "organizer": "Klavierfest Berlin-Weißensee",
+      "url": "https://www.peteredel.de/events/familienkonzert-schubertiade-fuer-kinder-104482/",
+      "image": "https://www.peteredel.de/assets/images/events/104482.jpg",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "zwischen-wort-und-klang-abendroete-25c20e7d",
+      "title": "Zwischen Wort und Klang - Abendröte reimagined",
+      "description": "Klavierfest Berlin-Weißensee 2027",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-03-13",
+      "startTime": "20:00",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null,
+        "advance": 23.67,
+        "door": 26
+      },
+      "organizer": "Klavierfest Berlin-Weißensee",
+      "url": "https://www.peteredel.de/events/zwischen-wort-und-klang-abendroete-reimagined-104483/",
+      "image": "https://www.peteredel.de/assets/images/events/104483.jpg",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "schubert-und-beethoven-zwei-romantiker-0b1aff72",
+      "title": "Schubert und Beethoven - Zwei Romantiker?",
+      "description": "Klavierfest Berlin-Weißensee 2027",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-03-14",
+      "startTime": "11:00",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Klavierfest Berlin-Weißensee",
+      "url": "https://www.peteredel.de/events/schubert-und-beethoven-zwei-romantiker-104484/",
+      "image": "https://www.peteredel.de/assets/images/events/104484.jpg",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wo-die-geschichte-neu-beginnt-f2cdbab6",
+      "title": "Wo die Geschichte neu beginnt - Die schöne Müllerin",
+      "description": "Klavierfest Berlin-Weißensee 2027",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-03-14",
+      "startTime": "17:00",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null,
+        "advance": 23.76,
+        "door": 26
+      },
+      "organizer": "Klavierfest Berlin-Weißensee",
+      "url": "https://www.peteredel.de/events/wo-die-geschichte-neu-beginnt-die-schoene-muellerin-104489/",
+      "image": "https://www.peteredel.de/assets/images/events/104489.jpg",
       "source": "peter-edel",
       "sources": [
         "peter-edel"
