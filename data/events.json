@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-23T13:00:48.757812726Z",
+  "generatedAt": "2026-12-23T22:30:50.49815163Z",
   "events": [
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-36642c3c",
@@ -154,66 +154,6 @@
       "cancelled": true
     },
     {
-      "id": "wie-verhext-a0541fe0",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-23",
-      "startTime": "14:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "angry-birds-3-der-film-868532f8",
-      "title": "Angry Birds 3 - Der Film",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-23",
-      "startTime": "15:15",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "mandala-zeichnen-kreativitaet-und-entspa-1721239c",
       "title": "Mandala zeichnen – Kreativität und Entspannung",
       "description": "In diesem Workshop entdecken Jugendliche ab 12 Jahren und Erwachsene die faszinierende Welt des Mandalazeichnens. Schritt für Schritt werden die Grundlagen vermittelt, sodass eigene Mandalas und kreative Muster entstehen können. Dabei sind der Fantasie keine Grenzen gesetzt!\n\nDas Zeichnen bietet nicht nur Raum für Kreativität, sondern auch eine kleine Auszeit vom Alltag. Durch das konzentrierte Gestalten kannst du zur Ruhe kommen, den Moment bewusst wahrnehmen und ganz im Hier und Jetzt sein.\n\nWann: Mittwochs, 16:00–17:30 Uhr\nFür wen: Jugendliche ab 12 Jahren und Erwachsene\nKosten: 10 € pro Person und Termin\nBitte mitbringen: Bleistift, Fineliner, Lineal, Geodreieck (oder Dreieck mit Winkelmesser) und Zirkel.\nAnmeldung unter: k_bode@gmx.de\nKursleitung: Katja Bode",
@@ -332,66 +272,6 @@
       "cancelled": false
     },
     {
-      "id": "wie-verhext-a04359a8",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-23",
-      "startTime": "17:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "lieblingsmenschen-dfe65007",
-      "title": "Lieblingsmenschen",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-23",
-      "startTime": "17:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/lieblingsmenschen",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "zwischen-den-welten-2dec576a",
       "title": "Zwischen den Welten",
       "description": "D 2026 | 103 min | Spielfilm | R: Nader Saeivar | Murad lebt mit seiner Frau Leyla und dem gemeinsamen Sohn in Berlin.",
@@ -416,66 +296,6 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wild-horse-nine-0e66cdc3",
-      "title": "Wild Horse Nine",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-23",
-      "startTime": "19:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wild-horse-nine",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "nur-getraeumt-25255bf9",
-      "title": "Nur geträumt",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-23",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/nur-getraeumt",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3839,6 +3659,38 @@
       "cancelled": false
     },
     {
+      "id": "kinderphilharmonie-klassik-fuer-kleine-1-cc8544bd",
+      "title": "KINDERPHILHARMONIE - Klassik für Kleine (1-3 Jahre)",
+      "description": "Der Winterwald und die verlorene Melodie",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2026-12-30",
+      "startTime": "10:00",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null,
+        "advance": 14.5
+      },
+      "organizer": "Kinderphilharmonie Berlin",
+      "url": "https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-1-3-jahre-104791/",
+      "image": "https://www.peteredel.de/assets/images/events/104791.jpg",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "krabbelgruppe-243b0415",
       "title": "Krabbelgruppe",
       "description": "Für Familien mit Kindern zwischen 3 Monaten und 1,5 Jahren\n\nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen, Entdecken und Musizieren treffen und gemeinsam …",
@@ -3992,8 +3844,8 @@
       "cancelled": false
     },
     {
-      "id": "kinderphilharmonie-klassik-fuer-kleine-1-fd7e72d3",
-      "title": "KINDERPHILHARMONIE - Klassik für Kleine (1-3 Jahre)",
+      "id": "kinderphilharmonie-klassik-fuer-kleine-0-911263e6",
+      "title": "KINDERPHILHARMONIE - Klassik für Kleine (0-18 Monate)",
       "description": "Der Winterwald und die verlorene Melodie",
       "category": "Kultur",
       "categories": [
@@ -4012,8 +3864,8 @@
         "advance": 14.5
       },
       "organizer": "Kinderphilharmonie Berlin",
-      "url": "https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-1-3-jahre-104791/",
-      "image": "https://www.peteredel.de/assets/images/events/104791.jpg",
+      "url": "https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-0-18-monate-00019/",
+      "image": "https://www.peteredel.de/assets/images/events/104717_1.jpg",
       "source": "peter-edel",
       "sources": [
         "peter-edel"
