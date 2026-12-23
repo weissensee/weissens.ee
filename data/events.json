@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-23T04:36:44.903524691Z",
+  "generatedAt": "2026-12-23T13:00:48.757812726Z",
   "events": [
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-36642c3c",
@@ -63,66 +63,6 @@
       "cancelled": true
     },
     {
-      "id": "der-frechste-troll-der-welt-9cb03a0b",
-      "title": "Der frechste Troll der Welt",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-23",
-      "startTime": "10:15",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/der-frechste-troll-der-welt",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "angry-birds-3-der-film-64d352a5",
-      "title": "Angry Birds 3 - Der Film",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-23",
-      "startTime": "10:45",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "kalimba-rambazimba-94a5a94a",
       "title": "KALIMBA RAMBAZIMBA!",
       "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
@@ -182,66 +122,6 @@
       "registrationRequired": false,
       "familyFriendly": true,
       "cancelled": true
-    },
-    {
-      "id": "angry-birds-3-der-film-1dc00b61",
-      "title": "Angry Birds 3 - Der Film",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-23",
-      "startTime": "12:15",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "die-schule-der-magischen-tiere-fa5d83b3",
-      "title": "Die Schule der magischen Tiere 2",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-23",
-      "startTime": "13:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/die-schule-der-magischen-tiere-2",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
     },
     {
       "id": "telefon-beratung-e4329b4e",
@@ -13674,7 +13554,7 @@
     },
     {
       "id": "sonntagsschoen-15f7d770",
-      "title": "SONNTAGSSCHÖN",
+      "title": "Sonntagsschön",
       "description": "Indie \u0026 Wave Tanzcafé - mit DJ Clärchen",
       "category": "Kultur",
       "categories": [
@@ -16310,6 +16190,38 @@
       "organizer": "Bildungs- und Kulturzentrum Peter Edel",
       "url": "https://www.peteredel.de/events/neu-zeit-104127/",
       "image": "https://www.peteredel.de/assets/images/events/104127.jpg",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "switch-1efd6957",
+      "title": "SWITCH!",
+      "description": "silent disco",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-02-26",
+      "startTime": "21:00",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null,
+        "advance": 15
+      },
+      "organizer": "PETER EDEL",
+      "url": "https://www.peteredel.de/events/switch-104238/",
+      "image": "https://www.peteredel.de/assets/images/events/104238.jpg",
       "source": "peter-edel",
       "sources": [
         "peter-edel"
