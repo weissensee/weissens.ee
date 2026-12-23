@@ -24,6 +24,7 @@ on:
       - 'instance.json'
       - 'categories.json'
       - 'holidays.json'
+      - 'places.json'
       - 'sources/**'
       - 'inbox/**'
       - 'site/**'
