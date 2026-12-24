@@ -20,7 +20,8 @@
   },
   "familyFriendly": true,
   "status": {
-    "lastAttempt": "2026-12-24T04:42:15Z",
-    "lastSuccess": "2026-12-24T04:42:15Z"
+    "lastAttempt": "2026-12-24T13:09:12Z",
+    "lastSuccess": "2026-12-24T04:42:15Z",
+    "lastError": "fetch https://www.familienzentrum-weissensee.de/wp-admin/admin-ajax.php?action=wcs_get_events_json&content%5Bwcs_type%5D%5B%5D=27&content%5Bwcs_type%5D%5B%5D=28&content%5Bwcs_type%5D%5B%5D=29&content%5Bwcs_type%5D%5B%5D=30&end=2027-01-23&start=2026-12-24: unexpected status 500 Internal Server Error"
   }
 }

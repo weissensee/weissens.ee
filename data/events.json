@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-24T04:42:17.598118807Z",
+  "generatedAt": "2026-12-24T13:09:16.109749014Z",
   "events": [
     {
       "id": "kinderbauernhof-knirpsenfarm-geoeffnet-be4dcaaa",
@@ -91,66 +91,6 @@
       "registrationRequired": false,
       "familyFriendly": true,
       "cancelled": true
-    },
-    {
-      "id": "der-frechste-troll-der-welt-76bf02d5",
-      "title": "Der frechste Troll der Welt",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-24",
-      "startTime": "12:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/der-frechste-troll-der-welt",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "angry-birds-3-der-film-21c0446b",
-      "title": "Angry Birds 3 - Der Film",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-24",
-      "startTime": "13:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
     },
     {
       "id": "heiligabend-im-fair-cafe-weissensee-cf2e7314",
@@ -11061,6 +11001,37 @@
       "cancelled": false
     },
     {
+      "id": "psyciousness-553b6555",
+      "title": "Psyciousness",
+      "description": "Psyciousness untersucht die Beziehung zwischen Erinnerung, Bewusstsein, Individuum und Kollektiv, Identität und Transzendenz.\nMeditation oder sich wiederholende körperliche Aktivitäten, Hobbys, kreative Praktiken oder Beziehungen zu bestimmten Gegenständen – jede:r entwickelt Methoden, um sich mit Erfahrungen auseinanderzusetzen, sie zu verarbeiten oder zu überwinden.",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-01-19",
+      "startTime": "17:30",
+      "endTime": "",
+      "location": {
+        "name": "Theater im Delphi",
+        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Theater im Delphi",
+      "url": "https://theater-im-delphi.de/programm/index.php?prod=584",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/Psyciousness_HyesooChung_7.jpg",
+      "source": "theater-im-delphi",
+      "sources": [
+        "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "hatha-yoga-ebb679da",
       "title": "Hatha Yoga",
       "description": "Mit Anmeldung\n\nSchön, dass du da bist und Lust hast Yoga zu praktizieren. Meine Stunden legen den Fokus auf Ausrichtung, Körperbewusstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarbeit), Meditation und Mantras, um die Reise …",
@@ -11141,6 +11112,37 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "psyciousness-c46bbf72",
+      "title": "Psyciousness",
+      "description": "Psyciousness untersucht die Beziehung zwischen Erinnerung, Bewusstsein, Individuum und Kollektiv, Identität und Transzendenz.\nMeditation oder sich wiederholende körperliche Aktivitäten, Hobbys, kreative Praktiken oder Beziehungen zu bestimmten Gegenständen – jede:r entwickelt Methoden, um sich mit Erfahrungen auseinanderzusetzen, sie zu verarbeiten oder zu überwinden.",
+      "category": "Theater",
+      "categories": [
+        "Theater"
+      ],
+      "date": "2027-01-19",
+      "startTime": "20:30",
+      "endTime": "",
+      "location": {
+        "name": "Theater im Delphi",
+        "address": "Gustav-Adolf-Straße 2, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Theater im Delphi",
+      "url": "https://theater-im-delphi.de/programm/index.php?prod=584",
+      "image": "https://theater-im-delphi.de/wp-content/uploads/programm/bild/Psyciousness_HyesooChung_7.jpg",
+      "source": "theater-im-delphi",
+      "sources": [
+        "theater-im-delphi"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
