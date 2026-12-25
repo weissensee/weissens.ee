@@ -1,284 +1,7 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-25T22:25:09.353856757Z",
+  "generatedAt": "2026-12-25T23:33:17.939891052Z",
   "events": [
-    {
-      "id": "knirpsenfarm-wochenende@2026-12-25",
-      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
-      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.",
-      "category": "Natur",
-      "categories": [
-        "Natur"
-      ],
-      "date": "2026-12-25",
-      "startTime": "09:00",
-      "endTime": "16:00",
-      "location": {
-        "name": "Kinderbauernhof Knirpsenfarm",
-        "address": "Malchower Chaussee 2, 13051 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Malchower Grashüpfer e.V.",
-      "url": "https://knirpsenfarm-berlin.de/",
-      "source": "inbox",
-      "sources": [
-        "inbox"
-      ],
-      "aliases": [
-        "kinderbauernhof-knirpsenfarm-geoeffnet-21d279dc"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "singen-mit-baby-73c31e2a",
-      "title": "Singen mit Baby",
-      "description": "Für Erwachsene mit Babys von 0-12 Monaten\n\nWir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und Texte sind vorhanden, eure eigenen Lied-Ideen …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-25",
-      "startTime": "10:00",
-      "endTime": "10:30",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/singen-klingen-2/?wcs_timestamp=1798192830",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": true
-    },
-    {
-      "id": "singen-mit-baby-f2d9224e",
-      "title": "Singen mit Baby",
-      "description": "Für Erwachsene mit Babys von 0-12 Monaten\n\nWir treffen uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung. Für die Kleinen gibt es klingendes Spielzeug auf der Krabbelmatte. Noten und Texte sind vorhanden, eure eigenen Lied-Ideen …",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-25",
-      "startTime": "10:45",
-      "endTime": "11:15",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/singen-klingen-2-3/?wcs_timestamp=1798195530",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": true
-    },
-    {
-      "id": "kita-sprechstunde-67cce3d9",
-      "title": "Kita-Sprechstunde",
-      "description": "Für alle Menschen mit Fragen und Sorgen rund um Kita, Eingewöhnung und Einschulung\n\nMit Anmeldung\n\nIhr habt Sorgen oder Unsicherheiten rund um das Thema …",
-      "category": "Beratung",
-      "categories": [
-        "Beratung"
-      ],
-      "date": "2026-12-25",
-      "startTime": "11:00",
-      "endTime": "16:00",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/kita-sprechstunde/?wcs_timestamp=1798196400",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": true
-    },
-    {
-      "id": "das-land-in-dem-ich-4f415fa5",
-      "title": "Das Land, in dem ich geboren bin",
-      "description": "D 2001 | 77 min | Dokumentarfilm | R: Marc Becker | Hansi Breier | OmU | Ein Film über Rumänien, über den Osten und den Westen, über Gott und die Welt, über zwei Mönche und vier Rumänen.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-25",
-      "startTime": "15:00",
-      "endTime": "17:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/das-land-in-dem-ich-geboren-bin-2/2026-12-25/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/07/Das-Land-in-dem-ich-geboren-bin_%C2%A9Hansi-Breier.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "kreative-holzwerkstatt-2458b196",
-      "title": "Kreative Holzwerkstatt",
-      "description": "für Kinder (ab 4 Jahren) mit Eltern\n\nOb Sägen, Feilen, Hämmern oder Schleifen…in der kreativen Holzwerkstatt können Familien das Material Holz entdecken, Formen finden und gestalten.\n\nUnter pädagogischer Anleitung könnt ihr kleine oder auch größere Objekte bauen. Als Familie könnt ihr entweder gemeinsam werkeln, oder Bezugspersonen begleiten und unterstützen ihre Kinder bei der Umsetzung ihrer Ideen. Im Vordergrund steht die Freude am Ausprobieren.\n\nAuch andere Materialen wie zum Beispiel Stoff und Farbe dürfen ergänzend zum Einsatz kommen.\n\nDabei entstehen überraschende Werke wie Roboter, Raketen, Lolis oder Fantasiewesen.",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-25",
-      "startTime": "15:00",
-      "endTime": "17:00",
-      "location": {
-        "name": "Familienzentrum Weißensee",
-        "address": "Familienzentrum Weißensee, Holzwerkstatt (Untergeschoss), Mahlerstraße 4, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Familienzentrum Weißensee",
-      "url": "https://www.familienzentrum-weissensee.de/class/offene-holzwerkstatt/?wcs_timestamp=1798210800",
-      "source": "familienzentrum-weissensee",
-      "sources": [
-        "familienzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "nur-getraeumt-51f38fae",
-      "title": "Nur geträumt",
-      "description": "F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toledano | DF | 1985, ein Vorort von Paris: Bei Familie Dayan herrscht der ganz normale Wahnsinn.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-25",
-      "startTime": "16:30",
-      "endTime": "18:30",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-25/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Nur-getrauumt_copyright.Weltkino-Filmverleih.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "folies-die-lust-mit-der-725a0f16",
-      "title": "Folies – Die Lust mit der Liebe",
-      "description": "KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Boulianne | OmU | 16 Jahre, zwei Kinder, ein perfektes Team. Und im Bett? Ist die Luft raus.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-25",
-      "startTime": "18:45",
-      "endTime": "21:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-liebe/2026-12-25/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Follies_copyright.Filmperlen.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "we-are-all-strangers-9833cace",
-      "title": "We Are All Strangers",
-      "description": "SG 2026 | 157 min | Spielfilm | R: Anthony Chen | OmU | Im heutigen Singapur lebt der 21-jährige Junyang in jugendlicher Leichtigkeit, während sein Vater darum kämpft ihr bescheidenes Leben zusammenzuhalten.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-25",
-      "startTime": "20:45",
-      "endTime": "23:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/we-are-all-strangers/2026-12-25/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/We-Are-All-Strangers_copyright.Rapid-Eye-Movies.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
     {
       "id": "knirpsenfarm-wochenende@2026-12-26",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
@@ -12231,6 +11954,36 @@
       "cancelled": false
     },
     {
+      "id": "babysprechstunde-79b35c39",
+      "title": "Babysprechstunde",
+      "description": "Für Familien mit Babys und Kleinkindern bis 1,5 Jahre\n\nMit Anmeldung\n\nEuer Baby schreit sehr viel oder schläft sehr wenig?\n\n\u003c!...",
+      "category": "Beratung",
+      "categories": [
+        "Beratung"
+      ],
+      "date": "2027-01-25",
+      "startTime": "08:00",
+      "endTime": "14:00",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/babysprechstunde/?wcs_timestamp=1800864015",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
       "id": "knirpsenfarm-werktags-winter@2027-01-25",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
       "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
@@ -12264,6 +12017,36 @@
       "cancelled": false
     },
     {
+      "id": "offene-beratung-7a96743a",
+      "title": "Offene Beratung",
+      "description": "Für alle, die vor Herausforderungen stehen und sich Unterstützung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage, ein Problem oder ein Anliegen, …",
+      "category": "Beratung",
+      "categories": [
+        "Beratung"
+      ],
+      "date": "2027-01-25",
+      "startTime": "09:30",
+      "endTime": "10:30",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/offene-beratung-2/?wcs_timestamp=1800869400",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
       "id": "digital-zebra-cd01b505",
       "title": "Digital-Zebra",
       "description": "*Am 28.12. macht das Angebot Winterpause :)*\n\nProbleme mit dem Smartphone, dem Internet oder mit digitalen Formularen?\nDann kommen Sie zum Digital-Zebra!\nIch unterstütze Sie ohne Voranmeldung und kostenfrei.\n\nMeine Servicezeiten in der Wolfdietrich-Schnurre-Bibliothek:\n\n*jeden Donnerstag* von 13.00 - 16.00 Uhr\n*jeden 2. und 4. Montag* von 13.00 - 16.00 Uhr\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=294835",
@@ -12287,6 +12070,96 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "baby-massage-kurs-c9d8f187",
+      "title": "Baby-Massage-Kurs",
+      "description": "Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten\n\nMit Anmeldung\n\nIm Baby-Massage-Kurs lernen Bezugspersonen mit Kindern im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …",
+      "category": "Beratung",
+      "categories": [
+        "Beratung"
+      ],
+      "date": "2027-01-25",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Bewegungsraum, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/selbstorganisierter-babytreff/?wcs_timestamp=1800885600",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "kreative-holzwerkstatt-a26bfcd1",
+      "title": "Kreative Holzwerkstatt",
+      "description": "Für Kinder ab 4 Jahren in Begleitung einer erwachsenen Person\n\nOhne Anmeldung\n\nKosten : Solidarische Materialkostenspende 1-5€\n\n\u003c!-- wp:paragraph ...",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-01-25",
+      "startTime": "15:00",
+      "endTime": "18:00",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Holzwerkstatt (Untergeschoss), Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/winterliches-werken-und-gestalten/?wcs_timestamp=1800889200",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "strick-cafe-a965bb77",
+      "title": "Strick-Café",
+      "description": "Für alle, die Freude am Stricken haben\n\nOhne Anmeldung\n\nHast du Freude am Stricken und suchst Gleichgesinnte? Liegt bei dir zu Hause vielleicht ein angefangenes …",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-01-25",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "location": {
+        "name": "Familienzentrum Weißensee",
+        "address": "Familienzentrum Weißensee, Café, Mahlerstraße 4, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Familienzentrum Weißensee",
+      "url": "https://www.familienzentrum-weissensee.de/class/strickcafe/?wcs_timestamp=1800889200",
+      "source": "familienzentrum-weissensee",
+      "sources": [
+        "familienzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
       "cancelled": false
     },
     {
@@ -12335,6 +12208,99 @@
       "source": "wolfdietrich-schnurre-bibliothek",
       "sources": [
         "wolfdietrich-schnurre-bibliothek"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "guten-abend-du-schoene-de48e7d8",
+      "title": "Guten Abend, du Schöne",
+      "description": "D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 erschien Maxie Wanders »Guten Morgen, du Schöne« und wurde zu einem der berühmtesten Bücher der DDR.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-25",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027-01-25/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Guten-Abend_copyright.Salzgeber.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "punk-s-not-dead-031c55d0",
+      "title": "Punk´s Not Dead",
+      "description": "Originaltitel: Pankot ne e mrtov | MK 2011 | 104 min | Spiefilm | R: Vladimir Blaževski | OmU | Der Punk Mirsa versucht sich in Skopje (Mazedonien) durch den Alltag zu kämpfen.",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-25",
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/punks-not-dead/2027-01-25/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Punks-Not-Dead_copyright.Vladimir-Blazevski.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "ink-a7c4ba15",
+      "title": "Ink",
+      "description": "UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU | London im November 1969: Als der Journalist und Außenseiter Larry Lamb (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens Rupert Murdoch (Guy Pearce) trifft",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-25",
+      "startTime": "21:00",
+      "endTime": "23:00",
+      "location": {
+        "name": "KINO Brotfabrik",
+        "address": "Caligariplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Brotfabrik Berlin",
+      "url": "https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-25/",
+      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Ink_copyright.studiocanal.jpg",
+      "source": "brotfabrik",
+      "sources": [
+        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -15778,6 +15744,67 @@
       "source": "wolfdietrich-schnurre-bibliothek",
       "sources": [
         "wolfdietrich-schnurre-bibliothek"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "knirpsenfarm-werktags-winter@2027-02-24",
+      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
+      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
+      "category": "Natur",
+      "categories": [
+        "Natur"
+      ],
+      "date": "2027-02-24",
+      "startTime": "09:00",
+      "endTime": "16:30",
+      "location": {
+        "name": "Kinderbauernhof Knirpsenfarm",
+        "address": "Malchower Chaussee 2, 13051 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Malchower Grashüpfer e.V.",
+      "url": "https://knirpsenfarm-berlin.de/",
+      "source": "inbox",
+      "sources": [
+        "inbox"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
+      "id": "operndolmu-oper-im-koffer-raum-6160de0c",
+      "title": "Operndolmuş – Oper im Koffer(raum)",
+      "description": "Hadi Bakalım! Auf geht’s nach Weißensee\n\nWann immer es der Probenplan erlaubt, macht sich ein Kleinbus, vollgepackt mit Musiker* innen und Sänger* innen der Komischen Oper Berlin, auf den Weg in die Berliner Kieze: der Operndolmuş – Oper im Koffer(raum). Dolmuş heißt auf Türkisch Sammeltaxi. In Stadtteilzentren, Gemeinderäumen und Hinterhöfen bringt er eigens entwickelte Opernprogramme direkt zu den Menschen – und das kostenfrei. Die besondere Atmosphäre dieser Auftritte lässt sich „nicht kaufen – die kriegen Sie nur geschenkt“!\n\nIn „Hadi Bakalım! Auf geht’s!“ treffen Opernarien und Operettenmelodien auf türkischen Pop und anatolischen Rock. Mal klingt es nach großer Oper, mal nach einem Lied, das man am liebsten gleich mitsingen möchte. Alles live und ganz nah am Publikum.\n\nAm Mittwoch, den 24. Februar 2027, um 17 Uhr macht der Operndolmuş der Komischen Oper Berlin im Stadtteilzentrum Weißensee Halt.\n\nOb ihr zum ersten Mal Oper hört oder schon lange gerne hingeht: Wir freuen uns auf euch!\n\nWeitere Informationen: Operndolmuş | Komische Oper Berlin\n\nEintritt: frei",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-02-24",
+      "startTime": "17:00",
+      "endTime": "",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/operndolmu%C5%9F.png",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
