@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-25T18:42:01.184148656Z",
+  "generatedAt": "2026-12-25T20:13:02.423749932Z",
   "events": [
     {
       "id": "knirpsenfarm-wochenende@2026-12-25",
@@ -242,36 +242,6 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "comedie-fran-aise-86f99913",
-      "title": "Comédie Française",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-25",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/comedie-francaise",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
