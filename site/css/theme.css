@@ -40,17 +40,17 @@
   --color-ocker-700: #97742E;
 
   /* Semantisch (Text-Farbe pro Status geprüft) */
-  --color-erfolg-100: #E2EBE4;
-  --color-erfolg-500: #4B8058;
-  --color-erfolg-text-on-500: #FFFFFF;   /* Kontrast 4.64 */
+  --color-success-100: #E2EBE4;
+  --color-success-500: #4B8058;
+  --color-success-text-on-500: #FFFFFF;   /* Kontrast 4.64 */
 
-  --color-warnung-100: #F6ECDE;
-  --color-warnung-500: #C98A2E;
-  --color-warnung-text-on-500: #1E1C19;  /* Weiß fällt durch (2.93) -> dunkler Text */
+  --color-warning-100: #F6ECDE;
+  --color-warning-500: #C98A2E;
+  --color-warning-text-on-500: #1E1C19;  /* Weiß fällt durch (2.93) -> dunkler Text */
 
-  --color-fehler-100: #F5DFDD;
-  --color-fehler-500: #C1392B;
-  --color-fehler-text-on-500: #FFFFFF;   /* Kontrast 5.40 */
+  --color-danger-100: #F5DFDD;
+  --color-danger-500: #C1392B;
+  --color-danger-text-on-500: #FFFFFF;   /* Kontrast 5.40 */
 
   --color-info-100: #E0EAEE;
   --color-info-500: #3B7A94;
