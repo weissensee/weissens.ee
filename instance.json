@@ -7,5 +7,7 @@
   "timezone": "Europe/Berlin",
   "language": "de",
   "themeColor": "#17383D",
-  "issuesUrl": "https://github.com/weissensee/weissens.ee/issues"
+  "issuesUrl": "https://github.com/weissensee/weissens.ee/issues",
+  "mapTiles": "tiles/{z}/{x}/{y}.webp",
+  "mapArea": { "south": 52.535, "west": 13.42, "north": 52.58, "east": 13.505 }
 }
