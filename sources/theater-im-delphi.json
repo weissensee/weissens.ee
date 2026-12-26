@@ -63,6 +63,22 @@
   },
   "daysAhead": 120,
   "images": true,
+  "translations": {
+    "en": {
+      "url": "https://theater-im-delphi.de/en/programm/",
+      "extract": {
+        "time": {
+          "selector": ".eventHeader p",
+          "regex": "(\\d{1,2}:\\d{2} [ap]m)"
+        }
+      },
+      "mapping": {
+        "start": {
+          "format": "2. Jan 2006 3:04 pm|2. Jan 2006"
+        }
+      }
+    }
+  },
   "status": {
     "lastAttempt": "2026-12-25T23:33:16Z",
     "lastSuccess": "2026-12-25T23:33:16Z"
