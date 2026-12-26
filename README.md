@@ -50,6 +50,16 @@ events already in the HTML of the start page) and `OL_SITEMAP_GENERATOR`
 (`sitemap.xml`, `robots.txt`). The same settings are used in the workflow
 `.github/workflows/update-events.yml`.
 
+## Map
+
+The map tiles and the index of addresses come from this repository, not from
+the servers of OpenStreetMap: the workflow
+[`.github/workflows/render-map.yml`](.github/workflows/render-map.yml) renders
+the area `mapArea` of `instance.json` into the branch `tiles`, and
+`update-events.yml` puts them into the site. Run it by hand after a change of
+the area, and now and then for newer map data
+([Maps](https://docs.openlitfass.org/?page=maps)).
+
 ## Publishing
 
 The workflow [`.github/workflows/update-events.yml`](.github/workflows/update-events.yml)
