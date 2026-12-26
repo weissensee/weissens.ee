@@ -45,8 +45,8 @@ these changes as needed. Details:
 in the core documentation.
 
 weissens.ee uses both of the core's SEO features (which are disabled by
-default): `OL_STATIC_PAGES` (static event pages under `termine/`, today's
-events already in the HTML of the start page) and `OL_SITEMAP_GENERATOR`
+default): `OL_STATIC_PAGES` (static event pages under `events/`, the first day with
+events already in the HTML of `/events/`) and `OL_SITEMAP_GENERATOR`
 (`sitemap.xml`, `robots.txt`). The same settings are used in the workflow
 `.github/workflows/update-events.yml`.
 
