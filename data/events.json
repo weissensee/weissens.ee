@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-26T04:22:51.897045801Z",
+  "generatedAt": "2026-12-26T12:20:53.947632592Z",
   "events": [
     {
       "id": "knirpsenfarm-wochenende@2026-12-26",
@@ -36,36 +36,6 @@
       "cancelled": false
     },
     {
-      "id": "angry-birds-3-der-film-07fbfd5d",
-      "title": "Angry Birds 3 - Der Film",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-26",
-      "startTime": "10:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "kalimba-rambazimba-d22b29e9",
       "title": "KALIMBA RAMBAZIMBA!",
       "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
@@ -90,66 +60,6 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-78d2a881",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-26",
-      "startTime": "11:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "angry-birds-3-der-film-ca06c3b8",
-      "title": "Angry Birds 3 - Der Film",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-26",
-      "startTime": "12:45",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -9367,37 +9277,6 @@
       "cancelled": false
     },
     {
-      "id": "sieben-kreise-der-hoelle-3c053777",
-      "title": "Sieben Kreise der Hölle",
-      "description": "D 2026, 94 min | Dokumentarfilm | R: Andrzej Klamt | Frank Amann | OmU | Sie waren Studierende, Banker oder Schauspieler. Nach dem Angriff Russlands auf die Ukraine entschieden sie sich, freiwillig in den Krieg zu ziehen.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-17",
-      "startTime": "15:00",
-      "endTime": "17:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/sieben-kreise-der-hoelle/2027-01-17/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Sieben-Kreise-der-Hoelle_Fotograf-Frank-Amann.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "hops-hopsi-44398e31",
       "title": "Hops \u0026 Hopsi",
       "description": "Hops, der Oberkellner",
@@ -9424,129 +9303,6 @@
       "source": "peter-edel",
       "sources": [
         "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "im-dunkeln-liegt-ein-lied-73a24fc5",
-      "title": "Im Dunkeln liegt ein Lied",
-      "description": "Von Jennifer Frank und Marie Bonnet | „Träumen will ich – schlafen aber nicht!“ Gute Nacht! Augen zu! Licht aus! Und dann?",
-      "category": "Theater",
-      "categories": [
-        "Theater"
-      ],
-      "date": "2027-01-17",
-      "startTime": "16:00",
-      "endTime": "18:00",
-      "location": {
-        "name": "BÜHNE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 5
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/im-dunkeln-liegt-ein-lied-2/2027-01-17/",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "guten-abend-du-schoene-b114e97f",
-      "title": "Guten Abend, du Schöne",
-      "description": "D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 erschien Maxie Wanders »Guten Morgen, du Schöne« und wurde zu einem der berühmtesten Bücher der DDR.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-17",
-      "startTime": "17:00",
-      "endTime": "19:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027-01-17/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Guten-Abend_copyright.Salzgeber.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "alfie-der-verfuehrer-laesst-schoen-f9e305c6",
-      "title": "Alfie – Der Verführer lässt schön grüßen",
-      "description": "UK 1966 | 114 min | Spielfilm | R: Lewis Gilbert | Ein bissiges, unwiderstehliches Meisterwerk des Swinging London – getragen von einer elektrisierenden Glanzleistung des jungen Michael Caine, der mit diesem Film zum Weltstar aufstieg.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-17",
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/alfie-der-verfuehrer-laesst-schoen-gruessen/2027-01-17/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Alfie_copyright.Park-Circus.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "ink-6c9a0859",
-      "title": "Ink",
-      "description": "UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU | London im November 1969: Als der Journalist und Außenseiter Larry Lamb (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens Rupert Murdoch (Guy Pearce) trifft",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-17",
-      "startTime": "21:00",
-      "endTime": "23:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-17/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Ink_copyright.studiocanal.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -9644,36 +9400,6 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "im-dunkeln-liegt-ein-lied-1202f270",
-      "title": "Im Dunkeln liegt ein Lied",
-      "description": "Von Jennifer Frank und Marie Bonnet | „Träumen will ich – schlafen aber nicht!“ Gute Nacht! Augen zu! Licht aus! Und dann?",
-      "category": "Theater",
-      "categories": [
-        "Theater"
-      ],
-      "date": "2027-01-18",
-      "startTime": "10:00",
-      "endTime": "12:00",
-      "location": {
-        "name": "BÜHNE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 5
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/im-dunkeln-liegt-ein-lied-2/2027-01-18/",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -9849,68 +9575,6 @@
       "cancelled": false
     },
     {
-      "id": "sieben-kreise-der-hoelle-c5d4eed6",
-      "title": "Sieben Kreise der Hölle",
-      "description": "D 2026, 94 min | Dokumentarfilm | R: Andrzej Klamt | Frank Amann | OmU | Sie waren Studierende, Banker oder Schauspieler. Nach dem Angriff Russlands auf die Ukraine entschieden sie sich, freiwillig in den Krieg zu ziehen.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-18",
-      "startTime": "17:00",
-      "endTime": "19:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/sieben-kreise-der-hoelle/2027-01-18/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Sieben-Kreise-der-Hoelle_Fotograf-Frank-Amann.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "guten-abend-du-schoene-71769539",
-      "title": "Guten Abend, du Schöne",
-      "description": "D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 erschien Maxie Wanders »Guten Morgen, du Schöne« und wurde zu einem der berühmtesten Bücher der DDR.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-18",
-      "startTime": "18:45",
-      "endTime": "21:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027-01-18/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Guten-Abend_copyright.Salzgeber.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "bad-meditators-club-dd2caf34",
       "title": "Bad Meditators Club",
       "description": "Ein Abend mit Michael Curse Kurth",
@@ -9937,37 +9601,6 @@
       "source": "peter-edel",
       "sources": [
         "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "ink-ca721e97",
-      "title": "Ink",
-      "description": "UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU | London im November 1969: Als der Journalist und Außenseiter Larry Lamb (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens Rupert Murdoch (Guy Pearce) trifft",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-18",
-      "startTime": "20:45",
-      "endTime": "23:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-18/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Ink_copyright.studiocanal.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -10187,37 +9820,6 @@
       "cancelled": false
     },
     {
-      "id": "guten-abend-du-schoene-0ac9d368",
-      "title": "Guten Abend, du Schöne",
-      "description": "D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 erschien Maxie Wanders »Guten Morgen, du Schöne« und wurde zu einem der berühmtesten Bücher der DDR.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-19",
-      "startTime": "17:00",
-      "endTime": "19:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027-01-19/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Guten-Abend_copyright.Salzgeber.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "psyciousness-553b6555",
       "title": "Psyciousness",
       "description": "Psyciousness untersucht die Beziehung zwischen Erinnerung, Bewusstsein, Individuum und Kollektiv, Identität und Transzendenz.\nMeditation oder sich wiederholende körperliche Aktivitäten, Hobbys, kreative Praktiken oder Beziehungen zu bestimmten Gegenständen – jede:r entwickelt Methoden, um sich mit Erfahrungen auseinanderzusetzen, sie zu verarbeiten oder zu überwinden.",
@@ -10305,37 +9907,6 @@
       "cancelled": false
     },
     {
-      "id": "zwei-hinreissend-verdorbene-schurken-90a0955f",
-      "title": "Zwei hinreißend verdorbene Schurken",
-      "description": "USA 1988 | 110 min | Spielfilm | R: Frank Oz | Côte d’Azur, teure Anzüge, elegante Villen – und mitten drin zwei völlig unterschiedliche Trickbetrüger.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-19",
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/zwei-hinreissend-verdorbene-schurken/2027-01-19/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Zwei-hinreissend-verdorbene-Schurken_copyright.Park-Circus.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "psyciousness-c46bbf72",
       "title": "Psyciousness",
       "description": "Psyciousness untersucht die Beziehung zwischen Erinnerung, Bewusstsein, Individuum und Kollektiv, Identität und Transzendenz.\nMeditation oder sich wiederholende körperliche Aktivitäten, Hobbys, kreative Praktiken oder Beziehungen zu bestimmten Gegenständen – jede:r entwickelt Methoden, um sich mit Erfahrungen auseinanderzusetzen, sie zu verarbeiten oder zu überwinden.",
@@ -10360,37 +9931,6 @@
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "ink-e739a9f2",
-      "title": "Ink",
-      "description": "UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU | London im November 1969: Als der Journalist und Außenseiter Larry Lamb (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens Rupert Murdoch (Guy Pearce) trifft",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-19",
-      "startTime": "21:00",
-      "endTime": "23:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-19/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Ink_copyright.studiocanal.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -10603,130 +10143,6 @@
       "cancelled": false
     },
     {
-      "id": "das-land-in-dem-ich-56104c88",
-      "title": "Das Land, in dem ich geboren bin",
-      "description": "D 2001 | 77 min | Dokumentarfilm | R: Marc Becker | Hansi Breier | OmU | Ein Film über Rumänien, über den Osten und den Westen, über Gott und die Welt, über zwei Mönche und vier Rumänen.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-20",
-      "startTime": "17:00",
-      "endTime": "19:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/das-land-in-dem-ich-geboren-bin-2/2027-01-20/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/07/Das-Land-in-dem-ich-geboren-bin_%C2%A9Hansi-Breier.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "guten-abend-du-schoene-0de053ce",
-      "title": "Guten Abend, du Schöne",
-      "description": "D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 erschien Maxie Wanders »Guten Morgen, du Schöne« und wurde zu einem der berühmtesten Bücher der DDR.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-20",
-      "startTime": "18:30",
-      "endTime": "20:30",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027-01-20/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Guten-Abend_copyright.Salzgeber.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "arm-queer-in-literatur-literaturbetrieb-eae012c8",
-      "title": "Arm \u0026 queer in Literatur \u0026 Literaturbetrieb. Lesung \u0026 Gespräch mit Sonja M. Schultz, Jasper Nicolaisen, Myriam Sauer \u0026 Stephanie Kuhnen",
-      "description": "Mehr als 2,1 Millionen queere Menschen in Deutschland sind armutsgefährdet. Armut zeigt sich dabei auch dort, wo Räume, gesellschaftliche Teilhabe und Sichtbarkeit fehlen.",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2027-01-20",
-      "startTime": "19:30",
-      "endTime": "21:30",
-      "location": {
-        "name": "BÜHNE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 1
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/arm-queer-in-literatur-literaturbetrieb-lesung-gespraech-mit-sonja-m-schultz-jasper-nicolaisen-myriam-sauer-stephanie-kuhnen/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Armut-Literatur.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "ink-1bd88251",
-      "title": "Ink",
-      "description": "UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU | London im November 1969: Als der Journalist und Außenseiter Larry Lamb (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens Rupert Murdoch (Guy Pearce) trifft",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-20",
-      "startTime": "21:00",
-      "endTime": "23:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-20/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Ink_copyright.studiocanal.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "knirpsenfarm-werktags-winter@2027-01-21",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
       "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
@@ -10932,37 +10348,6 @@
       "cancelled": false
     },
     {
-      "id": "roma-elastica-c3596cc7",
-      "title": "Roma Elastica",
-      "description": "F/I 2026 | 107 min | Spielfilm | R: Bertrand Mandico | OmU | Bertrand Mandico (Wild Boys) ist einer der ungewöhnlichsten Filmemacher der Gegenwart.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-21",
-      "startTime": "17:00",
-      "endTime": "19:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/roma-elastica/2027-01-21/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Roma-Elastica_copyright.Real-Fiction-Filmverleih.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "schwangerengruppe-3e7d98b0",
       "title": "Schwangerengruppe",
       "description": "Austausch und Impulse für alle schwangere Menschen\n\nMit Anmeldung\n\nKostenfrei\n\nDie Schwangerengruppe bietet …",
@@ -10990,98 +10375,6 @@
       "ticketRequired": false,
       "registrationRequired": false,
       "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "alfie-der-verfuehrer-laesst-schoen-b620e442",
-      "title": "Alfie – Der Verführer lässt schön grüßen",
-      "description": "UK 1966 | 114 min | Spielfilm | R: Lewis Gilbert | Ein bissiges, unwiderstehliches Meisterwerk des Swinging London – getragen von einer elektrisierenden Glanzleistung des jungen Michael Caine, der mit diesem Film zum Weltstar aufstieg.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-21",
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/alfie-der-verfuehrer-laesst-schoen-gruessen/2027-01-21/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Alfie_copyright.Park-Circus.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "lea-streisand-trifft-den-schauspieler-d053fb91",
-      "title": "Lea Streisand trifft den Schauspieler Florian Stetter",
-      "description": "Ein Gespräch über Schauspiel, Geschichten und die Kunst, in andere Leben zu schlüpfen.",
-      "category": "Theater",
-      "categories": [
-        "Theater"
-      ],
-      "date": "2027-01-21",
-      "startTime": "20:00",
-      "endTime": "22:00",
-      "location": {
-        "name": "BÜHNE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 12
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/lea-streisand-trifft-den-schauspieler-florian-stetter/",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "ink-143d3fdf",
-      "title": "Ink",
-      "description": "UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU | London im November 1969: Als der Journalist und Außenseiter Larry Lamb (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens Rupert Murdoch (Guy Pearce) trifft",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-21",
-      "startTime": "21:15",
-      "endTime": "23:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-21/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Ink_copyright.studiocanal.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
       "cancelled": false
     },
     {
@@ -11301,129 +10594,6 @@
       "cancelled": false
     },
     {
-      "id": "guten-abend-du-schoene-fd7c39b5",
-      "title": "Guten Abend, du Schöne",
-      "description": "D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 erschien Maxie Wanders »Guten Morgen, du Schöne« und wurde zu einem der berühmtesten Bücher der DDR.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-22",
-      "startTime": "17:00",
-      "endTime": "19:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027-01-22/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Guten-Abend_copyright.Salzgeber.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "roma-elastica-d9f2454b",
-      "title": "Roma Elastica",
-      "description": "F/I 2026 | 107 min | Spielfilm | R: Bertrand Mandico | OmU | Bertrand Mandico (Wild Boys) ist einer der ungewöhnlichsten Filmemacher der Gegenwart.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-22",
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/roma-elastica/2027-01-22/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Roma-Elastica_copyright.Real-Fiction-Filmverleih.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "zeit-der-mauser-ee4ff5e6",
-      "title": "Zeit der Mauser",
-      "description": "Eine Schauspielerin wird entführt, ihre Identität gestohlen. Die Polizei kommt nicht weiter. Eine Journalistin nimmt die Ermittlungen selbst in die Hand und gerät immer tiefer in ein gefährliches Spiel.",
-      "category": "Theater",
-      "categories": [
-        "Theater"
-      ],
-      "date": "2027-01-22",
-      "startTime": "20:00",
-      "endTime": "22:00",
-      "location": {
-        "name": "BÜHNE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 12
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/zeit-der-mauser/2027-01-22/",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "ink-a749658a",
-      "title": "Ink",
-      "description": "UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU | London im November 1969: Als der Journalist und Außenseiter Larry Lamb (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens Rupert Murdoch (Guy Pearce) trifft",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-22",
-      "startTime": "21:00",
-      "endTime": "23:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-22/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Ink_copyright.studiocanal.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "knirpsenfarm-wochenende@2027-01-23",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
       "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.",
@@ -11457,37 +10627,6 @@
       "cancelled": false
     },
     {
-      "id": "guten-abend-du-schoene-c9b667bc",
-      "title": "Guten Abend, du Schöne",
-      "description": "D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 erschien Maxie Wanders »Guten Morgen, du Schöne« und wurde zu einem der berühmtesten Bücher der DDR.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-23",
-      "startTime": "15:00",
-      "endTime": "17:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027-01-23/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Guten-Abend_copyright.Salzgeber.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "odeum-pro-wrestling-5395e608",
       "title": "Odeum Pro Wrestling",
       "description": "Odeum Pro Wrestling und WrestlingSports begrüßen das Neue Jahr mit ihrer 15. Show OPW Kick in the Doors! Auf der Card: Kadir Akela vs. Roux, Romero (c) vs. Adam Krueger u.v.m.",
@@ -11512,129 +10651,6 @@
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "roma-elastica-62bfe3c4",
-      "title": "Roma Elastica",
-      "description": "F/I 2026 | 107 min | Spielfilm | R: Bertrand Mandico | OmU | Bertrand Mandico (Wild Boys) ist einer der ungewöhnlichsten Filmemacher der Gegenwart.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-23",
-      "startTime": "17:00",
-      "endTime": "19:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/roma-elastica/2027-01-23/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Roma-Elastica_copyright.Real-Fiction-Filmverleih.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "die-noch-unbekannten-tage-a5f70f6d",
-      "title": "Die noch unbekannten Tage",
-      "description": "AT 2026 | 81 min | Dokumentarfilm | R: Jola Wieczorek | Ein Roadmovie rückwärts durch Europa: Regisseurin Jola Wieczorek begibt sich mit »Die noch unbekannten Tage« auf eine filmische Reise, um Antworten zu finden",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-23",
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/die-noch-unbekannten-tage/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Die-noch-unbekannten-Tage_copyright.Fahrenheit-Films.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "zeit-der-mauser-c9451c94",
-      "title": "Zeit der Mauser",
-      "description": "Eine Schauspielerin wird entführt, ihre Identität gestohlen. Die Polizei kommt nicht weiter. Eine Journalistin nimmt die Ermittlungen selbst in die Hand und gerät immer tiefer in ein gefährliches Spiel.",
-      "category": "Theater",
-      "categories": [
-        "Theater"
-      ],
-      "date": "2027-01-23",
-      "startTime": "20:00",
-      "endTime": "22:00",
-      "location": {
-        "name": "BÜHNE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 12
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/zeit-der-mauser/2027-01-23/",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "ink-b788be8c",
-      "title": "Ink",
-      "description": "UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU | London im November 1969: Als der Journalist und Außenseiter Larry Lamb (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens Rupert Murdoch (Guy Pearce) trifft",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-23",
-      "startTime": "21:00",
-      "endTime": "23:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-23/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Ink_copyright.studiocanal.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -11797,37 +10813,6 @@
       "cancelled": false
     },
     {
-      "id": "guten-abend-du-schoene-a9a2ceca",
-      "title": "Guten Abend, du Schöne",
-      "description": "D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 erschien Maxie Wanders »Guten Morgen, du Schöne« und wurde zu einem der berühmtesten Bücher der DDR.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-24",
-      "startTime": "17:15",
-      "endTime": "19:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027-01-24/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Guten-Abend_copyright.Salzgeber.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "ballet-of-lights-cinderella-4a54eb1b",
       "title": "Ballet of Lights: Cinderella",
       "description": "Das klassische Märchen trifft auf modernes Ballett – mit leuchtenden Kostümen, beeindruckender Lichtinszenierung und einer Show, die Magie neu definiert.",
@@ -11852,37 +10837,6 @@
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "roma-elastica-f8140d3d",
-      "title": "Roma Elastica",
-      "description": "F/I 2026 | 107 min | Spielfilm | R: Bertrand Mandico | OmU | Bertrand Mandico (Wild Boys) ist einer der ungewöhnlichsten Filmemacher der Gegenwart.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-24",
-      "startTime": "19:15",
-      "endTime": "21:15",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/roma-elastica/2027-01-24/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Roma-Elastica_copyright.Real-Fiction-Filmverleih.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -11916,37 +10870,6 @@
       "source": "peter-edel",
       "sources": [
         "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "ink-21d23802",
-      "title": "Ink",
-      "description": "UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU | London im November 1969: Als der Journalist und Außenseiter Larry Lamb (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens Rupert Murdoch (Guy Pearce) trifft",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-24",
-      "startTime": "21:15",
-      "endTime": "23:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-24/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Ink_copyright.studiocanal.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -12208,99 +11131,6 @@
       "source": "wolfdietrich-schnurre-bibliothek",
       "sources": [
         "wolfdietrich-schnurre-bibliothek"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "guten-abend-du-schoene-de48e7d8",
-      "title": "Guten Abend, du Schöne",
-      "description": "D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 erschien Maxie Wanders »Guten Morgen, du Schöne« und wurde zu einem der berühmtesten Bücher der DDR.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-25",
-      "startTime": "17:00",
-      "endTime": "19:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027-01-25/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Guten-Abend_copyright.Salzgeber.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "punk-s-not-dead-031c55d0",
-      "title": "Punk´s Not Dead",
-      "description": "Originaltitel: Pankot ne e mrtov | MK 2011 | 104 min | Spiefilm | R: Vladimir Blaževski | OmU | Der Punk Mirsa versucht sich in Skopje (Mazedonien) durch den Alltag zu kämpfen.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-25",
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/punks-not-dead/2027-01-25/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Punks-Not-Dead_copyright.Vladimir-Blazevski.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "ink-a7c4ba15",
-      "title": "Ink",
-      "description": "UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU | London im November 1969: Als der Journalist und Außenseiter Larry Lamb (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens Rupert Murdoch (Guy Pearce) trifft",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-25",
-      "startTime": "21:00",
-      "endTime": "23:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-25/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/12/Ink_copyright.studiocanal.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
       ],
       "ticketRequired": false,
       "registrationRequired": false,

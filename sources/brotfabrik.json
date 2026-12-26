@@ -66,8 +66,7 @@
   },
   "images": true,
   "status": {
-    "lastAttempt": "2026-12-26T04:22:51Z",
-    "lastSuccess": "2026-12-26T01:26:08Z",
-    "lastError": "fetch https://brotfabrik-berlin.de/wp-json/tribe/events/v1/events?per_page=50: Get \"https://brotfabrik-berlin.de/wp-json/tribe/events/v1/events?per_page=50\": context deadline exceeded"
+    "lastAttempt": "2026-12-26T12:20:53Z",
+    "lastSuccess": "2026-12-26T12:20:53Z"
   }
 }
