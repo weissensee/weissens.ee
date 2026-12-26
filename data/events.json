@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-25T23:33:17.939891052Z",
+  "generatedAt": "2026-12-26T01:25:38.073418032Z",
   "events": [
     {
       "id": "knirpsenfarm-wochenende@2026-12-26",
@@ -15781,6 +15781,32 @@
       "cancelled": false
     },
     {
+      "id": "repair-cafe-c4f90a8d",
+      "title": "Repair-Café",
+      "description": "*Hilfe zur Selbsthilfe bei der Reparatur kleiner Haushaltsgeräte*\nWer technische und handwerkliche Fähigkeiten hat, kann sie weitergeben – wer sie nicht hat, kann sich das Wissen der Expert_innen zunutze machen. Reparieren macht Spaß und ist oft einfacher, als man denkt! In lockerer Atmosphäre heißt es wieder gemeinsam Tüfteln, Reparieren oder sein Wissen weitergeben – darum geht es beim Repair-Café.\n\nWir helfen Ihnen das Problem zu finden und das defekte Gerät zu reparieren.\n\nDas Angebot richtet sich an alle Altersgruppen\n\n*Anmeldung erwünscht* unter (030) 90295-3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=267133",
+      "category": "Kultur",
+      "date": "2027-02-24",
+      "startTime": "16:00",
+      "endTime": "",
+      "location": {
+        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Stadtbibliothek Pankow",
+      "url": "https://weissens.ee/#repair-cafe-c4f90a8d",
+      "source": "wolfdietrich-schnurre-bibliothek",
+      "sources": [
+        "wolfdietrich-schnurre-bibliothek"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "operndolmu-oper-im-koffer-raum-6160de0c",
       "title": "Operndolmuş – Oper im Koffer(raum)",
       "description": "Hadi Bakalım! Auf geht’s nach Weißensee\n\nWann immer es der Probenplan erlaubt, macht sich ein Kleinbus, vollgepackt mit Musiker* innen und Sänger* innen der Komischen Oper Berlin, auf den Weg in die Berliner Kieze: der Operndolmuş – Oper im Koffer(raum). Dolmuş heißt auf Türkisch Sammeltaxi. In Stadtteilzentren, Gemeinderäumen und Hinterhöfen bringt er eigens entwickelte Opernprogramme direkt zu den Menschen – und das kostenfrei. Die besondere Atmosphäre dieser Auftritte lässt sich „nicht kaufen – die kriegen Sie nur geschenkt“!\n\nIn „Hadi Bakalım! Auf geht’s!“ treffen Opernarien und Operettenmelodien auf türkischen Pop und anatolischen Rock. Mal klingt es nach großer Oper, mal nach einem Lied, das man am liebsten gleich mitsingen möchte. Alles live und ganz nah am Publikum.\n\nAm Mittwoch, den 24. Februar 2027, um 17 Uhr macht der Operndolmuş der Komischen Oper Berlin im Stadtteilzentrum Weißensee Halt.\n\nOb ihr zum ersten Mal Oper hört oder schon lange gerne hingeht: Wir freuen uns auf euch!\n\nWeitere Informationen: Operndolmuş | Komische Oper Berlin\n\nEintritt: frei",
@@ -16816,7 +16842,9 @@
       "endTime": "",
       "location": {
         "name": "Große Bühne",
-        "address": "Große Seestraße 10, Berlin-Weißensee, Berlin, 13086, Deutschland"
+        "address": "Große Seestraße 10, Berlin-Weißensee, Berlin, 13086, Deutschland",
+        "lat": 52.5569,
+        "lng": 13.46319
       },
       "price": {
         "free": false,
@@ -16847,7 +16875,9 @@
       "endTime": "",
       "location": {
         "name": "Große Bühne",
-        "address": "Große Seestraße 10, Berlin-Weißensee, Berlin, 13086, Deutschland"
+        "address": "Große Seestraße 10, Berlin-Weißensee, Berlin, 13086, Deutschland",
+        "lat": 52.5569,
+        "lng": 13.46319
       },
       "price": {
         "free": false,
