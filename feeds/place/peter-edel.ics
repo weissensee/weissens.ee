@@ -1,0 +1,471 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:weissens.ee – Bildungs- und Kulturzentrum Peter Edel
+X-WR-CALDESC:Der Event-Kalender für Berlin-Weißensee. Finde Märkte\, Kon
+ zerte\, Workshops und mehr in deinem Kiez.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20250330T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20251026T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sonntagsschoen-f0d4246c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261227T160000
+SUMMARY:SONNTAGSSCHÖN
+DESCRIPTION:Indie & Wave Tanzcafé
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/sonntagsschoen-00003/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderphilharmonie-klassik-fuer-kleine-1-cc8544bd@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261230T100000
+SUMMARY:KINDERPHILHARMONIE - Klassik für Kleine (1-3 Jahre)
+DESCRIPTION:Der Winterwald und die verlorene Melodie
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-
+ 1-3-jahre-104791/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderphilharmonie-klassik-fuer-kleine-3-e1b36f47@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261230T111500
+SUMMARY:KINDERPHILHARMONIE - Klassik für Kleine (3-7 Jahre)
+DESCRIPTION:Der Winterwald und die verlorene Melodie
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-
+ 3-7-jahre-104717/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderphilharmonie-klassik-fuer-kleine-0-911263e6@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261230T123000
+SUMMARY:KINDERPHILHARMONIE - Klassik für Kleine (0-18 Monate)
+DESCRIPTION:Der Winterwald und die verlorene Melodie
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-
+ 0-18-monate-00019/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderphilharmonie-klassik-fuer-kleine-0-569cfe79@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261230T140000
+SUMMARY:KINDERPHILHARMONIE - Klassik für Kleine (0-18 Monate)
+DESCRIPTION:Mit Glitzerswing ins neue Jahr
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-
+ 0-18-monate-104794/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderphilharmonie-klassik-fuer-kleine-1-d44ac86c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261230T150000
+SUMMARY:KINDERPHILHARMONIE - Klassik für Kleine (1-3 Jahre)
+DESCRIPTION:Mit Glitzerswing ins neue Jahr
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-
+ 1-3-jahre-104796/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderphilharmonie-klassik-fuer-kleine-3-2415880a@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261230T161500
+SUMMARY:KINDERPHILHARMONIE - Klassik für Kleine (3-7 Jahre)
+DESCRIPTION:Mit Glitzerswing ins neue Jahr
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-
+ 3-7-jahre-104797/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderphilharmonie-klassik-fuer-kleine-1-e55f1587@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261230T171500
+SUMMARY:KINDERPHILHARMONIE - Klassik für Kleine (1-3 Jahre)
+DESCRIPTION:Mit Glitzerswing ins neue Jahr
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/kinderphilharmonie-klassik-fuer-kleine-
+ 1-3-jahre-104798/
+END:VEVENT
+BEGIN:VEVENT
+UID:tanztee-im-peter-edel-bd7ed04b@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270103T150000
+SUMMARY:Tanztee im PETER EDEL
+DESCRIPTION:Mit DJ Musikboutique
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/tanztee-im-peter-edel-100137/
+END:VEVENT
+BEGIN:VEVENT
+UID:sip-smash-x-deck-2-99cc5085@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270108T190000
+SUMMARY:Sip&Smash X Deck 2 Deck Kollektiv
+DESCRIPTION:Ehrenlos eskalieren und Pingpong spielen
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/sip-and-smash-x-deck-2-deck-kollektiv-1
+ 01252/
+END:VEVENT
+BEGIN:VEVENT
+UID:after-work-videodome-a28ff876@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270114T180000
+SUMMARY:AFTER WORK VIDEODOME
+DESCRIPTION:Nach der Arbeit ist vor der Party
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/after-work-videodome-100274/
+END:VEVENT
+BEGIN:VEVENT
+UID:hops-hopsi-44398e31@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270117T153000
+SUMMARY:Hops & Hopsi
+DESCRIPTION:Hops\, der Oberkellner
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/hops-and-hopsi-00009/
+END:VEVENT
+BEGIN:VEVENT
+UID:bad-meditators-club-dd2caf34@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270118T200000
+SUMMARY:Bad Meditators Club
+DESCRIPTION:Ein Abend mit Michael Curse Kurth
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/bad-meditators-club-00008/
+END:VEVENT
+BEGIN:VEVENT
+UID:woher-wohin-veronika-fischer-persoenlich-7bf5df0c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270124T200000
+SUMMARY:Woher Wohin - Veronika Fischer persönlich
+DESCRIPTION:Moderiert von Kai Suttner
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/woher-wohin-veronika-fischer-persoenlic
+ h-00006/
+END:VEVENT
+BEGIN:VEVENT
+UID:sonntagsschoen-15f7d770@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270131T160000
+SUMMARY:Sonntagsschön
+DESCRIPTION:Indie & Wave Tanzcafé - mit DJ Clärchen
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/sonntagsschoen-101405/
+END:VEVENT
+BEGIN:VEVENT
+UID:tanztee-im-peter-edel-20e76b04@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270207T150000
+SUMMARY:Tanztee im PETER EDEL
+DESCRIPTION:Immer wieder Sonntags - mit Cindy & Norbert
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/tanztee-im-peter-edel-100138/
+END:VEVENT
+BEGIN:VEVENT
+UID:yannicks-salon-236eaf0a@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270210T193000
+SUMMARY:Yannicks Salon
+DESCRIPTION:Meisterwerke der Kammermusik
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/yannicks-salon-104725/
+END:VEVENT
+BEGIN:VEVENT
+UID:after-work-videodome-73fb0941@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270218T180000
+SUMMARY:AFTER WORK VIDEODOME
+DESCRIPTION:Nach der Arbeit ist vor der Party
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/after-work-videodome-100275/
+END:VEVENT
+BEGIN:VEVENT
+UID:fil-cccf8af1@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270220T200000
+SUMMARY:FIL
+DESCRIPTION:Lieder of the world
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/fil-00007/
+END:VEVENT
+BEGIN:VEVENT
+UID:neu-zeit-f91524f9@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270224T200000
+SUMMARY:Neu-Zeit
+DESCRIPTION:Dr. Neu trifft Gabriele Gysi
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/neu-zeit-104127/
+END:VEVENT
+BEGIN:VEVENT
+UID:switch-1efd6957@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270226T210000
+SUMMARY:SWITCH!
+DESCRIPTION:silent disco
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/switch-104238/
+END:VEVENT
+BEGIN:VEVENT
+UID:sonntagsschoen-c6937fdd@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270228T160000
+SUMMARY:Sonntagsschön
+DESCRIPTION:Indie & Wave Tanzcafé
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/sonntagsschoen-00017/
+END:VEVENT
+BEGIN:VEVENT
+UID:gays-friends-678def3d@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270306T200000
+SUMMARY:Gays & Friends
+DESCRIPTION:Party mit DJ's - 90'ziger Jahre
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/gays-and-friends-00016/
+END:VEVENT
+BEGIN:VEVENT
+UID:tanztee-im-peter-edel-4a2f2c48@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270307T150000
+SUMMARY:Tanztee im PETER EDEL
+DESCRIPTION:Der Klassiker mit über 50-jähriger Tradition!
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/tanztee-im-peter-edel-100139/
+END:VEVENT
+BEGIN:VEVENT
+UID:erika-vikman-a67055ce@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270308T200000
+SUMMARY:ERIKA VIKMAN
+DESCRIPTION:Erika Vikman is one of Finland’s brightest stars and a trailb
+ lazer in feminist pop. Vikman has redefined the modern pop diva with a bol
+ d image that has captivated an international audience. She became a househ
+ o
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/erika-vikman-101942/
+END:VEVENT
+BEGIN:VEVENT
+UID:hops-hopsi-9c1dcd27@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270309T100000
+SUMMARY:Hops & Hopsi
+DESCRIPTION:Hops\, der Oberkellner
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/hops-and-hopsi-00010/
+END:VEVENT
+BEGIN:VEVENT
+UID:secret-screening-mit-beau-miles-65e55961@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270311T200000
+SUMMARY:Secret Screening mit Beau Miles
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/secret-screening-mit-beau-miles-00018/
+END:VEVENT
+BEGIN:VEVENT
+UID:klavierfest-berlin-weissensee-2027-375049be@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270312T200000
+SUMMARY:Klavierfest Berlin-Weißensee 2027
+DESCRIPTION:Franz Schubert - Zwischenwelten
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/klavierfest-berlin-weissensee-2027-9439
+ 0/
+END:VEVENT
+BEGIN:VEVENT
+UID:von-hier-in-die-weite-54b6aa35@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270312T200000
+SUMMARY:Von hier in die Weite - Schubert in der Zeit
+DESCRIPTION:Klavierfest Berlin-Weißensee 2027
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/von-hier-in-die-weite-schubert-in-der-z
+ eit-104469/
+END:VEVENT
+BEGIN:VEVENT
+UID:familienkonzert-schubertiade-fuer-kinder-466ef649@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270313T140000
+SUMMARY:Familienkonzert - Schubertiade für Kinder
+DESCRIPTION:Klavierfest Berlin-Weißensee 2027
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/familienkonzert-schubertiade-fuer-kinde
+ r-104482/
+END:VEVENT
+BEGIN:VEVENT
+UID:zwischen-wort-und-klang-abendroete-25c20e7d@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270313T200000
+SUMMARY:Zwischen Wort und Klang - Abendröte reimagined
+DESCRIPTION:Klavierfest Berlin-Weißensee 2027
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/zwischen-wort-und-klang-abendroete-reim
+ agined-104483/
+END:VEVENT
+BEGIN:VEVENT
+UID:schubert-und-beethoven-zwei-romantiker-0b1aff72@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270314T110000
+SUMMARY:Schubert und Beethoven - Zwei Romantiker?
+DESCRIPTION:Klavierfest Berlin-Weißensee 2027
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/schubert-und-beethoven-zwei-romantiker-
+ 104484/
+END:VEVENT
+BEGIN:VEVENT
+UID:wo-die-geschichte-neu-beginnt-f2cdbab6@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270314T170000
+SUMMARY:Wo die Geschichte neu beginnt - Die schöne Müllerin
+DESCRIPTION:Klavierfest Berlin-Weißensee 2027
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/wo-die-geschichte-neu-beginnt-die-schoe
+ ne-muellerin-104489/
+END:VEVENT
+BEGIN:VEVENT
+UID:best-of-comedy-die-giganten-ce47c422@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270316T200000
+SUMMARY:Best of Comedy - Die Giganten des Slapstick
+DESCRIPTION:Stummfilmkonzert mit Stephan Graf v. Bothmer
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/best-of-comedy-die-giganten-des-slapsti
+ ck-104659/
+END:VEVENT
+BEGIN:VEVENT
+UID:after-work-videodome-a008022c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270318T180000
+SUMMARY:AFTER WORK VIDEODOME
+DESCRIPTION:Nach der Arbeit ist vor der Party
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/after-work-videodome-100276/
+END:VEVENT
+BEGIN:VEVENT
+UID:buchgespraeche-9012ee2e@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270322T200000
+SUMMARY:BUCHGESPRÄCHE
+DESCRIPTION:Sören Benn trifft Arne Semsrott
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/buchgespraeche-00014/
+END:VEVENT
+BEGIN:VEVENT
+UID:sinatra-the-swingin-ladies-7d139d5b@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270403T200000
+SUMMARY:SINATRA & The Swingin` Ladies
+DESCRIPTION:Für die Saison 2027/28 haben sich Roger Pabst und seine Gesang
+ spartnerinnen etwas ganz Besonderes einfallen lassen: Die Hits von Frankie
+  Boy im Duett!
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/sinatra-and-the-swingin-ladies-101106/
+END:VEVENT
+BEGIN:VEVENT
+UID:tanztee-im-peter-edel-fce06549@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270404T150000
+SUMMARY:Tanztee im PETER EDEL
+DESCRIPTION:Der Klassiker mit über 50-jähriger Tradition!
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/tanztee-im-peter-edel-100140/
+END:VEVENT
+BEGIN:VEVENT
+UID:flower-face-3e74baaa@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270413T200000
+SUMMARY:Flower Face
+DESCRIPTION:'Kill the Muse'-Tour 2027
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/flower-face-00004/
+END:VEVENT
+BEGIN:VEVENT
+UID:after-work-videodome-63c371d9@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270415T180000
+SUMMARY:AFTER WORK VIDEODOME
+DESCRIPTION:Nach der Arbeit ist vor der Party
+LOCATION:Peter Edel\, Berliner Allee 125\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.peteredel.de/events/after-work-videodome-100277/
+END:VEVENT
+END:VCALENDAR

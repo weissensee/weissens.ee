@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:singen-mit-kleinkind-0d81967c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270121T100000
+DTEND;TZID=Europe/Berlin:20270121T103000
+SUMMARY:Singen mit Kleinkind
+DESCRIPTION:Für Erwachsene mit Kleinkindern von 1-2 Jahren\n\nWir treffen 
+ uns im Bewegungsraum zum gemeinschaftlichen Singen mit Ukulele Begleitung.
+  Es gibt klingendes Spielzeug und Percussion-Instrumente. Noten und Texte 
+ sind vorhanden\, bringt aber gerne eure Liedideen mit.\n\n<!-- /...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://www.familienzentrum-weissensee.de/class/singen-klingen-2-2/?wcs
+ _timestamp=1800525630
+END:VEVENT
+END:VCALENDAR

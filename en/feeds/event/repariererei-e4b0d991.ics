@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:repariererei-e4b0d991@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270107T180000
+DTEND;TZID=Europe/Berlin:20270107T200000
+SUMMARY:Repariererei
+DESCRIPTION:Du hast ein altes oder kaputtes Lieblingsstück zu Hause? Du m
+ öchtest es reparieren\, aber dir fehlen die Werkzeuge oder das Know-How? 
+ Du tüftelst gern und hast Lust\, dein Wissen mit anderen zu teilen? Dann 
+ komm doch zur Repariererei! Ob platter Reifen\, Wackelkontakt oder loses S
+ tuhlbein - unsere erfahrenen Ehrenamtlichen beraten und unterstützen Dich
+ . Wir haben Werkzeuge vor Ort.\nJeden 1. und 3. Donnerstag von 18 – 20 U
+ hr Im Kreativraum (UG)\nAnsprechpersonen: Franziska\, Rouven & Thomas\nInf
+ o: 0177 3265082 oder reparierbar-stz@mail.de\nKostenbeitrag: Spenden
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:mark-eitzel-our-man-in-e4937194@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270316T200000
+SUMMARY:Mark Eitzel (+ Our Man In The Field)
+DESCRIPTION:Mark Eitzel (American Music Club) kommt für seine erste Tourne
+ e seit zehn Jahren nach Deutschland. Neben älteren Klassikern des America
+ n Music Club\, die auf einem neuen Box-Set erscheinen werden\, wird Mark S
+ ongs aus früheren Soloalben und einer neuen Vinyl-EP spielen.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=566
+END:VEVENT
+END:VCALENDAR

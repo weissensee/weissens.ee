@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:weissens.ee – Tanz
+X-WR-CALDESC:The events calendar for Berlin-Weißensee. Find markets\, conc
+ erts\, workshops and more in your neighbourhood.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20250330T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20251026T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:entfaellt-tanztee-fuer-alle-9a732824@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261227T160000
+DTEND;TZID=Europe/Berlin:20261227T190000
+SUMMARY:Cancelled: ENTFÄLLT - Tanztee für alle
+STATUS:CANCELLED
+DESCRIPTION:Von Oktober bis Dezember entfällt leider unser beliebtes Angeb
+ ot "Tanztee für alle" .\n\nIm Januar geht es wieder weiter- dann wieder m
+ it gesundem Schwung ins neue Jahr!
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Tanz
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:tanztee-fuer-alle-bb4756e6@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270124T160000
+DTEND;TZID=Europe/Berlin:20270124T190000
+SUMMARY:Tanztee für alle
+DESCRIPTION:Tanz und Unterhaltung bei Kaffee\, Kuchen und Live-Musik.\nAnsp
+ rechpartnerin: Petra Mollnow\nKostenbeteiligung: 7€ / 6€ zzgl. Kaffee 
+ und Kuchen\nAnmeldung: 030.92 79 94 63 (Büro)
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Tanz
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+END:VCALENDAR

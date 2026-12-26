@@ -1,0 +1,1495 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:weissens.ee – Kino
+X-WR-CALDESC:The events calendar for Berlin-Weißensee. Find markets\, conc
+ erts\, workshops and more in your neighbourhood.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20250330T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20251026T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:wholetrain-e29dfe2e@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261226T150000
+DTEND;TZID=Europe/Berlin:20261226T170000
+SUMMARY:Wholetrain
+DESCRIPTION:D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian 
+ Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Whol
+ etrain« die Geschichte einer Crew von vier Graffiti-Writern
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/wholetrain-2/2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-b69c2736@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261226T170000
+DTEND;TZID=Europe/Berlin:20261226T190000
+SUMMARY:Nur geträumt
+DESCRIPTION:F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toled
+ ano | DF | 1985\, ein Vorort von Paris: Bei Familie Dayan herrscht der gan
+ z normale Wahnsinn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:folies-die-lust-mit-der-2e44be29@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261226T191500
+DTEND;TZID=Europe/Berlin:20261226T210000
+SUMMARY:Folies – Die Lust mit der Liebe
+DESCRIPTION:KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Bo
+ ulianne | OmU | 16 Jahre\, zwei Kinder\, ein perfektes Team. Und im Bett? 
+ Ist die Luft raus.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-lieb
+ e/2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:we-are-all-strangers-907feb1e@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261226T211500
+DTEND;TZID=Europe/Berlin:20261226T230000
+SUMMARY:We Are All Strangers
+DESCRIPTION:SG 2026 | 157 min | Spielfilm | R: Anthony Chen | OmU | Im heut
+ igen Singapur lebt der 21-jährige Junyang in jugendlicher Leichtigkeit\, 
+ während sein Vater darum kämpft ihr bescheidenes Leben zusammenzuhalten.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/we-are-all-strangers/2026-12
+ -26/
+END:VEVENT
+BEGIN:VEVENT
+UID:der-frechste-troll-der-welt-4428d2ce@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261227T101500
+SUMMARY:Der frechste Troll der Welt
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/der-frechste-troll-der-welt
+END:VEVENT
+BEGIN:VEVENT
+UID:angry-birds-3-der-film-34a49cb3@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261227T110000
+SUMMARY:Angry Birds 3 - Der Film
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:angry-birds-3-der-film-33f9706c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261227T121500
+SUMMARY:Angry Birds 3 - Der Film
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:das-neinhorn-preview-49207a73@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261227T131500
+SUMMARY:Das Neinhorn - Preview
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/das-neinhorn
+END:VEVENT
+BEGIN:VEVENT
+UID:angry-birds-3-der-film-b76c696d@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261227T143000
+SUMMARY:Angry Birds 3 - Der Film
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:wholetrain-abf827b9@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261227T150000
+DTEND;TZID=Europe/Berlin:20261227T170000
+SUMMARY:Wholetrain
+DESCRIPTION:D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian 
+ Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Whol
+ etrain« die Geschichte einer Crew von vier Graffiti-Writern
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/wholetrain-2/2026-12-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:wie-verhext-c89e8c7e@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261227T150000
+SUMMARY:Wie verhext
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/wie-verhext
+END:VEVENT
+BEGIN:VEVENT
+UID:lieblingsmenschen-ba6850ba@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261227T164500
+SUMMARY:Lieblingsmenschen
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/lieblingsmenschen
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-a34489a7@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261227T170000
+DTEND;TZID=Europe/Berlin:20261227T190000
+SUMMARY:Nur geträumt
+DESCRIPTION:F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toled
+ ano | DF | 1985\, ein Vorort von Paris: Bei Familie Dayan herrscht der gan
+ z normale Wahnsinn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-390ec4d3f71dffde@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261227T173000
+RRULE:FREQ=DAILY;COUNT=5
+EXDATE;TZID=Europe/Berlin:20261228T173000,20261230T173000
+SUMMARY:Kochschule Schwarz
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/kochschule-schwarz
+END:VEVENT
+BEGIN:VEVENT
+UID:folies-die-lust-mit-der-33d58d69@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261227T191500
+DTEND;TZID=Europe/Berlin:20261227T210000
+SUMMARY:Folies – Die Lust mit der Liebe
+DESCRIPTION:KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Bo
+ ulianne | OmU | 16 Jahre\, zwei Kinder\, ein perfektes Team. Und im Bett? 
+ Ist die Luft raus.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-lieb
+ e/2026-12-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:comedie-fran-aise-837e3794@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261227T191500
+SUMMARY:Comédie Française
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/comedie-francaise
+END:VEVENT
+BEGIN:VEVENT
+UID:we-are-all-strangers-dd0e1e37@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261227T211500
+DTEND;TZID=Europe/Berlin:20261227T230000
+SUMMARY:We Are All Strangers
+DESCRIPTION:SG 2026 | 157 min | Spielfilm | R: Anthony Chen | OmU | Im heut
+ igen Singapur lebt der 21-jährige Junyang in jugendlicher Leichtigkeit\, 
+ während sein Vater darum kämpft ihr bescheidenes Leben zusammenzuhalten.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/we-are-all-strangers/2026-12
+ -27/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-28e6f04c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T120000
+SUMMARY:Kochschule Schwarz
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/kochschule-schwarz
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-6b3baeee0db3f806@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T130000
+RRULE:FREQ=DAILY;COUNT=4
+SUMMARY:Angry Birds 3 - Der Film
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-6caeb19160203a27@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T143000
+RRULE:FREQ=DAILY;COUNT=3
+SUMMARY:Wie verhext
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/wie-verhext
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-f6a566a0158c8dee@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T151500
+RRULE:FREQ=DAILY;COUNT=4
+SUMMARY:Angry Birds 3 - Der Film
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/angry-birds-3
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-3f75e190865dfa41@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T163000
+DTEND;TZID=Europe/Berlin:20261228T183000
+RRULE:FREQ=DAILY;COUNT=3
+SUMMARY:Nur geträumt
+DESCRIPTION:F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toled
+ ano | DF | 1985\, ein Vorort von Paris: Bei Familie Dayan herrscht der gan
+ z normale Wahnsinn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-e1c82383bcb38a0d@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T170000
+RRULE:FREQ=DAILY;COUNT=3
+SUMMARY:Lieblingsmenschen
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/lieblingsmenschen
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-524b6902@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T173000
+SUMMARY:Nur geträumt
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/nur-getraeumt
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-6ccdf4ffce9b91a6@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T184500
+DTEND;TZID=Europe/Berlin:20261228T210000
+RRULE:FREQ=DAILY;COUNT=3
+SUMMARY:Folies – Die Lust mit der Liebe
+DESCRIPTION:KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Bo
+ ulianne | OmU | 16 Jahre\, zwei Kinder\, ein perfektes Team. Und im Bett? 
+ Ist die Luft raus.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-lieb
+ e/2026-12-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-ed33a4a22d7577fb@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T193000
+RRULE:FREQ=DAILY;COUNT=3
+SUMMARY:Kochschule Schwarz
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/kochschule-schwarz
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-ac93ad507521085b@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T200000
+RRULE:FREQ=DAILY;COUNT=4
+SUMMARY:Comédie Française
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/comedie-francaise
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-75b21ce43b4669aa@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T204500
+DTEND;TZID=Europe/Berlin:20261228T230000
+RRULE:FREQ=DAILY;COUNT=3
+SUMMARY:We Are All Strangers
+DESCRIPTION:SG 2026 | 157 min | Spielfilm | R: Anthony Chen | OmU | Im heut
+ igen Singapur lebt der 21-jährige Junyang in jugendlicher Leichtigkeit\, 
+ während sein Vater darum kämpft ihr bescheidenes Leben zusammenzuhalten.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/we-are-all-strangers/2026-12
+ -28/
+END:VEVENT
+BEGIN:VEVENT
+UID:comedie-fran-aise-63987fab@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261229T124500
+SUMMARY:Comédie Française
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/comedie-francaise
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-bbb5786f@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261230T120000
+SUMMARY:Kochschule Schwarz
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/kochschule-schwarz
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-fc9a89ed@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261230T173000
+SUMMARY:Nur geträumt
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/nur-getraeumt
+END:VEVENT
+BEGIN:VEVENT
+UID:das-neinhorn-2c27b4a5@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270101T130000
+SUMMARY:Das Neinhorn
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/das-neinhorn
+END:VEVENT
+BEGIN:VEVENT
+UID:das-neinhorn-294dbd08@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270101T150000
+SUMMARY:Das Neinhorn
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/das-neinhorn
+END:VEVENT
+BEGIN:VEVENT
+UID:folies-die-lust-mit-der-97b9311c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270101T150000
+DTEND;TZID=Europe/Berlin:20270101T170000
+SUMMARY:Folies – Die Lust mit der Liebe
+DESCRIPTION:KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Bo
+ ulianne | OmU | 16 Jahre\, zwei Kinder\, ein perfektes Team. Und im Bett? 
+ Ist die Luft raus.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-lieb
+ e/2027-01-01/
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-58b20d32@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270101T170000
+DTEND;TZID=Europe/Berlin:20270101T190000
+SUMMARY:Nur geträumt
+DESCRIPTION:F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toled
+ ano | DF | 1985\, ein Vorort von Paris: Bei Familie Dayan herrscht der gan
+ z normale Wahnsinn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2027-01-01/
+END:VEVENT
+BEGIN:VEVENT
+UID:das-neinhorn-90925c1a@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270101T170000
+SUMMARY:Das Neinhorn
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/das-neinhorn
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-175625df@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270101T190000
+SUMMARY:Kochschule Schwarz
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/kochschule-schwarz
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-127c86f9e56ca673@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270101T191500
+DTEND;TZID=Europe/Berlin:20270101T210000
+RRULE:FREQ=DAILY;COUNT=6
+EXDATE;TZID=Europe/Berlin:20270103T191500,20270104T191500,20270105T191500
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-0
+ 1/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-fence-fd3e47a7@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270101T211500
+DTEND;TZID=Europe/Berlin:20270101T230000
+SUMMARY:The Fence
+DESCRIPTION:F 2025 | 107 min | Spielfilm | R: Claire Denis | OmU | Eine gro
+ ße Baustelle an einem nicht näher genannten Ort in Westafrika. Der Baule
+ iter Horn (Matt Dillon) wohnt mit seinem Kollegen Cal (Tom Blyth)\, einem 
+ jungen Ingenieur\, auf dem Gelände.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/the-fence/2027-01-01/
+END:VEVENT
+BEGIN:VEVENT
+UID:zwischen-den-welten-2a93673f@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270102T150000
+DTEND;TZID=Europe/Berlin:20270102T170000
+SUMMARY:Zwischen den Welten
+DESCRIPTION:D 2026 | 103 min | Spielfilm | R: Nader Saeivar | Murad lebt mi
+ t seiner Frau Leyla und dem gemeinsamen Sohn in Berlin.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/zwischen-den-welten/2027-01-
+ 02/
+END:VEVENT
+BEGIN:VEVENT
+UID:helene-weigel-revoltionaerin-im-rampenli-5eacbe4a@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270102T170000
+DTEND;TZID=Europe/Berlin:20270102T190000
+SUMMARY:Helene Weigel – Revoltionärin im Rampenlicht
+DESCRIPTION:D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bi
+ s heute bedeutet sie die Welt für jene Bretter\, die die Welt bedeuten. H
+ elene Weigel hat ein unglaubliches Vermächtnis hinterlassen
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/helene-weigel-revoltionaerin
+ -im-rampenlicht-2/2027-01-02/
+END:VEVENT
+BEGIN:VEVENT
+UID:schoene-seelen-4c6ba760@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270102T211500
+DTEND;TZID=Europe/Berlin:20270102T230000
+SUMMARY:Schöne Seelen
+DESCRIPTION:Sommer 1996. Der ewig jugendliche Tagelöhner Freddy\, hangelt 
+ sich von einem Gelegenheitsjob zum nächsten.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/schoene-seelen-2/2027-01-02/
+END:VEVENT
+BEGIN:VEVENT
+UID:zwischen-den-welten-6d323491@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270103T150000
+DTEND;TZID=Europe/Berlin:20270103T170000
+SUMMARY:Zwischen den Welten
+DESCRIPTION:D 2026 | 103 min | Spielfilm | R: Nader Saeivar | Murad lebt mi
+ t seiner Frau Leyla und dem gemeinsamen Sohn in Berlin.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/zwischen-den-welten/2027-01-
+ 03/
+END:VEVENT
+BEGIN:VEVENT
+UID:helene-weigel-revoltionaerin-im-rampenli-b8694cc9@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270103T170000
+DTEND;TZID=Europe/Berlin:20270103T190000
+SUMMARY:Helene Weigel – Revoltionärin im Rampenlicht
+DESCRIPTION:D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bi
+ s heute bedeutet sie die Welt für jene Bretter\, die die Welt bedeuten. H
+ elene Weigel hat ein unglaubliches Vermächtnis hinterlassen
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/helene-weigel-revoltionaerin
+ -im-rampenlicht-2/2027-01-03/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-fence-bd4aeb8b@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270103T191500
+DTEND;TZID=Europe/Berlin:20270103T210000
+SUMMARY:The Fence
+DESCRIPTION:F 2025 | 107 min | Spielfilm | R: Claire Denis | OmU | Eine gro
+ ße Baustelle an einem nicht näher genannten Ort in Westafrika. Der Baule
+ iter Horn (Matt Dillon) wohnt mit seinem Kollegen Cal (Tom Blyth)\, einem 
+ jungen Ingenieur\, auf dem Gelände.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/the-fence/2027-01-03/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-1c5bdfff@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270103T211500
+DTEND;TZID=Europe/Berlin:20270103T230000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-0
+ 3/
+END:VEVENT
+BEGIN:VEVENT
+UID:folies-die-lust-mit-der-3108ba65@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270104T170000
+DTEND;TZID=Europe/Berlin:20270104T190000
+SUMMARY:Folies – Die Lust mit der Liebe
+DESCRIPTION:KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Bo
+ ulianne | OmU | 16 Jahre\, zwei Kinder\, ein perfektes Team. Und im Bett? 
+ Ist die Luft raus.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-lieb
+ e/2027-01-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-fence-f48db0b1@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270104T190000
+DTEND;TZID=Europe/Berlin:20270104T210000
+SUMMARY:The Fence
+DESCRIPTION:F 2025 | 107 min | Spielfilm | R: Claire Denis | OmU | Eine gro
+ ße Baustelle an einem nicht näher genannten Ort in Westafrika. Der Baule
+ iter Horn (Matt Dillon) wohnt mit seinem Kollegen Cal (Tom Blyth)\, einem 
+ jungen Ingenieur\, auf dem Gelände.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/the-fence/2027-01-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-397b7731@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270104T210000
+DTEND;TZID=Europe/Berlin:20270104T230000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-0
+ 4/
+END:VEVENT
+BEGIN:VEVENT
+UID:folies-die-lust-mit-der-1b5f5095@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270105T170000
+DTEND;TZID=Europe/Berlin:20270105T190000
+SUMMARY:Folies – Die Lust mit der Liebe
+DESCRIPTION:KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Bo
+ ulianne | OmU | 16 Jahre\, zwei Kinder\, ein perfektes Team. Und im Bett? 
+ Ist die Luft raus.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-lieb
+ e/2027-01-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-1b87bfdc@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270105T190000
+DTEND;TZID=Europe/Berlin:20270105T210000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-0
+ 5/
+END:VEVENT
+BEGIN:VEVENT
+UID:the-fence-4e6a4688@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270105T210000
+DTEND;TZID=Europe/Berlin:20270105T230000
+SUMMARY:The Fence
+DESCRIPTION:F 2025 | 107 min | Spielfilm | R: Claire Denis | OmU | Eine gro
+ ße Baustelle an einem nicht näher genannten Ort in Westafrika. Der Baule
+ iter Horn (Matt Dillon) wohnt mit seinem Kollegen Cal (Tom Blyth)\, einem 
+ jungen Ingenieur\, auf dem Gelände.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/the-fence/2027-01-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:nur-getraeumt-8066677c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270106T170000
+DTEND;TZID=Europe/Berlin:20270106T190000
+SUMMARY:Nur geträumt
+DESCRIPTION:F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toled
+ ano | DF | 1985\, ein Vorort von Paris: Bei Familie Dayan herrscht der gan
+ z normale Wahnsinn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2027-01-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:schoene-seelen-25a01642@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270106T211500
+DTEND;TZID=Europe/Berlin:20270106T230000
+SUMMARY:Schöne Seelen
+DESCRIPTION:Sommer 1996. Der ewig jugendliche Tagelöhner Freddy\, hangelt 
+ sich von einem Gelegenheitsjob zum nächsten.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/schoene-seelen-2/2027-01-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:das-land-in-dem-ich-a05b3160@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270107T170000
+DTEND;TZID=Europe/Berlin:20270107T190000
+SUMMARY:Das Land\, in dem ich geboren bin
+DESCRIPTION:D 2001 | 77 min | Dokumentarfilm | R: Marc Becker | Hansi Breie
+ r | OmU | Ein Film über Rumänien\, über den Osten und den Westen\, übe
+ r Gott und die Welt\, über zwei Mönche und vier Rumänen.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/das-land-in-dem-ich-geboren-
+ bin-2/2027-01-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:warnung-vor-einer-heiligen-nutte-37cb76ec@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270107T183000
+DTEND;TZID=Europe/Berlin:20270107T203000
+SUMMARY:Warnung vor einer heiligen Nutte
+DESCRIPTION:BRD 1971 | 103 min | Spielfilm | R: Rainer Werner Fassbinder | 
+ Ein Strandhotel irgendwo an der spanischen Küste. Ein Filmteam wartet auf
+  Starregisseur Jeff (Lou Castel)\, auf Filmmaterial und Fördergeld aus Bo
+ nn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/warnung-vor-einer-heiligen-n
+ utte/2027-01-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-cc423d73@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270107T203000
+DTEND;TZID=Europe/Berlin:20270107T223000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-0
+ 7/
+END:VEVENT
+BEGIN:VEVENT
+UID:helene-weigel-revoltionaerin-im-rampenli-c255d55c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270108T170000
+DTEND;TZID=Europe/Berlin:20270108T190000
+SUMMARY:Helene Weigel – Revoltionärin im Rampenlicht
+DESCRIPTION:D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bi
+ s heute bedeutet sie die Welt für jene Bretter\, die die Welt bedeuten. H
+ elene Weigel hat ein unglaubliches Vermächtnis hinterlassen
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/helene-weigel-revoltionaerin
+ -im-rampenlicht-2/2027-01-08/
+END:VEVENT
+BEGIN:VEVENT
+UID:once-upon-a-time-in-79629f4c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270108T191500
+DTEND;TZID=Europe/Berlin:20270108T210000
+SUMMARY:Once Upon A Time In A Cinema
+DESCRIPTION:IE/D/B 2026 | Spielfilm | R: David Gleeson | OmU | Irland\, 198
+ 4: Kinobetreiber Earl Clancy versucht\, eine Freitagsvorstellung zu übers
+ tehen\, bei der so ziemlich alles schiefgeht\, was schiefgehen kann.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/once-upon-a-time-in-a-cinema
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-b09cb796@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270108T211500
+DTEND;TZID=Europe/Berlin:20270108T230000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-0
+ 8/
+END:VEVENT
+BEGIN:VEVENT
+UID:wholetrain-a481764a@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270109T153000
+DTEND;TZID=Europe/Berlin:20270109T173000
+SUMMARY:Wholetrain
+DESCRIPTION:D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian 
+ Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Whol
+ etrain« die Geschichte einer Crew von vier Graffiti-Writern
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/wholetrain-2/2027-01-09/
+END:VEVENT
+BEGIN:VEVENT
+UID:warnung-vor-einer-heiligen-nutte-757d38d1@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270109T170000
+DTEND;TZID=Europe/Berlin:20270109T190000
+SUMMARY:Warnung vor einer heiligen Nutte
+DESCRIPTION:BRD 1971 | 103 min | Spielfilm | R: Rainer Werner Fassbinder | 
+ Ein Strandhotel irgendwo an der spanischen Küste. Ein Filmteam wartet auf
+  Starregisseur Jeff (Lou Castel)\, auf Filmmaterial und Fördergeld aus Bo
+ nn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/warnung-vor-einer-heiligen-n
+ utte/2027-01-09/
+END:VEVENT
+BEGIN:VEVENT
+UID:gazelle-417ce9fd@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270109T190000
+DTEND;TZID=Europe/Berlin:20270109T210000
+SUMMARY:Gazelle
+DESCRIPTION:USA 2025 | 100 min | Spielfilm | R: Nadir Sarıbacak\, Samy Pio
+ neer | OmU | Der türkische Musiklehrer Yakup hat in New York Asyl beantra
+ gt – getrennt von seiner Frau und seiner kleinen Tochter\, die in der He
+ imat unter Beobachtung stehen.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/gazelle/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-523dc4cf@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270109T210000
+DTEND;TZID=Europe/Berlin:20270109T230000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-0
+ 9/
+END:VEVENT
+BEGIN:VEVENT
+UID:helene-weigel-revoltionaerin-im-rampenli-4511fdc2@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270110T151500
+DTEND;TZID=Europe/Berlin:20270110T170000
+SUMMARY:Helene Weigel – Revoltionärin im Rampenlicht
+DESCRIPTION:D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bi
+ s heute bedeutet sie die Welt für jene Bretter\, die die Welt bedeuten. H
+ elene Weigel hat ein unglaubliches Vermächtnis hinterlassen
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/helene-weigel-revoltionaerin
+ -im-rampenlicht-2/2027-01-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:wholetrain-953b7f10@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270110T173000
+DTEND;TZID=Europe/Berlin:20270110T193000
+SUMMARY:Wholetrain
+DESCRIPTION:D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian 
+ Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Whol
+ etrain« die Geschichte einer Crew von vier Graffiti-Writern
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/wholetrain-2/2027-01-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:warnung-vor-einer-heiligen-nutte-923946b4@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270110T190000
+DTEND;TZID=Europe/Berlin:20270110T210000
+SUMMARY:Warnung vor einer heiligen Nutte
+DESCRIPTION:BRD 1971 | 103 min | Spielfilm | R: Rainer Werner Fassbinder | 
+ Ein Strandhotel irgendwo an der spanischen Küste. Ein Filmteam wartet auf
+  Starregisseur Jeff (Lou Castel)\, auf Filmmaterial und Fördergeld aus Bo
+ nn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/warnung-vor-einer-heiligen-n
+ utte/2027-01-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-f19f3d42@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270110T210000
+DTEND;TZID=Europe/Berlin:20270110T230000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-1
+ 0/
+END:VEVENT
+BEGIN:VEVENT
+UID:helene-weigel-revoltionaerin-im-rampenli-e57397b7@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270111T170000
+DTEND;TZID=Europe/Berlin:20270111T190000
+SUMMARY:Helene Weigel – Revoltionärin im Rampenlicht
+DESCRIPTION:D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bi
+ s heute bedeutet sie die Welt für jene Bretter\, die die Welt bedeuten. H
+ elene Weigel hat ein unglaubliches Vermächtnis hinterlassen
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/helene-weigel-revoltionaerin
+ -im-rampenlicht-2/2027-01-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:wholetrain-0c58df61@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270111T191500
+DTEND;TZID=Europe/Berlin:20270111T210000
+SUMMARY:Wholetrain
+DESCRIPTION:D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian 
+ Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Whol
+ etrain« die Geschichte einer Crew von vier Graffiti-Writern
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/wholetrain-2/2027-01-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-5411dd2c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270111T204500
+DTEND;TZID=Europe/Berlin:20270111T230000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-1
+ 1/
+END:VEVENT
+BEGIN:VEVENT
+UID:warnung-vor-einer-heiligen-nutte-0607924a@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270112T170000
+DTEND;TZID=Europe/Berlin:20270112T190000
+SUMMARY:Warnung vor einer heiligen Nutte
+DESCRIPTION:BRD 1971 | 103 min | Spielfilm | R: Rainer Werner Fassbinder | 
+ Ein Strandhotel irgendwo an der spanischen Küste. Ein Filmteam wartet auf
+  Starregisseur Jeff (Lou Castel)\, auf Filmmaterial und Fördergeld aus Bo
+ nn.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/warnung-vor-einer-heiligen-n
+ utte/2027-01-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:wholetrain-815f6b73@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270112T190000
+DTEND;TZID=Europe/Berlin:20270112T210000
+SUMMARY:Wholetrain
+DESCRIPTION:D 2006 | 83 min | Spielfilm | R: Florian Gaag | OmeU | Florian 
+ Gaag erzählt seinem vielfach preisgekrönten Graffitifilmklassiker »Whol
+ etrain« die Geschichte einer Crew von vier Graffiti-Writern
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/wholetrain-2/2027-01-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-a699171a@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270112T203000
+DTEND;TZID=Europe/Berlin:20270112T223000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-1
+ 2/
+END:VEVENT
+BEGIN:VEVENT
+UID:das-land-in-dem-ich-5ed1e554@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270113T170000
+DTEND;TZID=Europe/Berlin:20270113T190000
+SUMMARY:Das Land\, in dem ich geboren bin
+DESCRIPTION:D 2001 | 77 min | Dokumentarfilm | R: Marc Becker | Hansi Breie
+ r | OmU | Ein Film über Rumänien\, über den Osten und den Westen\, übe
+ r Gott und die Welt\, über zwei Mönche und vier Rumänen.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/das-land-in-dem-ich-geboren-
+ bin-2/2027-01-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:kochschule-schwarz-50e9b506@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270113T211500
+DTEND;TZID=Europe/Berlin:20270113T230000
+SUMMARY:Kochschule Schwarz
+DESCRIPTION:AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legend
+ äre jüdische Restaurant Schwarz 1938 in München zerstört wird\, erfind
+ et der charismatische Schwindler Edgar kurzerhand eine Kochschule für Jud
+ en
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/kochschule-schwarz/2027-01-1
+ 3/
+END:VEVENT
+BEGIN:VEVENT
+UID:sieben-kreise-der-hoelle-c73a4087@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270114T170000
+DTEND;TZID=Europe/Berlin:20270114T190000
+SUMMARY:Sieben Kreise der Hölle
+DESCRIPTION:D 2026\, 94 min | Dokumentarfilm | R: Andrzej Klamt | Frank Ama
+ nn | OmU | Sie waren Studierende\, Banker oder Schauspieler. Nach dem Angr
+ iff Russlands auf die Ukraine entschieden sie sich\, freiwillig in den Kri
+ eg zu ziehen.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/sieben-kreise-der-hoelle/202
+ 7-01-14/
+END:VEVENT
+BEGIN:VEVENT
+UID:guten-abend-du-schoene-2df7a535@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270114T184500
+DTEND;TZID=Europe/Berlin:20270114T210000
+SUMMARY:Guten Abend\, du Schöne
+DESCRIPTION:D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 ersch
+ ien Maxie Wanders »Guten Morgen\, du Schöne« und wurde zu einem der ber
+ ühmtesten Bücher der DDR.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027
+ -01-14/
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-9c17d6bb8776ebd2@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270114T204500
+DTEND;TZID=Europe/Berlin:20270114T230000
+RRULE:FREQ=DAILY;COUNT=5
+EXDATE;TZID=Europe/Berlin:20270116T204500,20270117T204500
+SUMMARY:Ink
+DESCRIPTION:UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU
+  | London im November 1969: Als der Journalist und Außenseiter Larry Lamb
+  (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens 
+ Rupert Murdoch (Guy Pearce) trifft
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-14/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinogold-lieblingsmenschen-efec2abd@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270115T140000
+SUMMARY:Kinogold: Lieblingsmenschen
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/lieblingsmenschen
+END:VEVENT
+BEGIN:VEVENT
+UID:guten-abend-du-schoene-fad00675@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270115T163000
+DTEND;TZID=Europe/Berlin:20270115T183000
+SUMMARY:Guten Abend\, du Schöne
+DESCRIPTION:D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 ersch
+ ien Maxie Wanders »Guten Morgen\, du Schöne« und wurde zu einem der ber
+ ühmtesten Bücher der DDR.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027
+ -01-15/
+END:VEVENT
+BEGIN:VEVENT
+UID:helene-weigel-revoltionaerin-im-rampenli-a04c8f7c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270116T150000
+DTEND;TZID=Europe/Berlin:20270116T170000
+SUMMARY:Helene Weigel – Revoltionärin im Rampenlicht
+DESCRIPTION:D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bi
+ s heute bedeutet sie die Welt für jene Bretter\, die die Welt bedeuten. H
+ elene Weigel hat ein unglaubliches Vermächtnis hinterlassen
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/helene-weigel-revoltionaerin
+ -im-rampenlicht-2/2027-01-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:sieben-kreise-der-hoelle-411f6354@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270116T171500
+DTEND;TZID=Europe/Berlin:20270116T190000
+SUMMARY:Sieben Kreise der Hölle
+DESCRIPTION:D 2026\, 94 min | Dokumentarfilm | R: Andrzej Klamt | Frank Ama
+ nn | OmU | Sie waren Studierende\, Banker oder Schauspieler. Nach dem Angr
+ iff Russlands auf die Ukraine entschieden sie sich\, freiwillig in den Kri
+ eg zu ziehen.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/sieben-kreise-der-hoelle/202
+ 7-01-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:guten-abend-du-schoene-f626d230@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270116T190000
+DTEND;TZID=Europe/Berlin:20270116T210000
+SUMMARY:Guten Abend\, du Schöne
+DESCRIPTION:D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 ersch
+ ien Maxie Wanders »Guten Morgen\, du Schöne« und wurde zu einem der ber
+ ühmtesten Bücher der DDR.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027
+ -01-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-996a057772c596b6@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270116T210000
+DTEND;TZID=Europe/Berlin:20270116T230000
+RRULE:FREQ=DAILY;COUNT=10
+EXDATE;TZID=Europe/Berlin:20270118T210000,20270121T210000,20270124T210000
+SUMMARY:Ink
+DESCRIPTION:UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU
+  | London im November 1969: Als der Journalist und Außenseiter Larry Lamb
+  (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens 
+ Rupert Murdoch (Guy Pearce) trifft
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:sieben-kreise-der-hoelle-3c053777@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270117T150000
+DTEND;TZID=Europe/Berlin:20270117T170000
+SUMMARY:Sieben Kreise der Hölle
+DESCRIPTION:D 2026\, 94 min | Dokumentarfilm | R: Andrzej Klamt | Frank Ama
+ nn | OmU | Sie waren Studierende\, Banker oder Schauspieler. Nach dem Angr
+ iff Russlands auf die Ukraine entschieden sie sich\, freiwillig in den Kri
+ eg zu ziehen.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/sieben-kreise-der-hoelle/202
+ 7-01-17/
+END:VEVENT
+BEGIN:VEVENT
+UID:guten-abend-du-schoene-b114e97f@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270117T170000
+DTEND;TZID=Europe/Berlin:20270117T190000
+SUMMARY:Guten Abend\, du Schöne
+DESCRIPTION:D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 ersch
+ ien Maxie Wanders »Guten Morgen\, du Schöne« und wurde zu einem der ber
+ ühmtesten Bücher der DDR.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027
+ -01-17/
+END:VEVENT
+BEGIN:VEVENT
+UID:alfie-der-verfuehrer-laesst-schoen-f9e305c6@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270117T190000
+DTEND;TZID=Europe/Berlin:20270117T210000
+SUMMARY:Alfie – Der Verführer lässt schön grüßen
+DESCRIPTION:UK 1966 | 114 min | Spielfilm | R: Lewis Gilbert | Ein bissiges
+ \, unwiderstehliches Meisterwerk des Swinging London – getragen von eine
+ r elektrisierenden Glanzleistung des jungen Michael Caine\, der mit diesem
+  Film zum Weltstar aufstieg.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/alfie-der-verfuehrer-laesst-
+ schoen-gruessen/2027-01-17/
+END:VEVENT
+BEGIN:VEVENT
+UID:sieben-kreise-der-hoelle-c5d4eed6@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270118T170000
+DTEND;TZID=Europe/Berlin:20270118T190000
+SUMMARY:Sieben Kreise der Hölle
+DESCRIPTION:D 2026\, 94 min | Dokumentarfilm | R: Andrzej Klamt | Frank Ama
+ nn | OmU | Sie waren Studierende\, Banker oder Schauspieler. Nach dem Angr
+ iff Russlands auf die Ukraine entschieden sie sich\, freiwillig in den Kri
+ eg zu ziehen.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/sieben-kreise-der-hoelle/202
+ 7-01-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:guten-abend-du-schoene-71769539@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270118T184500
+DTEND;TZID=Europe/Berlin:20270118T210000
+SUMMARY:Guten Abend\, du Schöne
+DESCRIPTION:D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 ersch
+ ien Maxie Wanders »Guten Morgen\, du Schöne« und wurde zu einem der ber
+ ühmtesten Bücher der DDR.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027
+ -01-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:guten-abend-du-schoene-0ac9d368@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270119T170000
+DTEND;TZID=Europe/Berlin:20270119T190000
+SUMMARY:Guten Abend\, du Schöne
+DESCRIPTION:D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 ersch
+ ien Maxie Wanders »Guten Morgen\, du Schöne« und wurde zu einem der ber
+ ühmtesten Bücher der DDR.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027
+ -01-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:zwei-hinreissend-verdorbene-schurken-90a0955f@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270119T190000
+DTEND;TZID=Europe/Berlin:20270119T210000
+SUMMARY:Zwei hinreißend verdorbene Schurken
+DESCRIPTION:USA 1988 | 110 min | Spielfilm | R: Frank Oz | Côte d’Azur\,
+  teure Anzüge\, elegante Villen – und mitten drin zwei völlig untersch
+ iedliche Trickbetrüger.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/zwei-hinreissend-verdorbene-
+ schurken/2027-01-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:das-land-in-dem-ich-56104c88@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270120T170000
+DTEND;TZID=Europe/Berlin:20270120T190000
+SUMMARY:Das Land\, in dem ich geboren bin
+DESCRIPTION:D 2001 | 77 min | Dokumentarfilm | R: Marc Becker | Hansi Breie
+ r | OmU | Ein Film über Rumänien\, über den Osten und den Westen\, übe
+ r Gott und die Welt\, über zwei Mönche und vier Rumänen.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/das-land-in-dem-ich-geboren-
+ bin-2/2027-01-20/
+END:VEVENT
+BEGIN:VEVENT
+UID:guten-abend-du-schoene-0de053ce@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270120T183000
+DTEND;TZID=Europe/Berlin:20270120T203000
+SUMMARY:Guten Abend\, du Schöne
+DESCRIPTION:D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 ersch
+ ien Maxie Wanders »Guten Morgen\, du Schöne« und wurde zu einem der ber
+ ühmtesten Bücher der DDR.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027
+ -01-20/
+END:VEVENT
+BEGIN:VEVENT
+UID:roma-elastica-c3596cc7@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270121T170000
+DTEND;TZID=Europe/Berlin:20270121T190000
+SUMMARY:Roma Elastica
+DESCRIPTION:F/I 2026 | 107 min | Spielfilm | R: Bertrand Mandico | OmU | Be
+ rtrand Mandico (Wild Boys) ist einer der ungewöhnlichsten Filmemacher der
+  Gegenwart.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/roma-elastica/2027-01-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:alfie-der-verfuehrer-laesst-schoen-b620e442@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270121T190000
+DTEND;TZID=Europe/Berlin:20270121T210000
+SUMMARY:Alfie – Der Verführer lässt schön grüßen
+DESCRIPTION:UK 1966 | 114 min | Spielfilm | R: Lewis Gilbert | Ein bissiges
+ \, unwiderstehliches Meisterwerk des Swinging London – getragen von eine
+ r elektrisierenden Glanzleistung des jungen Michael Caine\, der mit diesem
+  Film zum Weltstar aufstieg.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/alfie-der-verfuehrer-laesst-
+ schoen-gruessen/2027-01-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:ink-143d3fdf@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270121T211500
+DTEND;TZID=Europe/Berlin:20270121T230000
+SUMMARY:Ink
+DESCRIPTION:UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU
+  | London im November 1969: Als der Journalist und Außenseiter Larry Lamb
+  (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens 
+ Rupert Murdoch (Guy Pearce) trifft
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:guten-abend-du-schoene-fd7c39b5@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270122T170000
+DTEND;TZID=Europe/Berlin:20270122T190000
+SUMMARY:Guten Abend\, du Schöne
+DESCRIPTION:D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 ersch
+ ien Maxie Wanders »Guten Morgen\, du Schöne« und wurde zu einem der ber
+ ühmtesten Bücher der DDR.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027
+ -01-22/
+END:VEVENT
+BEGIN:VEVENT
+UID:roma-elastica-d9f2454b@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270122T190000
+DTEND;TZID=Europe/Berlin:20270122T210000
+SUMMARY:Roma Elastica
+DESCRIPTION:F/I 2026 | 107 min | Spielfilm | R: Bertrand Mandico | OmU | Be
+ rtrand Mandico (Wild Boys) ist einer der ungewöhnlichsten Filmemacher der
+  Gegenwart.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/roma-elastica/2027-01-22/
+END:VEVENT
+BEGIN:VEVENT
+UID:guten-abend-du-schoene-c9b667bc@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270123T150000
+DTEND;TZID=Europe/Berlin:20270123T170000
+SUMMARY:Guten Abend\, du Schöne
+DESCRIPTION:D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 ersch
+ ien Maxie Wanders »Guten Morgen\, du Schöne« und wurde zu einem der ber
+ ühmtesten Bücher der DDR.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027
+ -01-23/
+END:VEVENT
+BEGIN:VEVENT
+UID:roma-elastica-62bfe3c4@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270123T170000
+DTEND;TZID=Europe/Berlin:20270123T190000
+SUMMARY:Roma Elastica
+DESCRIPTION:F/I 2026 | 107 min | Spielfilm | R: Bertrand Mandico | OmU | Be
+ rtrand Mandico (Wild Boys) ist einer der ungewöhnlichsten Filmemacher der
+  Gegenwart.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/roma-elastica/2027-01-23/
+END:VEVENT
+BEGIN:VEVENT
+UID:die-noch-unbekannten-tage-a5f70f6d@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270123T190000
+DTEND;TZID=Europe/Berlin:20270123T210000
+SUMMARY:Die noch unbekannten Tage
+DESCRIPTION:AT 2026 | 81 min | Dokumentarfilm | R: Jola Wieczorek | Ein Roa
+ dmovie rückwärts durch Europa: Regisseurin Jola Wieczorek begibt sich mi
+ t »Die noch unbekannten Tage« auf eine filmische Reise\, um Antworten zu
+  finden
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/die-noch-unbekannten-tage/
+END:VEVENT
+BEGIN:VEVENT
+UID:spatzenkino-am-wochenende-winterzauber-43ce391f@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270124T110000
+SUMMARY:Spatzenkino am Wochenende: Winterzauber
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/spatzenkino
+END:VEVENT
+BEGIN:VEVENT
+UID:guten-abend-du-schoene-a9a2ceca@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270124T171500
+DTEND;TZID=Europe/Berlin:20270124T190000
+SUMMARY:Guten Abend\, du Schöne
+DESCRIPTION:D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 ersch
+ ien Maxie Wanders »Guten Morgen\, du Schöne« und wurde zu einem der ber
+ ühmtesten Bücher der DDR.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027
+ -01-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:roma-elastica-f8140d3d@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270124T191500
+DTEND;TZID=Europe/Berlin:20270124T211500
+SUMMARY:Roma Elastica
+DESCRIPTION:F/I 2026 | 107 min | Spielfilm | R: Bertrand Mandico | OmU | Be
+ rtrand Mandico (Wild Boys) ist einer der ungewöhnlichsten Filmemacher der
+  Gegenwart.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/roma-elastica/2027-01-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:ink-21d23802@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270124T211500
+DTEND;TZID=Europe/Berlin:20270124T230000
+SUMMARY:Ink
+DESCRIPTION:UK/USA/F 2026 | 116 min | Spielfilm | R: Danny Boyle | DF + OmU
+  | London im November 1969: Als der Journalist und Außenseiter Larry Lamb
+  (Jack O’Connell) auf einen jungen ehrgeizigen Medienunternehmer namens 
+ Rupert Murdoch (Guy Pearce) trifft
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/ink/2027-01-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:guten-abend-du-schoene-de48e7d8@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270125T170000
+DTEND;TZID=Europe/Berlin:20270125T190000
+SUMMARY:Guten Abend\, du Schöne
+DESCRIPTION:D 2026 | 99 min | Dokumentarfilm | R: Ina Borrmann | 1977 ersch
+ ien Maxie Wanders »Guten Morgen\, du Schöne« und wurde zu einem der ber
+ ühmtesten Bücher der DDR.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/guten-morgen-du-schoene/2027
+ -01-25/
+END:VEVENT
+BEGIN:VEVENT
+UID:punk-s-not-dead-031c55d0@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270125T190000
+DTEND;TZID=Europe/Berlin:20270125T210000
+SUMMARY:Punk´s Not Dead
+DESCRIPTION:Originaltitel: Pankot ne e mrtov | MK 2011 | 104 min | Spiefilm
+  | R: Vladimir Blaževski | OmU | Der Punk Mirsa versucht sich in Skopje (
+ Mazedonien) durch den Alltag zu kämpfen.
+LOCATION:KINO Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://brotfabrik-berlin.de/veranstaltung/punks-not-dead/2027-01-25/
+END:VEVENT
+BEGIN:VEVENT
+UID:toni-filmclub-erinnern-an-herrmann-a17a4ebd@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270127T180000
+SUMMARY:Toni Filmclub: Erinnern an Herrmann Zschoche - Bürgschaft für ein
+  Jahr
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/programm/
+END:VEVENT
+BEGIN:VEVENT
+UID:roland-preview-3ec5d3f7@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270210T193000
+SUMMARY:Roland - Preview
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/film/roland
+END:VEVENT
+BEGIN:VEVENT
+UID:kinogold-berlin-ecke-schoenhauser-8832fd38@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270219T140000
+SUMMARY:Kinogold: Berlin\, Ecke Schönhauser
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/programm/
+END:VEVENT
+BEGIN:VEVENT
+UID:spatzenkino-am-wochenende-schneevergnueg-7bd50864@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270221T110000
+SUMMARY:Spatzenkino am Wochenende: Schneevergnügen
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/programm/
+END:VEVENT
+BEGIN:VEVENT
+UID:spatzenkino-am-wochenende-fruehlingsgefu-4662e089@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270307T110000
+SUMMARY:Spatzenkino am Wochenende: Frühlingsgefühle
+LOCATION:Kino Toni\, Antonplatz 1\, 13086 Berlin
+CATEGORIES:Kino
+URL:https://kino-toni.de/programm/
+END:VEVENT
+END:VCALENDAR

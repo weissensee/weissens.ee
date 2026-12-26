@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:nach-haus-die-seilschaft-668fead3@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270709T190000
+SUMMARY:Nach Haus – Die Seilschaft
+DESCRIPTION:1997 stand „Die Seilschaft“ zum letzten Mal mit Gerhard Gun
+ dermann auf der Freilichtbühne Weißensee. Ein Jahr später\, nach seinem
+  Tod\, kamen Musiker und Publikum hier noch einmal zu einem allerletzten K
+ onzert zusammen. So dachte man.\n\nJetzt kehrt Die Seilschaft an einen bes
+ onderen Ort ihrer Geschichte zurück und unterbricht für diesen Abend die
+  aktuelle „UNGEFILTERT“-Tour.\n\nAm 09. Juli werden Menschen im Publik
+ um stehen\, die vor 30 Jahren schon dabei waren und solche\, die Gunderman
+ n nie live erleben konnten. Beides gehört zusammen.\n\nSo treffen in Wei
+ ßensee zwei Zeiten aufeinander: die Erinnerung an Konzerte mit Gundermann
+  und die Gegenwart einer Band\, die ihre Geschichte kontinuierlich weiters
+ chreibt.\n\nDie Seilschaft kommt „Nach Haus“: am 09. Juli 2027 auf die
+  Freilichtbühne Weißensee.\nVorverkauf
+LOCATION:Große Bühne\, Große Seestraße 10\, Berlin-Weißensee\, Berlin\
+ , 13086\, Deutschland
+CATEGORIES:Musik
+URL:https://freilichtbuehne-weissensee.de/events/nach-haus-die-seilschaft/
+END:VEVENT
+END:VCALENDAR

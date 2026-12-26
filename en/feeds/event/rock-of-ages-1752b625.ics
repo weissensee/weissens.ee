@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:rock-of-ages-1752b625@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270213T150000
+SUMMARY:ROCK OF AGES
+DESCRIPTION:Join Musical Theatre Berlin for Rock of Ages\, the Broadway hit
+  musical! Massive 80s anthems\, live band on stage and pure energy. Dress 
+ up in full 80s rock-scene style and rock with us! The English language Mus
+ ical Theatre Berlin is bringing the ultimate 1980s rock experience to the 
+ stage with an electrifying amateur production of the hit Broadway musical 
+ Rock of Ages.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/en/programm/index.php?prod=579
+END:VEVENT
+END:VCALENDAR

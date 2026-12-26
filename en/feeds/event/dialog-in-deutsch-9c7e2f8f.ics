@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dialog-in-deutsch-9c7e2f8f@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270105T190000
+SUMMARY:Dialog in Deutsch
+DESCRIPTION:Wir treffen uns einmal pro Woche eine Stunde *online*\, um deut
+ sch zu sprechen. Wir\, das sind Teilnehmer_innen aus aller Welt\, meist ju
+ nge Erwachsene\, die in Deutschland leben und mehr deutsch sprechen wollen
+  und ein bis zwei Moderator_innen mit Muttersprache Deutsch.\n\nUnsere Ges
+ prächsthemen finden wir spontan während der Stunde\, meist Alltagsthemen
+  wie Essen\, Reisen\, Freizeitaktivitäten\, Feiertage etc. Wir wollen ins
+  Sprechen kommen\; Ziel ist\, dass wir uns verstehen\, nicht\, dass wir in
+  Grammatik oder Ausdruck perfekt sind.\n\n*Bitte meldet euch an\, wenn ihr
+  zum ersten mal mitmachen möchtet:*\nPer Telefon unter (030) 90295-3867 o
+ der per Mail an wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\n*W
+ ir suchen eine zweite Person für die Moderation der Gruppe!*\n\nKannst du
+  gut zuhören und redest gerne mit Leuten? Dann mach mit bei Dialog in Deu
+ tsch!\nDu solltest Spaß daran haben\, immer wieder mit unterschiedlichen 
+ Leuten über Alltagsthemen in einfachen Sätzen zu sprechen und die Gruppe
+  zu moderieren. Du kannst gut zuhören und gehst offen auf die Teilnehmer*
+ innen aus verschiedenen Nationen zu. Dein Ziel ist\, sie zum Sprechen zu b
+ ringen\, du musst nicht selbst viel erzählen.\nKlingt das …
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://weissens.ee/#dialog-in-deutsch-9c7e2f8f
+END:VEVENT
+END:VCALENDAR

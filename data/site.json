@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.16.0",
+  "name": "weissens.ee",
+  "title": "weissens.ee – Veranstaltungen in Weißensee",
+  "description": "Der Event-Kalender für Berlin-Weißensee. Finde Märkte, Konzerte, Workshops und mehr in deinem Kiez.",
+  "translations": {
+    "en": {
+      "title": "weissens.ee – Events in Weißensee",
+      "description": "The events calendar for Berlin-Weißensee. Find markets, concerts, workshops and more in your neighbourhood."
+    }
+  },
+  "baseUrl": "https://weissens.ee",
+  "timezone": "Europe/Berlin",
+  "language": "de",
+  "languages": [
+    "en"
+  ],
+  "contentLanguage": "de",
+  "themeColor": "#17383D",
+  "shortName": "weissens.ee",
+  "issuesUrl": "https://github.com/weissensee/weissens.ee/issues",
+  "mapArea": {
+    "south": 52.535,
+    "west": 13.42,
+    "north": 52.58,
+    "east": 13.505
+  },
+  "mapBorder": 408308,
+  "mapTiles": "tiles/{z}/{x}/{y}.webp",
+  "feeds": {
+    "all": "feeds/all.ics",
+    "categories": {
+      "Beratung": "feeds/category/beratung.ics",
+      "Blutspende": "feeds/category/blutspende.ics",
+      "Kino": "feeds/category/kino.ics",
+      "Kulinarik": "feeds/category/kulinarik.ics",
+      "Kultur": "feeds/category/kultur.ics",
+      "Kunst": "feeds/category/kunst.ics",
+      "Markt": "feeds/category/markt.ics",
+      "Musik": "feeds/category/musik.ics",
+      "Nachbarschaft": "feeds/category/nachbarschaft.ics",
+      "Natur": "feeds/category/natur.ics",
+      "Spielen": "feeds/category/spielen.ics",
+      "Sport": "feeds/category/sport.ics",
+      "Tanz": "feeds/category/tanz.ics",
+      "Theater": "feeds/category/theater.ics",
+      "Unkategorisiert": "feeds/category/unkategorisiert.ics"
+    },
+    "places": "feeds/place/",
+    "events": "feeds/event/"
+  }
+}

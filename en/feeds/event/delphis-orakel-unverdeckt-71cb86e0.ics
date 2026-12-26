@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:delphis-orakel-unverdeckt-71cb86e0@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270206T180000
+SUMMARY:Delphis Orakel – UNVERDECKT
+DESCRIPTION:Delphis Orakel offers space for spontaneous encounters\, quiet 
+ thoughts and meaningful conversations with neighbors\, the independent art
+ s scene\, and friends of the house. Our artistic contribution in February 
+ asks: How much of ourselves are we willing to give up in order to forge a 
+ connection? Concept & performance by Anita Depaoli and Dalila di Gennaro\;
+  ambient drone soundscape by ASERET. Our artistic contribution in February
+  asks: How much of ourselves are we willing to give up in order to forge a
+  connection? Concept & performance by Anita Depaoli and Dalila di Gennaro\
+ , ambient drone soundscape by ASERET.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/en/programm/index.php?prod=585
+END:VEVENT
+END:VCALENDAR

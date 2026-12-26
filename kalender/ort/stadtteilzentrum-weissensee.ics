@@ -1,0 +1,719 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:weissens.ee – Stadtteilzentrum Weißensee
+X-WR-CALDESC:Der Event-Kalender für Berlin-Weißensee. Finde Märkte\, Kon
+ zerte\, Workshops und mehr in deinem Kiez.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20250330T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20251026T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:entfaellt-tanztee-fuer-alle-9a732824@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261227T160000
+DTEND;TZID=Europe/Berlin:20261227T190000
+SUMMARY:Abgesagt: ENTFÄLLT - Tanztee für alle
+STATUS:CANCELLED
+DESCRIPTION:Von Oktober bis Dezember entfällt leider unser beliebtes Angeb
+ ot "Tanztee für alle" .\n\nIm Januar geht es wieder weiter- dann wieder m
+ it gesundem Schwung ins neue Jahr!
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Tanz
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:indoorspielplatz-0-bis-3-jaehrige-b67d61bd@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T100000
+DTEND;TZID=Europe/Berlin:20261228T130000
+SUMMARY:Indoorspielplatz (0- bis 3-Jährige)
+DESCRIPTION:Kinder wollen sich bewegen\, toben und unter Kindern sein – a
+ uch bei schlechtem Wetter oder mal in einem kleinen\, geschützten Raum. U
+ nser Indoorspielplatz bietet den Kleinsten die Möglichkeit\, sich in gesc
+ hützter Umgebung auszutoben\, zu spielen und neue Freund*innen kennenzule
+ rnen. Kommt vorbei und genießt gemeinsam mit euren Kindern eine fröhlich
+ e Spielzeit drinnen\, warm und wetterunabhängig. Kinderwägen können par
+ kseitig am hinteren Eingang abgestellt und abgeschlossen werden.\nMontag\,
+  10 – 13 Uhr im Bewegungsraum (UG)\nAnmeldung: nicht erforderlich\nKoste
+ n: 2 € pro Treffen als Spende erwünscht
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Spielen
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mittagstisch-fuer-alle-1e4923cf@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T120000
+DTEND;TZID=Europe/Berlin:20261228T133000
+SUMMARY:Mittagstisch für alle
+DESCRIPTION:Kommen Sie vorbei und genießen Sie eine warme Suppe. Wir laden
+  alle Nachbar*innen zum Mittagstisch ein.\nMontag von 12 - 13.30 Uhr im Sa
+ al (OG)\nKostenbeitrag: 1 €\, Ermäßigung möglich\nAnmeldung: nicht er
+ forderlich
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:karten-und-brettspiele-fuer-alle-807e3759@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T130000
+DTEND;TZID=Europe/Berlin:20261228T180000
+SUMMARY:Karten- und Brettspiele für alle
+DESCRIPTION:Wöchentlich findet unser geselliger Spiele-Nachmittag mit Haus
+ café im Stadtteilzentrum statt.\nSchauen Sie gerne einfach vorbei\, ob al
+ lein oder mit anderen Spielern im Gepäck.\nWann: Montag\, 13.00 – 18.00
+  Uhr im Saal\nKosten: 2 € (1\,50 €)
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Spielen
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kiezspaziergaenge-in-weissensee-e06468e1@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261229T143000
+DTEND;TZID=Europe/Berlin:20261229T154500
+SUMMARY:Kiezspaziergänge in Weißensee
+DESCRIPTION:Gemeinsam statt allein unterwegs sein! Bei unseren Spaziergäng
+ en entdecken wir Weißensee\, genießen die frische Luft und bleiben gemei
+ nsam in Bewegung. In entspannter Atmosphäre ist Zeit für nette Gespräch
+ e\, neue Begegnungen und kleine Entdeckungen im Kiez. Wer mag\, kann den N
+ achmittag anschließend ab 16 Uhr bei Kaffee und Kuchen im Kiezcafé auskl
+ ingen lassen.\n\nWann: Jeden Dienstag\, 14:30–15:30/15:45 Uhr\nTreffpunk
+ t: 14:15 Uhr im Garten des Stadtteilzentrums\nOhne Anmeldung – einfach v
+ orbeikommen!
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kiezcafe-41d9f632@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261229T160000
+DTEND;TZID=Europe/Berlin:20261229T180000
+SUMMARY:Kiezcafé
+DESCRIPTION:Unser wöchentliches Café ist ein offener Treffpunkt für alle
+  aus der Nachbarschaft. Hier könnt ihr neue Leute kennenlernen\, Freund*i
+ nnen treffen oder einfach entspannt den Nachmittag genießen.\n\nVor Ort g
+ ibt es Kaffee und Kuchen in unserem gemütlichen Saal. Außerdem könnt Ih
+ r Spiele für Groß und Klein ausleihen.\n\nKommt vorbei\, wir freuen uns 
+ auf Euch!\n\nWann: Jeden Dienstag von 16 - 18 Uhr\n\nWo: Im Saal
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mandala-zeichnen-kreativitaet-und-entspa-8f1f1f0e@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261230T160000
+DTEND;TZID=Europe/Berlin:20261230T173000
+SUMMARY:Mandala zeichnen – Kreativität und Entspannung
+DESCRIPTION:In diesem Workshop entdecken Jugendliche ab 12 Jahren und Erwac
+ hsene die faszinierende Welt des Mandalazeichnens. Schritt für Schritt we
+ rden die Grundlagen vermittelt\, sodass eigene Mandalas und kreative Muste
+ r entstehen können. Dabei sind der Fantasie keine Grenzen gesetzt!\n\nDas
+  Zeichnen bietet nicht nur Raum für Kreativität\, sondern auch eine klei
+ ne Auszeit vom Alltag. Durch das konzentrierte Gestalten kannst du zur Ruh
+ e kommen\, den Moment bewusst wahrnehmen und ganz im Hier und Jetzt sein.\
+ n\nWann: Mittwochs\, 16:00–17:30 Uhr\nFür wen: Jugendliche ab 12 Jahren
+  und Erwachsene\nKosten: 10 € pro Person und Termin\nBitte mitbringen: B
+ leistift\, Fineliner\, Lineal\, Geodreieck (oder Dreieck mit Winkelmesser)
+  und Zirkel.\nAnmeldung unter: k_bode@gmx.de\nKursleitung: Katja Bode
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:indoorspielplatz-0-bis-3-jaehrige-7ef81e59@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270104T100000
+DTEND;TZID=Europe/Berlin:20270104T130000
+SUMMARY:Indoorspielplatz (0- bis 3-Jährige)
+DESCRIPTION:Kinder wollen sich bewegen\, toben und unter Kindern sein – a
+ uch bei schlechtem Wetter oder mal in einem kleinen\, geschützten Raum. U
+ nser Indoorspielplatz bietet den Kleinsten die Möglichkeit\, sich in gesc
+ hützter Umgebung auszutoben\, zu spielen und neue Freund*innen kennenzule
+ rnen. Kommt vorbei und genießt gemeinsam mit euren Kindern eine fröhlich
+ e Spielzeit drinnen\, warm und wetterunabhängig. Kinderwägen können par
+ kseitig am hinteren Eingang abgestellt und abgeschlossen werden.\nMontag\,
+  10 – 13 Uhr im Bewegungsraum (UG)\nAnmeldung: nicht erforderlich\nKoste
+ n: 2 € pro Treffen als Spende erwünscht
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Spielen
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mittagstisch-fuer-alle-df4d19da@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270104T120000
+DTEND;TZID=Europe/Berlin:20270104T133000
+SUMMARY:Mittagstisch für alle
+DESCRIPTION:Kommen Sie vorbei und genießen Sie eine warme Suppe. Wir laden
+  alle Nachbar*innen zum Mittagstisch ein.\nMontag von 12 - 13.30 Uhr im Sa
+ al (OG)\nKostenbeitrag: 1 €\, Ermäßigung möglich\nAnmeldung: nicht er
+ forderlich
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:karten-und-brettspiele-fuer-alle-5f319442@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270104T130000
+DTEND;TZID=Europe/Berlin:20270104T180000
+SUMMARY:Karten- und Brettspiele für alle
+DESCRIPTION:Wöchentlich findet unser geselliger Spiele-Nachmittag mit Haus
+ café im Stadtteilzentrum statt.\nSchauen Sie gerne einfach vorbei\, ob al
+ lein oder mit anderen Spielern im Gepäck.\nWann: Montag\, 13.00 – 18.00
+  Uhr im Saal\nKosten: 2 € (1\,50 €)
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Spielen
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kiezspaziergaenge-in-weissensee-2425249c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270105T143000
+DTEND;TZID=Europe/Berlin:20270105T154500
+SUMMARY:Kiezspaziergänge in Weißensee
+DESCRIPTION:Gemeinsam statt allein unterwegs sein! Bei unseren Spaziergäng
+ en entdecken wir Weißensee\, genießen die frische Luft und bleiben gemei
+ nsam in Bewegung. In entspannter Atmosphäre ist Zeit für nette Gespräch
+ e\, neue Begegnungen und kleine Entdeckungen im Kiez. Wer mag\, kann den N
+ achmittag anschließend ab 16 Uhr bei Kaffee und Kuchen im Kiezcafé auskl
+ ingen lassen.\n\nWann: Jeden Dienstag\, 14:30–15:30/15:45 Uhr\nTreffpunk
+ t: 14:15 Uhr im Garten des Stadtteilzentrums\nOhne Anmeldung – einfach v
+ orbeikommen!
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kiezcafe-087bb85a@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270105T160000
+DTEND;TZID=Europe/Berlin:20270105T180000
+SUMMARY:Kiezcafé
+DESCRIPTION:Unser wöchentliches Café ist ein offener Treffpunkt für alle
+  aus der Nachbarschaft. Hier könnt ihr neue Leute kennenlernen\, Freund*i
+ nnen treffen oder einfach entspannt den Nachmittag genießen.\n\nVor Ort g
+ ibt es Kaffee und Kuchen in unserem gemütlichen Saal. Außerdem könnt Ih
+ r Spiele für Groß und Klein ausleihen.\n\nKommt vorbei\, wir freuen uns 
+ auf Euch!\n\nWann: Jeden Dienstag von 16 - 18 Uhr\n\nWo: Im Saal
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mandala-zeichnen-kreativitaet-und-entspa-cfcdb67c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270106T160000
+DTEND;TZID=Europe/Berlin:20270106T173000
+SUMMARY:Mandala zeichnen – Kreativität und Entspannung
+DESCRIPTION:In diesem Workshop entdecken Jugendliche ab 12 Jahren und Erwac
+ hsene die faszinierende Welt des Mandalazeichnens. Schritt für Schritt we
+ rden die Grundlagen vermittelt\, sodass eigene Mandalas und kreative Muste
+ r entstehen können. Dabei sind der Fantasie keine Grenzen gesetzt!\n\nDas
+  Zeichnen bietet nicht nur Raum für Kreativität\, sondern auch eine klei
+ ne Auszeit vom Alltag. Durch das konzentrierte Gestalten kannst du zur Ruh
+ e kommen\, den Moment bewusst wahrnehmen und ganz im Hier und Jetzt sein.\
+ n\nWann: Mittwochs\, 16:00–17:30 Uhr\nFür wen: Jugendliche ab 12 Jahren
+  und Erwachsene\nKosten: 10 € pro Person und Termin\nBitte mitbringen: B
+ leistift\, Fineliner\, Lineal\, Geodreieck (oder Dreieck mit Winkelmesser)
+  und Zirkel.\nAnmeldung unter: k_bode@gmx.de\nKursleitung: Katja Bode
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:initiative-faires-pankow-836ebfb9@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270107T143000
+DTEND;TZID=Europe/Berlin:20270107T163000
+SUMMARY:Initiative Faires.Pankow
+DESCRIPTION:Der Faire.Donnerstag ist ein neues wöchentliches Nachbarschaft
+ sprojekt im Stadtteilzentrum Weißensee\, das ökologische Nachhaltigkeit\
+ , soziale Teilhabe und gemeinschaftliches Handeln verbindet.\nImmer donner
+ stags wird das Haus zum Treffpunkt für alle\, die teilen\, helfen\, tausc
+ hen oder einfach beisammen sein möchten.\n\nDas Herzstück ist das Fair.C
+ afé – immer von 14:30 bis 16:30 Uhr . Hier gibt es kostenlosen Kaffee\,
+  gerettete Lebensmittel\, nette Gespräche und Raum für neue Ideen – ga
+ nz ohne Konsumzwang und Kostendruck\, getragen vom Engagement Nachbarschaf
+ tsinitiative Faires.Pankow. Bringt gerne (Stoff)-Tüten\, Dosen und andere
+  lebensmittelsichere Behälter mit\, um die geretteten Lebensmittel sicher
+  zu transportieren. Achtung: Die geretteten Lebensmittel sind möglicherwe
+ ise schon vor dem Ende der Veranstaltung vergriffen\, je nach Menge und R
+ ückfrage. Beginn der Ausgabe ist um 14:30 Uhr.\n\nIm Anschluss an das Fai
+ r.Café finden wechselnde Workshops\, Aktionen und Veranstaltungen rund um
+  Nachhaltigkeit\, Reparatur\, Upcycling oder Nachbarschaftsprojekte statt.
+  Hier können sich alle einbringen\, mitmachen oder selbst etwas auf die B
+ eine stellen. Wie mitmachen? Komm vorbei – mit deiner Idee! Ob …
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Beratung
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:repariererei-e4b0d991@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270107T180000
+DTEND;TZID=Europe/Berlin:20270107T200000
+SUMMARY:Repariererei
+DESCRIPTION:Du hast ein altes oder kaputtes Lieblingsstück zu Hause? Du m
+ öchtest es reparieren\, aber dir fehlen die Werkzeuge oder das Know-How? 
+ Du tüftelst gern und hast Lust\, dein Wissen mit anderen zu teilen? Dann 
+ komm doch zur Repariererei! Ob platter Reifen\, Wackelkontakt oder loses S
+ tuhlbein - unsere erfahrenen Ehrenamtlichen beraten und unterstützen Dich
+ . Wir haben Werkzeuge vor Ort.\nJeden 1. und 3. Donnerstag von 18 – 20 U
+ hr Im Kreativraum (UG)\nAnsprechpersonen: Franziska\, Rouven & Thomas\nInf
+ o: 0177 3265082 oder reparierbar-stz@mail.de\nKostenbeitrag: Spenden
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:fruehstueck-fuer-frauen-mit-den-2e7310ab@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270108T100000
+DTEND;TZID=Europe/Berlin:20270108T120000
+SUMMARY:Frühstück für Frauen mit den Stadtteilmüttern Pankow
+DESCRIPTION:Die Stadtteilmütter laden Euch herzlich zu einem Frühstück i
+ m Stadtteilzentrum ein. Es gibt viele Köstlichkeiten! Die Stadtteilmütte
+ r sprechen Arabisch und Kurdisch und helfen bei Fragen des Alltags\, der E
+ rziehung\, Kita und Schule und Integration. Spielmöglichkeiten für Kinde
+ r sind vorhanden.\n\nNächster Termin: 05.02.27 immer 10 - 12 Uhr\nWeitere
+  Termine folgen\n\nWo: Bei gutem Wetter i m Garten\, sonst im Gartensaal\n
+ \nAnmeldung / Kosten: Ohne Anmeldung und k ostenlos.
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mediation-hilfe-bei-konflikten-dad13f5d@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270108T100000
+DTEND;TZID=Europe/Berlin:20270108T180000
+SUMMARY:Mediation: Hilfe bei Konflikten
+DESCRIPTION:Zuhören und gemeinsam Lösungen finden: Wenn es immer wieder u
+ m dieselben Dinge geht\, Gespräche sich im Kreis drehen oder keine Lösun
+ g in Sicht ist.\n\nWir bieten einen geschützten Rahmen\, in dem Sie Ihre 
+ Themen klären können. Als ausgebildete Mediatorinnen begleiten wir Sie n
+ eutral durch den Mediationsprozess – ein strukturiertes Gesprächsverfah
+ ren\, das Ihnen hilft\, eigene Lösungen zu finden.\nWann: Freitag nur nac
+ h Vereinbarung\nAnmeldung : mediatorinnen@googlegroups.com oder telefonisc
+ h unter 01515 603 2014\nKontakt: Sabine Würich\, Siri Frech\, Kathrin Ang
+ er & Kolleginnen\nKosten: 5 € pro Person\nSpenden herzlich willkommen
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:elvis-club-berlin-e-v-7da22547@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270108T170000
+DTEND;TZID=Europe/Berlin:20270108T220000
+SUMMARY:Elvis Club Berlin e.V.
+DESCRIPTION:Der Club und seine Mitglieder setzen sich dafür ein\, dass Elv
+ is Presley – seine Musik und Filme – nicht in Vergessenheit geraten. M
+ onatliche Clubtreffen\, Vorstellung und Austausch von verschiedenen Neuers
+ cheinungen\, Büchern\, DVD’s u. a. Gäste sind bei freiem Eintritt will
+ kommen. Im Saal (OG).\n\nInformation: www.elvisclubberlin.de
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kraeuterwerkstatt-im-stadtteilzentrum-2a573db1@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270111T160000
+DTEND;TZID=Europe/Berlin:20270111T180000
+SUMMARY:Kräuterwerkstatt im Stadtteilzentrum
+DESCRIPTION:Die Kräuterpädagogin Claudia Scholz gibt in kleiner Runde ihr
+  Kräuterwissen weiter\, z. B. beim Kräuterspaziergang oder bei der Herst
+ ellung von Kräuterwasser\, Kräutersalz und Reinigungsmittel.\n\nDieses M
+ al geht es um Winter-Kosmetik: Eine Handcreme und ein Lippenbalsams mit Kr
+ äuterextrakten werden hergestellt.\n\nUhrzeit: 16:00-18:00 Uhr im Gartens
+ aal\nKursleiterin: Claudia Scholz\, Kräuterpädagogin\nKosten: 15 € ein
+ schließlich Material und Snack\nAnmeldung/Kontakt: cla.h.scholz@gmail.com
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:feuerschalenmomente-im-garten-824dd752@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270114T140000
+DTEND;TZID=Europe/Berlin:20270114T160000
+SUMMARY:FEUERSCHALENMOMENTE im Garten
+DESCRIPTION:Freut euch auf einen gemütlichen Nachmittag im winterlichen Ga
+ rten und schöner Begegnungen.\n\nWenn es kalt wird\, genießen wir die be
+ sondere Atmosphäre am Feuer.\n\nKommt vorbei\, verbringt eine schöne gem
+ einsame Zeit mit uns und lasst uns zusammen die Natur genießen!
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:buchvorstellung-ankommen-auf-dem-jakobsw-feb7a9d5@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270119T170000
+DTEND;TZID=Europe/Berlin:20270119T180000
+SUMMARY:Buchvorstellung: Ankommen auf dem Jakobsweg
+DESCRIPTION:Buchvorstellung: Ankommen auf dem Jakobsweg\n\nIn einer abwechs
+ lungsreichen Mischung aus Lesung und persönlichem Reisebericht nimmt die 
+ Autorin Jana Krok das Publikum mit auf den Camino Francés. Aus ihrem Roma
+ n „Ankommen auf dem Jakobsweg“ erzählt sie von Mut\, besonderen Begeg
+ nungen und persönlichen Erkenntnissen. Dazu teilt sie eigene Erfahrungen 
+ und gibt Einblicke in das Leben und die Herausforderungen des Pilgerns.
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:blutspende-des-drk-7ab850d8@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270122T140000
+DTEND;TZID=Europe/Berlin:20270122T180000
+SUMMARY:Blutspende des DRK
+DESCRIPTION:Blutspendeaktion des DRK-Blutspendedienstes.\nAnmeldung: www.dr
+ k-blutspende.de
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Blutspende
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:tanztee-fuer-alle-bb4756e6@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270124T160000
+DTEND;TZID=Europe/Berlin:20270124T190000
+SUMMARY:Tanztee für alle
+DESCRIPTION:Tanz und Unterhaltung bei Kaffee\, Kuchen und Live-Musik.\nAnsp
+ rechpartnerin: Petra Mollnow\nKostenbeteiligung: 7€ / 6€ zzgl. Kaffee 
+ und Kuchen\nAnmeldung: 030.92 79 94 63 (Büro)
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Tanz
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mit-der-freizeithaus-wandergruppe-unterw-77a70d5f@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270128T100000
+SUMMARY:Mit der FreiZeitHaus-Wandergruppe unterwegs!
+DESCRIPTION:S Lichtenrade nach Großziethen Etappe 22\n\nTreffpunkt:\n9:20 
+ Uhr S Gesundbrunnen\n10:00 Uhr S Lichtenrade\n\nWir treffen uns um 10 Uhr 
+ am S-Bahnhof Lichtenrade und wandern von dort gemeinsam Richtung Großziet
+ hen. Die Strecke ist etwa 5\,3 km lang.\n\nBitte denkt an festes Schuhwerk
+  und bei Bedarf an eine kleine Rucksackverpflegung. Am Ziel gibt es die M
+ öglichkeit\, beim Bäcker\, im Netto oder in Rudow in einem Restaurant de
+ n Ausflug gemeinsam ausklingen zu lassen.\n\nAnmeldung bei Volkmar Borkow 
+ unter Tel. 0172 429 14 14
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:quizabend-im-stadtteilzentrum-4facea27@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270129T180000
+DTEND;TZID=Europe/Berlin:20270129T210000
+SUMMARY:Quizabend im Stadtteilzentrum
+DESCRIPTION:Sie sind voller nützlicher oder auch weniger nützlicher Infor
+ mationen und haben Spaß daran? Wir auch! Kommen Sie und genießen das Ren
+ nen um das passende Wissen. Teams von 3 bis 6 Personen können sich im fre
+ undlichen Wettbewerb mit anderen messen. Sie können als ganzes Team oder 
+ als Einzelperson teilnehmen und sich mit anderen zusammenschließen. Der S
+ paß und die Schnelligkeit zählen!\nAnmeldung: Honeck21@gmail.com\nKosten
+ : 3 € /Termin
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Spielen
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:queer-bake-cake-96fc7e0e@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270131T120000
+DTEND;TZID=Europe/Berlin:20270131T170000
+SUMMARY:Queer Bake & Cake
+DESCRIPTION:Wir treffen uns sonntags in entspannter Runde zum crazy Backen 
+ und Kaffee-Klatschen. Gemeinsam probieren wir Rezepte aus\, werden kreativ
+  und lassen es uns anschließend bei Kaffee und Kuchen schmecken. Dabei st
+ ehen Spaß am Backen und der Austausch in der LGBTQ+ Community im Vordergr
+ und. Vertraute und neue Gesichter sind herzlich willkommen!\n\nTermine:\n\
+ n31.01.2027 – Neujahrsbacken\n18.07.2027 – Sommerfest im Garten\n03.10
+ .2027– Herbstbacken\n19.12.2027– Weihnachtsbäckerei\n\nWann: immer vo
+ n 12-17 Uhr\nUnkostenbeitrag 3€ p.P\nAnmeldung: queerbakeandcake@gmx.de 
+ oder Instagram @queerbakeandcake.de
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:modenschau-2b957560@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270203T143000
+DTEND;TZID=Europe/Berlin:20270203T160000
+SUMMARY:Modenschau
+DESCRIPTION:Die Textilhandlung Uhlig stellt ihrer neuen Kollektion für das
+  Jahr vor.\n\nAnmeldung: keine\nEintritt: 4 Euro (3 Euro)
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:fruehstueck-fuer-frauen-mit-den-6fca6d0c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270205T100000
+DTEND;TZID=Europe/Berlin:20270205T120000
+SUMMARY:Frühstück für Frauen mit den Stadtteilmüttern Pankow
+DESCRIPTION:Die Stadtteilmütter laden Euch herzlich zu einem Frühstück i
+ m Stadtteilzentrum ein. Es gibt viele Köstlichkeiten! Die Stadtteilmütte
+ r sprechen Arabisch und Kurdisch und helfen bei Fragen des Alltags\, der E
+ rziehung\, Kita und Schule und Integration. Spielmöglichkeiten für Kinde
+ r sind vorhanden.\n\nJeden 1. Freitag im Monat von 10-12:00 Uhr\n\nWann: i
+ mmer 10 - 12 Uhr\nWo: Bei gutem Wetter i m Garten\, sonst im Gartensaal\n\
+ nAnmeldung / Kosten: Ohne Anmeldung und k ostenlos.
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:filzen-fuer-gross-und-klein-392fcd7f@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270205T170000
+DTEND;TZID=Europe/Berlin:20270205T200000
+SUMMARY:Filzen für Groß und Klein
+DESCRIPTION:Filzen für Groß und Klein\n\nEin großer Haufen bunter Wolle\
+ , warmes Wasser\, Seife\, Freude am Handwerk – und schon entstehen die s
+ chönsten Dinge.\nDas Nassfilzen ist ein sehr altes Handwerk. Die Wolle ka
+ nn mit dieser Technik zu einem sehr festen und haltbaren Filz verarbeitet 
+ werden. In den Kursen könnt ihr Taschen\, Sitzkissen\, Kleidung\, Dekorat
+ ionen\, Spielzeuge und vieles mehr selber herstellen.\n\nDie Kurse sind f
+ ür Erwachsene und Kinder ab acht Jahren geeignet. Vorkenntnisse sind nich
+ t erforderlich.\n\nKosten:\n\nFreitags: 33€\nSonnabends: 45€\nbeide Ta
+ ge: 65€\nPreise inklusive Material\nErmäßigung auf Anfrage\n\nAnmeldun
+ g und Infos : Franziska 0177 3265082 (Ermäßigung auf Anfrage)
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:filzen-fuer-gross-und-klein-87acbf3a@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270206T110000
+DTEND;TZID=Europe/Berlin:20270206T160000
+SUMMARY:Filzen für Groß und Klein
+DESCRIPTION:Filzen für Groß und Klein\n\nEin großer Haufen bunter Wolle\
+ , warmes Wasser\, Seife\, Freude am Handwerk – und schon entstehen die s
+ chönsten Dinge.\nDas Nassfilzen ist ein sehr altes Handwerk. Die Wolle ka
+ nn mit dieser Technik zu einem sehr festen und haltbaren Filz verarbeitet 
+ werden. In den Kursen könnt ihr Taschen\, Sitzkissen\, Kleidung\, Dekorat
+ ionen\, Spielzeuge und vieles mehr selber herstellen.\n\nDie Kurse sind f
+ ür Erwachsene und Kinder ab acht Jahren geeignet. Vorkenntnisse sind nich
+ t erforderlich.\n\nKosten:\n\nFreitags: 33€\nSonnabends: 45€\nbeide Ta
+ ge: 65€\nPreise inklusive Material\nErmäßigung auf Anfrage\n\nAnmeldun
+ g und Infos : Franziska 0177 3265082 (Ermäßigung auf Anfrage)
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kraeuterwerkstatt-im-stadtteilzentrum-43ca131e@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270208T160000
+DTEND;TZID=Europe/Berlin:20270208T180000
+SUMMARY:Kräuterwerkstatt im Stadtteilzentrum
+DESCRIPTION:Die Kräuterpädagogin Claudia Scholz gibt in kleiner Runde ihr
+  Kräuterwissen weiter\, z. B. beim Kräuterspaziergang oder bei der Herst
+ ellung von Kräuterwasser\, Kräutersalz und Reinigungsmittel.\n\nDieses M
+ al lädt sie zu einem Kiezspaziergang mit Baumbestimmung im Winter um den 
+ Weißensee .\n\nTreffpunkt ist am Strandbad bereits 15.15 Uhr.\n\nUhrzeit:
+  16:00-18:00 Uhr im Gartensaal\nKursleiterin: Claudia Scholz\, Kräuterpä
+ dagogin\nKosten: 15 € einschließlich Material und Snack\nAnmeldung/Kont
+ akt: cla.h.scholz@gmail.com
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:faschingsdienstag-im-kiezcafe-d022d443@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270209T160000
+DTEND;TZID=Europe/Berlin:20270209T180000
+SUMMARY:Faschingsdienstag im Kiezcafé
+DESCRIPTION:Feiern Sie mit uns den Faschingsdienstag im Kiezcafé! Neben Ka
+ ffee und Kuchen gibt es natürlich auch leckere Pfannkuchen. Wer mag\, kan
+ n gerne verkleidet kommen. Wir freuen uns auf einen bunten und fröhlichen
+  Nachmittag!
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sprechen-zuhoeren-wir-wollen-s-def236b6@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270210T180000
+DTEND;TZID=Europe/Berlin:20270210T193000
+SUMMARY:Sprechen & Zuhören: Wir wollen´s wissen!
+DESCRIPTION:Thema: „Habe ich überhaupt noch etwas zu sagen? Wo kann ich 
+ mitreden – und wo nicht?“\n\nWie wollen wir miteinander leben? Was mus
+ s sich ändern – und wie können wir das gemeinsam angehen? Zwei Abende 
+ im Stadtteilzentrum\, an denen wir mit unseren Nachbar*innen ins Gespräch
+  kommen.\nWir reden miteinander statt übereinander. Jede*r bekommt gleich
+  viel Zeit zum Sprechen und Zuhören. Niemand wird bewertet. So entsteht R
+ aum für neue Gedanken und überraschende Perspektiven – und das Ganze b
+ leibt kurzweilig!\n\nFolgetermin am 10.3.27 mit dem Thema : „Wie geht's 
+ mir mit Menschen\, die anders denken als ich? Wo fängt Ausgrenzung an? Un
+ d was wünsche ich mir für das Zusammenleben in meiner Nachbarschaft?“ 
+ 18:00–19:30 Uhr\n\nKomm vorbei!\nWer weiß\, was entstehen kann\, wenn w
+ ir uns wirklich zuhören?\n\n„Sprechen & Zuhören“ ist ein moderiertes
+  Dialogformat von Mehr Demokratie e. V.
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:blutspende-des-drk-667bd3f7@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270212T110000
+DTEND;TZID=Europe/Berlin:20270212T150000
+SUMMARY:Blutspende des DRK
+DESCRIPTION:Blutspendeaktion des DRK-Blutspendedienstes.\nAnmeldung: www.dr
+ k-blutspende.de
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Blutspende
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:elvis-club-berlin-e-v-0b54f0b6@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270212T170000
+DTEND;TZID=Europe/Berlin:20270212T220000
+SUMMARY:Elvis Club Berlin e.V.
+DESCRIPTION:Der Club und seine Mitglieder setzen sich dafür ein\, dass Elv
+ is Presley – seine Musik und Filme – nicht in Vergessenheit geraten. M
+ onatliche Clubtreffen\, Vorstellung und Austausch von verschiedenen Neuers
+ cheinungen\, Büchern\, DVD’s u. a. Gäste sind bei freiem Eintritt will
+ kommen. Im Saal (OG).\n\nInformation: www.elvisclubberlin.de
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:machart-berlin-markt-fuer-design-58cd3402@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270214T120000
+DTEND;TZID=Europe/Berlin:20270214T170000
+SUMMARY:MachArt Berlin - Markt für Design\, DIY & Dialog
+DESCRIPTION:Was dich erwartet: Hochwertige Aussteller:innen\, Workshops & k
+ reative Formate\, Keine Massenware\, sondern Geschichten und eine offene\,
+  inspirierende Atmonspäre.\nWann: 12 – 17 Uhr im Saal\nVeranstalter: Ma
+ chArt Berlin\nAnmeldung/Information: info@machartberlin.de \, www.machartb
+ erlin.de
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Markt
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:offene-frage-und-austauschrunde-fuer-559bbdb5@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270216T150000
+DTEND;TZID=Europe/Berlin:20270216T170000
+SUMMARY:Offene Frage- und Austauschrunde für Mitglieder
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:fastenbrechen-im-stadtteilzentrum-e3b58536@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270217T183000
+DTEND;TZID=Europe/Berlin:20270217T200000
+SUMMARY:Fastenbrechen im Stadtteilzentrum
+DESCRIPTION:Wir feiern gemeinsam das Fastenbrechen (Ramadan) im Stadtteilze
+ ntrum Weißensee. Alle sind herzlich willkommen\, unabhängig von ihrer re
+ ligiösen Überzeugung. Jede:r bringt etwas zum gemeinsamen Essen mit. Spo
+ ntane Teilnahme möglich\, Rückfragen bei conny.weiland@frei-zeit-haus.de
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:feuerschalenmomente-im-garten-453b528b@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270218T140000
+DTEND;TZID=Europe/Berlin:20270218T160000
+SUMMARY:FEUERSCHALENMOMENTE im Garten
+DESCRIPTION:Freut euch auf einen gemütlichen Nachmittag im winterlichen Ga
+ rten und schöner Begegnungen.\n\nWenn es kalt wird\, genießen wir die be
+ sondere Atmosphäre am Feuer.\n\nKommt vorbei\, verbringt eine schöne gem
+ einsame Zeit mit uns und lasst uns zusammen die Natur genießen!
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:operndolmu-oper-im-koffer-raum-6160de0c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270224T170000
+SUMMARY:Operndolmuş – Oper im Koffer(raum)
+DESCRIPTION:Hadi Bakalım! Auf geht’s nach Weißensee\n\nWann immer es de
+ r Probenplan erlaubt\, macht sich ein Kleinbus\, vollgepackt mit Musiker* 
+ innen und Sänger* innen der Komischen Oper Berlin\, auf den Weg in die Be
+ rliner Kieze: der Operndolmuş – Oper im Koffer(raum). Dolmuş heißt au
+ f Türkisch Sammeltaxi. In Stadtteilzentren\, Gemeinderäumen und Hinterh
+ öfen bringt er eigens entwickelte Opernprogramme direkt zu den Menschen 
+ – und das kostenfrei. Die besondere Atmosphäre dieser Auftritte lässt 
+ sich „nicht kaufen – die kriegen Sie nur geschenkt“!\n\nIn „Hadi B
+ akalım! Auf geht’s!“ treffen Opernarien und Operettenmelodien auf tü
+ rkischen Pop und anatolischen Rock. Mal klingt es nach großer Oper\, mal 
+ nach einem Lied\, das man am liebsten gleich mitsingen möchte. Alles live
+  und ganz nah am Publikum.\n\nAm Mittwoch\, den 24. Februar 2027\, um 17 U
+ hr macht der Operndolmuş der Komischen Oper Berlin im Stadtteilzentrum We
+ ißensee Halt.\n\nOb ihr zum ersten Mal Oper hört oder schon lange gerne 
+ hingeht: Wir freuen uns auf euch!\n\nWeitere Informationen: Operndolmuş |
+  Komische Oper Berlin\n\nEintritt: frei
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+END:VCALENDAR

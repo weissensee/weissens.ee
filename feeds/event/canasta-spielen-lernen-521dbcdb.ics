@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:canasta-spielen-lernen-521dbcdb@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270114T160000
+DTEND;TZID=Europe/Berlin:20270114T180000
+SUMMARY:Canasta Spielen + Lernen
+DESCRIPTION:Canasta ist ein Kartenspiel aus der Rommé-Familie (meist für 
+ 4 Personen in zwei Teams\, aber auch zu zweit\, dritt oder sechst spielbar
+ )\, bei dem ihr Karten gleichen Werts sammelt\, auslegt und so schnell wie
+  möglich 5.000 Punkte erreicht.\n\nWir spielen und lernen gemeinsam\, all
+ e Altersgruppen sind willkommen!\n\nAlle weiteren Veranstaltungsdetails fi
+ nden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22&detail=
+ 301085
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://weissens.ee/#canasta-spielen-lernen-521dbcdb
+END:VEVENT
+END:VCALENDAR

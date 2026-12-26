@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:filzen-fuer-gross-und-klein-87acbf3a@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270206T110000
+DTEND;TZID=Europe/Berlin:20270206T160000
+SUMMARY:Filzen für Groß und Klein
+DESCRIPTION:Filzen für Groß und Klein\n\nEin großer Haufen bunter Wolle\
+ , warmes Wasser\, Seife\, Freude am Handwerk – und schon entstehen die s
+ chönsten Dinge.\nDas Nassfilzen ist ein sehr altes Handwerk. Die Wolle ka
+ nn mit dieser Technik zu einem sehr festen und haltbaren Filz verarbeitet 
+ werden. In den Kursen könnt ihr Taschen\, Sitzkissen\, Kleidung\, Dekorat
+ ionen\, Spielzeuge und vieles mehr selber herstellen.\n\nDie Kurse sind f
+ ür Erwachsene und Kinder ab acht Jahren geeignet. Vorkenntnisse sind nich
+ t erforderlich.\n\nKosten:\n\nFreitags: 33€\nSonnabends: 45€\nbeide Ta
+ ge: 65€\nPreise inklusive Material\nErmäßigung auf Anfrage\n\nAnmeldun
+ g und Infos : Franziska 0177 3265082 (Ermäßigung auf Anfrage)
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+END:VCALENDAR

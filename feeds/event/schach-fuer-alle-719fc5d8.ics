@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:schach-fuer-alle-719fc5d8@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270121T163000
+SUMMARY:Schach für alle!
+DESCRIPTION:*Aufruf: Hast du auch Lust ab und zu die Schachgruppe zu leiten
+ ? Melde dich gern bei uns\, wir suchen noch ehrenamtliche Unterstützung!*
+ \n\nAngebot für Anfänger_innen und Fortgeschrittene *aller Altersgruppen
+ *\n\nWir treffen uns in der Bibliothek um spannende Partien gegeneinander 
+ zu spielen und Neues zu lernen.\nDas Angebot hat einen ehrenamtlichen Leit
+ er der gerne seine Expertise mit euch teilt. Gespielt wird in der LernLoun
+ ge in der 2. Etage der Bibliothek\n\n*Anmeldung erwünscht* unter (030) 90
+ 295-3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\nAlle
+  weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/la
+ nd/kalender/index.php?c=22&detail=253702
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://weissens.ee/#schach-fuer-alle-719fc5d8
+END:VEVENT
+END:VCALENDAR

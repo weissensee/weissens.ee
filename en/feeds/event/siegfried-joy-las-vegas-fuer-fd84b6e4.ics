@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:siegfried-joy-las-vegas-fuer-fd84b6e4@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270613T150000
+SUMMARY:Siegfried & Joy Las Vegas für Kinder
+DESCRIPTION:Fabelhafte Tricks\, verblüffende Geschichten und ganz viel Cha
+ rme\, Witz und Liebe für Magie: Die Auftritte von Siegfried & Joy zeigen\
+ , dass Zauberkunst alles andere als eingestaubt ist\, sondern riesigen Spa
+ ß macht. Ihre Auftritte sorgen nicht nur in den Theatern der Welt oder im
+  Internet für große Augen – auch bei ihrer Familienshow nehmen die bei
+ den Berliner Magier alle Generationen mit auf eine glitzernde Reise. Ob ju
+ ng oder alt\, ob früh oder spät: Wenn Siegfried & Joy ihre Illusionen pr
+ äsentieren und für mitreißende Interaktion bei groß und klein sorgen\,
+  bleibt niemand mit Zweifeln an der Magie zurück!\n\nHomepage:\n\nhttps:/
+ /siegfriedandjoy.de\n\nSocial Media:\n\nhttps://www.instagram.com/siegfrie
+ dundjoy/\n\nhttps://www.facebook.com/siegfriedundjoy\nVorverkauf\n[maxbutt
+ on id="1" url="https://shop.siegfriedandjoy.de/product/104361/siegfried-jo
+ y-freilichtbuehne-weissensee-berlin-am-13-06-2027"]
+LOCATION:Große Bühne\, Große Seestraße 10\, Berlin-Weißensee\, Berlin\
+ , 13086\, Deutschland
+CATEGORIES:Kultur
+URL:https://freilichtbuehne-weissensee.de/events/siegfried-joy-las-vegas-fu
+ er-kinder/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,378 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:weissens.ee – Markt
+X-WR-CALDESC:The events calendar for Berlin-Weißensee. Find markets\, conc
+ erts\, workshops and more in your neighbourhood.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20250330T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20251026T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:hansamarkt-troedelmarkt-weissensee-8a954a88@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261227T090000
+DTEND;TZID=Europe/Berlin:20261227T160000
+SUMMARY:HansaMarkt – Trödelmarkt Weißensee
+DESCRIPTION:Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. F
+ ür Besucher 9–16 Uhr.
+LOCATION:HansaMarkt – Trödelmarkt Weißensee\, Hansastraße 188\, 13088 
+ Berlin
+CATEGORIES:Markt
+URL:https://www.hansamarkt.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenmarkt-antonplatz-a105fc8f@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261229T090000
+DTEND;TZID=Europe/Berlin:20261229T180000
+SUMMARY:Wochenmarkt Antonplatz
+DESCRIPTION:Wochenmarkt auf dem Antonplatz\, dienstags und freitags. An Fei
+ ertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter be
+ stätigt).
+LOCATION:Wochenmarkt Antonplatz\, Antonplatz\, 13086 Berlin
+CATEGORIES:Markt
+URL:https://www.openstreetmap.org/node/12356318726
+END:VEVENT
+BEGIN:VEVENT
+UID:hansamarkt-troedelmarkt-weissensee-cc9be30b@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270103T090000
+DTEND;TZID=Europe/Berlin:20270103T160000
+SUMMARY:HansaMarkt – Trödelmarkt Weißensee
+DESCRIPTION:Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. F
+ ür Besucher 9–16 Uhr.
+LOCATION:HansaMarkt – Trödelmarkt Weißensee\, Hansastraße 188\, 13088 
+ Berlin
+CATEGORIES:Markt
+URL:https://www.hansamarkt.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenmarkt-antonplatz-5c2e006e@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270105T090000
+DTEND;TZID=Europe/Berlin:20270105T180000
+SUMMARY:Wochenmarkt Antonplatz
+DESCRIPTION:Wochenmarkt auf dem Antonplatz\, dienstags und freitags. An Fei
+ ertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter be
+ stätigt).
+LOCATION:Wochenmarkt Antonplatz\, Antonplatz\, 13086 Berlin
+CATEGORIES:Markt
+URL:https://www.openstreetmap.org/node/12356318726
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenmarkt-antonplatz-e1fb135d@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270108T090000
+DTEND;TZID=Europe/Berlin:20270108T180000
+SUMMARY:Wochenmarkt Antonplatz
+DESCRIPTION:Wochenmarkt auf dem Antonplatz\, dienstags und freitags. An Fei
+ ertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter be
+ stätigt).
+LOCATION:Wochenmarkt Antonplatz\, Antonplatz\, 13086 Berlin
+CATEGORIES:Markt
+URL:https://www.openstreetmap.org/node/12356318726
+END:VEVENT
+BEGIN:VEVENT
+UID:hansamarkt-troedelmarkt-weissensee-4aa148dd@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270110T090000
+DTEND;TZID=Europe/Berlin:20270110T160000
+SUMMARY:HansaMarkt – Trödelmarkt Weißensee
+DESCRIPTION:Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. F
+ ür Besucher 9–16 Uhr.
+LOCATION:HansaMarkt – Trödelmarkt Weißensee\, Hansastraße 188\, 13088 
+ Berlin
+CATEGORIES:Markt
+URL:https://www.hansamarkt.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenmarkt-antonplatz-1efc7780@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270112T090000
+DTEND;TZID=Europe/Berlin:20270112T180000
+SUMMARY:Wochenmarkt Antonplatz
+DESCRIPTION:Wochenmarkt auf dem Antonplatz\, dienstags und freitags. An Fei
+ ertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter be
+ stätigt).
+LOCATION:Wochenmarkt Antonplatz\, Antonplatz\, 13086 Berlin
+CATEGORIES:Markt
+URL:https://www.openstreetmap.org/node/12356318726
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenmarkt-antonplatz-bd082235@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270115T090000
+DTEND;TZID=Europe/Berlin:20270115T180000
+SUMMARY:Wochenmarkt Antonplatz
+DESCRIPTION:Wochenmarkt auf dem Antonplatz\, dienstags und freitags. An Fei
+ ertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter be
+ stätigt).
+LOCATION:Wochenmarkt Antonplatz\, Antonplatz\, 13086 Berlin
+CATEGORIES:Markt
+URL:https://www.openstreetmap.org/node/12356318726
+END:VEVENT
+BEGIN:VEVENT
+UID:hansamarkt-troedelmarkt-weissensee-39376b60@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270117T090000
+DTEND;TZID=Europe/Berlin:20270117T160000
+SUMMARY:HansaMarkt – Trödelmarkt Weißensee
+DESCRIPTION:Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. F
+ ür Besucher 9–16 Uhr.
+LOCATION:HansaMarkt – Trödelmarkt Weißensee\, Hansastraße 188\, 13088 
+ Berlin
+CATEGORIES:Markt
+URL:https://www.hansamarkt.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenmarkt-antonplatz-17d5ba7e@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270119T090000
+DTEND;TZID=Europe/Berlin:20270119T180000
+SUMMARY:Wochenmarkt Antonplatz
+DESCRIPTION:Wochenmarkt auf dem Antonplatz\, dienstags und freitags. An Fei
+ ertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter be
+ stätigt).
+LOCATION:Wochenmarkt Antonplatz\, Antonplatz\, 13086 Berlin
+CATEGORIES:Markt
+URL:https://www.openstreetmap.org/node/12356318726
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenmarkt-antonplatz-ded690b6@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270122T090000
+DTEND;TZID=Europe/Berlin:20270122T180000
+SUMMARY:Wochenmarkt Antonplatz
+DESCRIPTION:Wochenmarkt auf dem Antonplatz\, dienstags und freitags. An Fei
+ ertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter be
+ stätigt).
+LOCATION:Wochenmarkt Antonplatz\, Antonplatz\, 13086 Berlin
+CATEGORIES:Markt
+URL:https://www.openstreetmap.org/node/12356318726
+END:VEVENT
+BEGIN:VEVENT
+UID:hansamarkt-troedelmarkt-weissensee-cfb07634@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270124T090000
+DTEND;TZID=Europe/Berlin:20270124T160000
+SUMMARY:HansaMarkt – Trödelmarkt Weißensee
+DESCRIPTION:Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. F
+ ür Besucher 9–16 Uhr.
+LOCATION:HansaMarkt – Trödelmarkt Weißensee\, Hansastraße 188\, 13088 
+ Berlin
+CATEGORIES:Markt
+URL:https://www.hansamarkt.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenmarkt-antonplatz-2ce90068@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270126T090000
+DTEND;TZID=Europe/Berlin:20270126T180000
+SUMMARY:Wochenmarkt Antonplatz
+DESCRIPTION:Wochenmarkt auf dem Antonplatz\, dienstags und freitags. An Fei
+ ertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter be
+ stätigt).
+LOCATION:Wochenmarkt Antonplatz\, Antonplatz\, 13086 Berlin
+CATEGORIES:Markt
+URL:https://www.openstreetmap.org/node/12356318726
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenmarkt-antonplatz-d07383fe@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270129T090000
+DTEND;TZID=Europe/Berlin:20270129T180000
+SUMMARY:Wochenmarkt Antonplatz
+DESCRIPTION:Wochenmarkt auf dem Antonplatz\, dienstags und freitags. An Fei
+ ertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter be
+ stätigt).
+LOCATION:Wochenmarkt Antonplatz\, Antonplatz\, 13086 Berlin
+CATEGORIES:Markt
+URL:https://www.openstreetmap.org/node/12356318726
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenmarkt-antonplatz-d9ec0bba@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270202T090000
+DTEND;TZID=Europe/Berlin:20270202T180000
+SUMMARY:Wochenmarkt Antonplatz
+DESCRIPTION:Wochenmarkt auf dem Antonplatz\, dienstags und freitags. An Fei
+ ertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter be
+ stätigt).
+LOCATION:Wochenmarkt Antonplatz\, Antonplatz\, 13086 Berlin
+CATEGORIES:Markt
+URL:https://www.openstreetmap.org/node/12356318726
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenmarkt-antonplatz-12196e0d@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270205T090000
+DTEND;TZID=Europe/Berlin:20270205T180000
+SUMMARY:Wochenmarkt Antonplatz
+DESCRIPTION:Wochenmarkt auf dem Antonplatz\, dienstags und freitags. An Fei
+ ertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter be
+ stätigt).
+LOCATION:Wochenmarkt Antonplatz\, Antonplatz\, 13086 Berlin
+CATEGORIES:Markt
+URL:https://www.openstreetmap.org/node/12356318726
+END:VEVENT
+BEGIN:VEVENT
+UID:hansamarkt-troedelmarkt-weissensee-8f27702b@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270207T090000
+DTEND;TZID=Europe/Berlin:20270207T160000
+SUMMARY:HansaMarkt – Trödelmarkt Weißensee
+DESCRIPTION:Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. F
+ ür Besucher 9–16 Uhr.
+LOCATION:HansaMarkt – Trödelmarkt Weißensee\, Hansastraße 188\, 13088 
+ Berlin
+CATEGORIES:Markt
+URL:https://www.hansamarkt.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenmarkt-antonplatz-2e6619f3@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270209T090000
+DTEND;TZID=Europe/Berlin:20270209T180000
+SUMMARY:Wochenmarkt Antonplatz
+DESCRIPTION:Wochenmarkt auf dem Antonplatz\, dienstags und freitags. An Fei
+ ertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter be
+ stätigt).
+LOCATION:Wochenmarkt Antonplatz\, Antonplatz\, 13086 Berlin
+CATEGORIES:Markt
+URL:https://www.openstreetmap.org/node/12356318726
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenmarkt-antonplatz-003bf8c8@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270212T090000
+DTEND;TZID=Europe/Berlin:20270212T180000
+SUMMARY:Wochenmarkt Antonplatz
+DESCRIPTION:Wochenmarkt auf dem Antonplatz\, dienstags und freitags. An Fei
+ ertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter be
+ stätigt).
+LOCATION:Wochenmarkt Antonplatz\, Antonplatz\, 13086 Berlin
+CATEGORIES:Markt
+URL:https://www.openstreetmap.org/node/12356318726
+END:VEVENT
+BEGIN:VEVENT
+UID:hansamarkt-troedelmarkt-weissensee-95977364@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270214T090000
+DTEND;TZID=Europe/Berlin:20270214T160000
+SUMMARY:HansaMarkt – Trödelmarkt Weißensee
+DESCRIPTION:Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. F
+ ür Besucher 9–16 Uhr.
+LOCATION:HansaMarkt – Trödelmarkt Weißensee\, Hansastraße 188\, 13088 
+ Berlin
+CATEGORIES:Markt
+URL:https://www.hansamarkt.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:machart-berlin-markt-fuer-design-58cd3402@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270214T120000
+DTEND;TZID=Europe/Berlin:20270214T170000
+SUMMARY:MachArt Berlin - Markt für Design\, DIY & Dialog
+DESCRIPTION:Was dich erwartet: Hochwertige Aussteller:innen\, Workshops & k
+ reative Formate\, Keine Massenware\, sondern Geschichten und eine offene\,
+  inspirierende Atmonspäre.\nWann: 12 – 17 Uhr im Saal\nVeranstalter: Ma
+ chArt Berlin\nAnmeldung/Information: info@machartberlin.de \, www.machartb
+ erlin.de
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Markt
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenmarkt-antonplatz-83a21143@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270216T090000
+DTEND;TZID=Europe/Berlin:20270216T180000
+SUMMARY:Wochenmarkt Antonplatz
+DESCRIPTION:Wochenmarkt auf dem Antonplatz\, dienstags und freitags. An Fei
+ ertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter be
+ stätigt).
+LOCATION:Wochenmarkt Antonplatz\, Antonplatz\, 13086 Berlin
+CATEGORIES:Markt
+URL:https://www.openstreetmap.org/node/12356318726
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenmarkt-antonplatz-3b38dd99@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270219T090000
+DTEND;TZID=Europe/Berlin:20270219T180000
+SUMMARY:Wochenmarkt Antonplatz
+DESCRIPTION:Wochenmarkt auf dem Antonplatz\, dienstags und freitags. An Fei
+ ertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter be
+ stätigt).
+LOCATION:Wochenmarkt Antonplatz\, Antonplatz\, 13086 Berlin
+CATEGORIES:Markt
+URL:https://www.openstreetmap.org/node/12356318726
+END:VEVENT
+BEGIN:VEVENT
+UID:hansamarkt-troedelmarkt-weissensee-b94c6ae2@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270221T090000
+DTEND;TZID=Europe/Berlin:20270221T160000
+SUMMARY:HansaMarkt – Trödelmarkt Weißensee
+DESCRIPTION:Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. F
+ ür Besucher 9–16 Uhr.
+LOCATION:HansaMarkt – Trödelmarkt Weißensee\, Hansastraße 188\, 13088 
+ Berlin
+CATEGORIES:Markt
+URL:https://www.hansamarkt.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenmarkt-antonplatz-c59c4cf8@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270223T090000
+DTEND;TZID=Europe/Berlin:20270223T180000
+SUMMARY:Wochenmarkt Antonplatz
+DESCRIPTION:Wochenmarkt auf dem Antonplatz\, dienstags und freitags. An Fei
+ ertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter be
+ stätigt).
+LOCATION:Wochenmarkt Antonplatz\, Antonplatz\, 13086 Berlin
+CATEGORIES:Markt
+URL:https://www.openstreetmap.org/node/12356318726
+END:VEVENT
+END:VCALENDAR

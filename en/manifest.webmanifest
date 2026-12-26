@@ -1,0 +1,18 @@
+{
+  "background_color": "#17383D",
+  "description": "The events calendar for Berlin-Weißensee. Find markets, concerts, workshops and more in your neighbourhood.",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "../favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "lang": "en",
+  "name": "weissens.ee – Events in Weißensee",
+  "scope": "../",
+  "short_name": "weissens.ee",
+  "start_url": "./",
+  "theme_color": "#17383D"
+}

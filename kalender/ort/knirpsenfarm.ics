@@ -1,0 +1,317 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:weissens.ee – Kinderbauernhof Knirpsenfarm
+X-WR-CALDESC:Der Event-Kalender für Berlin-Weißensee. Finde Märkte\, Kon
+ zerte\, Workshops und mehr in deinem Kiez.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20250330T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20251026T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:kinderbauernhof-knirpsenfarm-geoeffnet-fbe4fdd8@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261226T090000
+DTEND;TZID=Europe/Berlin:20261226T160000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderbauernhof-knirpsenfarm-geoeffnet-d2b823be@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261227T090000
+DTEND;TZID=Europe/Berlin:20261227T160000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-7b972468123098f5@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T090000
+DTEND;TZID=Europe/Berlin:20261228T163000
+RRULE:FREQ=DAILY;COUNT=59
+EXDATE;TZID=Europe/Berlin:20270101T090000,20270102T090000,20270103T090000,2
+ 0270109T090000,20270110T090000,20270116T090000,20270117T090000,20270123T09
+ 0000,20270124T090000,20270130T090000,20270131T090000,20270206T090000,20270
+ 207T090000,20270213T090000,20270214T090000,20270220T090000,20270221T090000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr\, W
+ ochenende und Feiertage 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderbauernhof-knirpsenfarm-geoeffnet-40530342@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270101T090000
+DTEND;TZID=Europe/Berlin:20270101T160000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderbauernhof-knirpsenfarm-geoeffnet-d549ebe3@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270102T090000
+DTEND;TZID=Europe/Berlin:20270102T160000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderbauernhof-knirpsenfarm-geoeffnet-1a84f385@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270103T090000
+DTEND;TZID=Europe/Berlin:20270103T160000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderbauernhof-knirpsenfarm-geoeffnet-8c4e5c34@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270109T090000
+DTEND;TZID=Europe/Berlin:20270109T160000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderbauernhof-knirpsenfarm-geoeffnet-869417cd@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270110T090000
+DTEND;TZID=Europe/Berlin:20270110T160000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderbauernhof-knirpsenfarm-geoeffnet-e14640ae@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270116T090000
+DTEND;TZID=Europe/Berlin:20270116T160000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderbauernhof-knirpsenfarm-geoeffnet-b9159d4f@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270117T090000
+DTEND;TZID=Europe/Berlin:20270117T160000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderbauernhof-knirpsenfarm-geoeffnet-2c18e9b4@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270123T090000
+DTEND;TZID=Europe/Berlin:20270123T160000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderbauernhof-knirpsenfarm-geoeffnet-0a74328d@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270124T090000
+DTEND;TZID=Europe/Berlin:20270124T160000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderbauernhof-knirpsenfarm-geoeffnet-2170889a@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270130T090000
+DTEND;TZID=Europe/Berlin:20270130T160000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderbauernhof-knirpsenfarm-geoeffnet-390b7f66@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270131T090000
+DTEND;TZID=Europe/Berlin:20270131T160000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderbauernhof-knirpsenfarm-geoeffnet-79aaaa20@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270206T090000
+DTEND;TZID=Europe/Berlin:20270206T160000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderbauernhof-knirpsenfarm-geoeffnet-5839a05e@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270207T090000
+DTEND;TZID=Europe/Berlin:20270207T160000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderbauernhof-knirpsenfarm-geoeffnet-08d6f895@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270213T090000
+DTEND;TZID=Europe/Berlin:20270213T160000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderbauernhof-knirpsenfarm-geoeffnet-e39e645c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270214T090000
+DTEND;TZID=Europe/Berlin:20270214T160000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderbauernhof-knirpsenfarm-geoeffnet-8e43368e@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270220T090000
+DTEND;TZID=Europe/Berlin:20270220T160000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:kinderbauernhof-knirpsenfarm-geoeffnet-3d444553@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270221T090000
+DTEND;TZID=Europe/Berlin:20270221T160000
+SUMMARY:Kinderbauernhof Knirpsenfarm geöffnet
+DESCRIPTION:Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erl
+ eben. Ein Projekt des Malchower Grashüpfer e.V.\, finanziert über Spende
+ n.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.
+LOCATION:Kinderbauernhof Knirpsenfarm\, Malchower Chaussee 2\, 13051 Berlin
+CATEGORIES:Natur
+URL:https://knirpsenfarm-berlin.de/
+END:VEVENT
+END:VCALENDAR

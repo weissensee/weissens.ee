@@ -1,0 +1,320 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:weissens.ee – Nachbarschaft
+X-WR-CALDESC:Der Event-Kalender für Berlin-Weißensee. Finde Märkte\, Kon
+ zerte\, Workshops und mehr in deinem Kiez.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20250330T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20251026T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:mittagstisch-fuer-alle-1e4923cf@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T120000
+DTEND;TZID=Europe/Berlin:20261228T133000
+SUMMARY:Mittagstisch für alle
+DESCRIPTION:Kommen Sie vorbei und genießen Sie eine warme Suppe. Wir laden
+  alle Nachbar*innen zum Mittagstisch ein.\nMontag von 12 - 13.30 Uhr im Sa
+ al (OG)\nKostenbeitrag: 1 €\, Ermäßigung möglich\nAnmeldung: nicht er
+ forderlich
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kiezspaziergaenge-in-weissensee-e06468e1@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261229T143000
+DTEND;TZID=Europe/Berlin:20261229T154500
+SUMMARY:Kiezspaziergänge in Weißensee
+DESCRIPTION:Gemeinsam statt allein unterwegs sein! Bei unseren Spaziergäng
+ en entdecken wir Weißensee\, genießen die frische Luft und bleiben gemei
+ nsam in Bewegung. In entspannter Atmosphäre ist Zeit für nette Gespräch
+ e\, neue Begegnungen und kleine Entdeckungen im Kiez. Wer mag\, kann den N
+ achmittag anschließend ab 16 Uhr bei Kaffee und Kuchen im Kiezcafé auskl
+ ingen lassen.\n\nWann: Jeden Dienstag\, 14:30–15:30/15:45 Uhr\nTreffpunk
+ t: 14:15 Uhr im Garten des Stadtteilzentrums\nOhne Anmeldung – einfach v
+ orbeikommen!
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kiezcafe-41d9f632@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261229T160000
+DTEND;TZID=Europe/Berlin:20261229T180000
+SUMMARY:Kiezcafé
+DESCRIPTION:Unser wöchentliches Café ist ein offener Treffpunkt für alle
+  aus der Nachbarschaft. Hier könnt ihr neue Leute kennenlernen\, Freund*i
+ nnen treffen oder einfach entspannt den Nachmittag genießen.\n\nVor Ort g
+ ibt es Kaffee und Kuchen in unserem gemütlichen Saal. Außerdem könnt Ih
+ r Spiele für Groß und Klein ausleihen.\n\nKommt vorbei\, wir freuen uns 
+ auf Euch!\n\nWann: Jeden Dienstag von 16 - 18 Uhr\n\nWo: Im Saal
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mittagstisch-fuer-alle-df4d19da@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270104T120000
+DTEND;TZID=Europe/Berlin:20270104T133000
+SUMMARY:Mittagstisch für alle
+DESCRIPTION:Kommen Sie vorbei und genießen Sie eine warme Suppe. Wir laden
+  alle Nachbar*innen zum Mittagstisch ein.\nMontag von 12 - 13.30 Uhr im Sa
+ al (OG)\nKostenbeitrag: 1 €\, Ermäßigung möglich\nAnmeldung: nicht er
+ forderlich
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kiezspaziergaenge-in-weissensee-2425249c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270105T143000
+DTEND;TZID=Europe/Berlin:20270105T154500
+SUMMARY:Kiezspaziergänge in Weißensee
+DESCRIPTION:Gemeinsam statt allein unterwegs sein! Bei unseren Spaziergäng
+ en entdecken wir Weißensee\, genießen die frische Luft und bleiben gemei
+ nsam in Bewegung. In entspannter Atmosphäre ist Zeit für nette Gespräch
+ e\, neue Begegnungen und kleine Entdeckungen im Kiez. Wer mag\, kann den N
+ achmittag anschließend ab 16 Uhr bei Kaffee und Kuchen im Kiezcafé auskl
+ ingen lassen.\n\nWann: Jeden Dienstag\, 14:30–15:30/15:45 Uhr\nTreffpunk
+ t: 14:15 Uhr im Garten des Stadtteilzentrums\nOhne Anmeldung – einfach v
+ orbeikommen!
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:kiezcafe-087bb85a@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270105T160000
+DTEND;TZID=Europe/Berlin:20270105T180000
+SUMMARY:Kiezcafé
+DESCRIPTION:Unser wöchentliches Café ist ein offener Treffpunkt für alle
+  aus der Nachbarschaft. Hier könnt ihr neue Leute kennenlernen\, Freund*i
+ nnen treffen oder einfach entspannt den Nachmittag genießen.\n\nVor Ort g
+ ibt es Kaffee und Kuchen in unserem gemütlichen Saal. Außerdem könnt Ih
+ r Spiele für Groß und Klein ausleihen.\n\nKommt vorbei\, wir freuen uns 
+ auf Euch!\n\nWann: Jeden Dienstag von 16 - 18 Uhr\n\nWo: Im Saal
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:fruehstueck-fuer-frauen-mit-den-2e7310ab@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270108T100000
+DTEND;TZID=Europe/Berlin:20270108T120000
+SUMMARY:Frühstück für Frauen mit den Stadtteilmüttern Pankow
+DESCRIPTION:Die Stadtteilmütter laden Euch herzlich zu einem Frühstück i
+ m Stadtteilzentrum ein. Es gibt viele Köstlichkeiten! Die Stadtteilmütte
+ r sprechen Arabisch und Kurdisch und helfen bei Fragen des Alltags\, der E
+ rziehung\, Kita und Schule und Integration. Spielmöglichkeiten für Kinde
+ r sind vorhanden.\n\nNächster Termin: 05.02.27 immer 10 - 12 Uhr\nWeitere
+  Termine folgen\n\nWo: Bei gutem Wetter i m Garten\, sonst im Gartensaal\n
+ \nAnmeldung / Kosten: Ohne Anmeldung und k ostenlos.
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:elvis-club-berlin-e-v-7da22547@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270108T170000
+DTEND;TZID=Europe/Berlin:20270108T220000
+SUMMARY:Elvis Club Berlin e.V.
+DESCRIPTION:Der Club und seine Mitglieder setzen sich dafür ein\, dass Elv
+ is Presley – seine Musik und Filme – nicht in Vergessenheit geraten. M
+ onatliche Clubtreffen\, Vorstellung und Austausch von verschiedenen Neuers
+ cheinungen\, Büchern\, DVD’s u. a. Gäste sind bei freiem Eintritt will
+ kommen. Im Saal (OG).\n\nInformation: www.elvisclubberlin.de
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:feuerschalenmomente-im-garten-824dd752@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270114T140000
+DTEND;TZID=Europe/Berlin:20270114T160000
+SUMMARY:FEUERSCHALENMOMENTE im Garten
+DESCRIPTION:Freut euch auf einen gemütlichen Nachmittag im winterlichen Ga
+ rten und schöner Begegnungen.\n\nWenn es kalt wird\, genießen wir die be
+ sondere Atmosphäre am Feuer.\n\nKommt vorbei\, verbringt eine schöne gem
+ einsame Zeit mit uns und lasst uns zusammen die Natur genießen!
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mit-der-freizeithaus-wandergruppe-unterw-77a70d5f@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270128T100000
+SUMMARY:Mit der FreiZeitHaus-Wandergruppe unterwegs!
+DESCRIPTION:S Lichtenrade nach Großziethen Etappe 22\n\nTreffpunkt:\n9:20 
+ Uhr S Gesundbrunnen\n10:00 Uhr S Lichtenrade\n\nWir treffen uns um 10 Uhr 
+ am S-Bahnhof Lichtenrade und wandern von dort gemeinsam Richtung Großziet
+ hen. Die Strecke ist etwa 5\,3 km lang.\n\nBitte denkt an festes Schuhwerk
+  und bei Bedarf an eine kleine Rucksackverpflegung. Am Ziel gibt es die M
+ öglichkeit\, beim Bäcker\, im Netto oder in Rudow in einem Restaurant de
+ n Ausflug gemeinsam ausklingen zu lassen.\n\nAnmeldung bei Volkmar Borkow 
+ unter Tel. 0172 429 14 14
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:queer-bake-cake-96fc7e0e@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270131T120000
+DTEND;TZID=Europe/Berlin:20270131T170000
+SUMMARY:Queer Bake & Cake
+DESCRIPTION:Wir treffen uns sonntags in entspannter Runde zum crazy Backen 
+ und Kaffee-Klatschen. Gemeinsam probieren wir Rezepte aus\, werden kreativ
+  und lassen es uns anschließend bei Kaffee und Kuchen schmecken. Dabei st
+ ehen Spaß am Backen und der Austausch in der LGBTQ+ Community im Vordergr
+ und. Vertraute und neue Gesichter sind herzlich willkommen!\n\nTermine:\n\
+ n31.01.2027 – Neujahrsbacken\n18.07.2027 – Sommerfest im Garten\n03.10
+ .2027– Herbstbacken\n19.12.2027– Weihnachtsbäckerei\n\nWann: immer vo
+ n 12-17 Uhr\nUnkostenbeitrag 3€ p.P\nAnmeldung: queerbakeandcake@gmx.de 
+ oder Instagram @queerbakeandcake.de
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:modenschau-2b957560@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270203T143000
+DTEND;TZID=Europe/Berlin:20270203T160000
+SUMMARY:Modenschau
+DESCRIPTION:Die Textilhandlung Uhlig stellt ihrer neuen Kollektion für das
+  Jahr vor.\n\nAnmeldung: keine\nEintritt: 4 Euro (3 Euro)
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:fruehstueck-fuer-frauen-mit-den-6fca6d0c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270205T100000
+DTEND;TZID=Europe/Berlin:20270205T120000
+SUMMARY:Frühstück für Frauen mit den Stadtteilmüttern Pankow
+DESCRIPTION:Die Stadtteilmütter laden Euch herzlich zu einem Frühstück i
+ m Stadtteilzentrum ein. Es gibt viele Köstlichkeiten! Die Stadtteilmütte
+ r sprechen Arabisch und Kurdisch und helfen bei Fragen des Alltags\, der E
+ rziehung\, Kita und Schule und Integration. Spielmöglichkeiten für Kinde
+ r sind vorhanden.\n\nJeden 1. Freitag im Monat von 10-12:00 Uhr\n\nWann: i
+ mmer 10 - 12 Uhr\nWo: Bei gutem Wetter i m Garten\, sonst im Gartensaal\n\
+ nAnmeldung / Kosten: Ohne Anmeldung und k ostenlos.
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sprechen-zuhoeren-wir-wollen-s-def236b6@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270210T180000
+DTEND;TZID=Europe/Berlin:20270210T193000
+SUMMARY:Sprechen & Zuhören: Wir wollen´s wissen!
+DESCRIPTION:Thema: „Habe ich überhaupt noch etwas zu sagen? Wo kann ich 
+ mitreden – und wo nicht?“\n\nWie wollen wir miteinander leben? Was mus
+ s sich ändern – und wie können wir das gemeinsam angehen? Zwei Abende 
+ im Stadtteilzentrum\, an denen wir mit unseren Nachbar*innen ins Gespräch
+  kommen.\nWir reden miteinander statt übereinander. Jede*r bekommt gleich
+  viel Zeit zum Sprechen und Zuhören. Niemand wird bewertet. So entsteht R
+ aum für neue Gedanken und überraschende Perspektiven – und das Ganze b
+ leibt kurzweilig!\n\nFolgetermin am 10.3.27 mit dem Thema : „Wie geht's 
+ mir mit Menschen\, die anders denken als ich? Wo fängt Ausgrenzung an? Un
+ d was wünsche ich mir für das Zusammenleben in meiner Nachbarschaft?“ 
+ 18:00–19:30 Uhr\n\nKomm vorbei!\nWer weiß\, was entstehen kann\, wenn w
+ ir uns wirklich zuhören?\n\n„Sprechen & Zuhören“ ist ein moderiertes
+  Dialogformat von Mehr Demokratie e. V.
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:elvis-club-berlin-e-v-0b54f0b6@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270212T170000
+DTEND;TZID=Europe/Berlin:20270212T220000
+SUMMARY:Elvis Club Berlin e.V.
+DESCRIPTION:Der Club und seine Mitglieder setzen sich dafür ein\, dass Elv
+ is Presley – seine Musik und Filme – nicht in Vergessenheit geraten. M
+ onatliche Clubtreffen\, Vorstellung und Austausch von verschiedenen Neuers
+ cheinungen\, Büchern\, DVD’s u. a. Gäste sind bei freiem Eintritt will
+ kommen. Im Saal (OG).\n\nInformation: www.elvisclubberlin.de
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:offene-frage-und-austauschrunde-fuer-559bbdb5@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270216T150000
+DTEND;TZID=Europe/Berlin:20270216T170000
+SUMMARY:Offene Frage- und Austauschrunde für Mitglieder
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:feuerschalenmomente-im-garten-453b528b@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270218T140000
+DTEND;TZID=Europe/Berlin:20270218T160000
+SUMMARY:FEUERSCHALENMOMENTE im Garten
+DESCRIPTION:Freut euch auf einen gemütlichen Nachmittag im winterlichen Ga
+ rten und schöner Begegnungen.\n\nWenn es kalt wird\, genießen wir die be
+ sondere Atmosphäre am Feuer.\n\nKommt vorbei\, verbringt eine schöne gem
+ einsame Zeit mit uns und lasst uns zusammen die Natur genießen!
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+END:VCALENDAR

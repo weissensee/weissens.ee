@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:montags-spielrunde-346aea9a@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270201T160000
+DTEND;TZID=Europe/Berlin:20270201T180000
+SUMMARY:Montags-Spielrunde
+DESCRIPTION:*Am 21.12. macht das Angebot Winterpause :)*\n*Nächster Termin
+ : 04.01.27*\n\nHast du Lust auf einen gemütlichen Nachmittag in guter Ges
+ ellschaft? Egal ob Klassiker oder moderne Strategiespiele - bei uns kommen
+  alle auf ihre Kosten!\n\n*Was euch erwartet:*\n- *für Erwachsene*: Spann
+ ende Gesellschaftsspiele und neue Kontakte\n- *für Familien und Kinder*: 
+ Pädagogisch wertvolle Spiele\, die Spaß machen und fördern\n- *für all
+ e Generationen*: Jung und alt spielen gemeinsam - für einen lebendigen Au
+ stausch\n\nUnser Angebot: Wir nutzen Spiele aus unserem vielfältigen Bibl
+ iotheksbestand. Gerne könnt ihr aber auch euer eigenes Lieblingsspiel mit
+ bringen und mit anderen teilen!\n\nKommt einfach vorbei - wir freuen uns a
+ uf euch!\n\n*Jeden 1. und 3. Montag in der KreativLounge in der 1. Etage d
+ er Bibliothek*\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nht
+ tps://www.berlin.de/land/kalender/index.php?c=22&detail=279082
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://weissens.ee/#montags-spielrunde-346aea9a
+END:VEVENT
+END:VCALENDAR

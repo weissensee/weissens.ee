@@ -1,0 +1,134 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:weissens.ee – Spielen
+X-WR-CALDESC:Der Event-Kalender für Berlin-Weißensee. Finde Märkte\, Kon
+ zerte\, Workshops und mehr in deinem Kiez.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20250330T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20251026T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:indoorspielplatz-0-bis-3-jaehrige-b67d61bd@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T100000
+DTEND;TZID=Europe/Berlin:20261228T130000
+SUMMARY:Indoorspielplatz (0- bis 3-Jährige)
+DESCRIPTION:Kinder wollen sich bewegen\, toben und unter Kindern sein – a
+ uch bei schlechtem Wetter oder mal in einem kleinen\, geschützten Raum. U
+ nser Indoorspielplatz bietet den Kleinsten die Möglichkeit\, sich in gesc
+ hützter Umgebung auszutoben\, zu spielen und neue Freund*innen kennenzule
+ rnen. Kommt vorbei und genießt gemeinsam mit euren Kindern eine fröhlich
+ e Spielzeit drinnen\, warm und wetterunabhängig. Kinderwägen können par
+ kseitig am hinteren Eingang abgestellt und abgeschlossen werden.\nMontag\,
+  10 – 13 Uhr im Bewegungsraum (UG)\nAnmeldung: nicht erforderlich\nKoste
+ n: 2 € pro Treffen als Spende erwünscht
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Spielen
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:karten-und-brettspiele-fuer-alle-807e3759@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T130000
+DTEND;TZID=Europe/Berlin:20261228T180000
+SUMMARY:Karten- und Brettspiele für alle
+DESCRIPTION:Wöchentlich findet unser geselliger Spiele-Nachmittag mit Haus
+ café im Stadtteilzentrum statt.\nSchauen Sie gerne einfach vorbei\, ob al
+ lein oder mit anderen Spielern im Gepäck.\nWann: Montag\, 13.00 – 18.00
+  Uhr im Saal\nKosten: 2 € (1\,50 €)
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Spielen
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:indoorspielplatz-0-bis-3-jaehrige-7ef81e59@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270104T100000
+DTEND;TZID=Europe/Berlin:20270104T130000
+SUMMARY:Indoorspielplatz (0- bis 3-Jährige)
+DESCRIPTION:Kinder wollen sich bewegen\, toben und unter Kindern sein – a
+ uch bei schlechtem Wetter oder mal in einem kleinen\, geschützten Raum. U
+ nser Indoorspielplatz bietet den Kleinsten die Möglichkeit\, sich in gesc
+ hützter Umgebung auszutoben\, zu spielen und neue Freund*innen kennenzule
+ rnen. Kommt vorbei und genießt gemeinsam mit euren Kindern eine fröhlich
+ e Spielzeit drinnen\, warm und wetterunabhängig. Kinderwägen können par
+ kseitig am hinteren Eingang abgestellt und abgeschlossen werden.\nMontag\,
+  10 – 13 Uhr im Bewegungsraum (UG)\nAnmeldung: nicht erforderlich\nKoste
+ n: 2 € pro Treffen als Spende erwünscht
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Spielen
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:karten-und-brettspiele-fuer-alle-5f319442@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270104T130000
+DTEND;TZID=Europe/Berlin:20270104T180000
+SUMMARY:Karten- und Brettspiele für alle
+DESCRIPTION:Wöchentlich findet unser geselliger Spiele-Nachmittag mit Haus
+ café im Stadtteilzentrum statt.\nSchauen Sie gerne einfach vorbei\, ob al
+ lein oder mit anderen Spielern im Gepäck.\nWann: Montag\, 13.00 – 18.00
+  Uhr im Saal\nKosten: 2 € (1\,50 €)
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Spielen
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:quizabend-im-stadtteilzentrum-4facea27@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270129T180000
+DTEND;TZID=Europe/Berlin:20270129T210000
+SUMMARY:Quizabend im Stadtteilzentrum
+DESCRIPTION:Sie sind voller nützlicher oder auch weniger nützlicher Infor
+ mationen und haben Spaß daran? Wir auch! Kommen Sie und genießen das Ren
+ nen um das passende Wissen. Teams von 3 bis 6 Personen können sich im fre
+ undlichen Wettbewerb mit anderen messen. Sie können als ganzes Team oder 
+ als Einzelperson teilnehmen und sich mit anderen zusammenschließen. Der S
+ paß und die Schnelligkeit zählen!\nAnmeldung: Honeck21@gmail.com\nKosten
+ : 3 € /Termin
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Spielen
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+END:VCALENDAR

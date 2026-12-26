@@ -1,0 +1,818 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:weissens.ee – Beratung
+X-WR-CALDESC:The events calendar for Berlin-Weißensee. Find markets\, conc
+ erts\, workshops and more in your neighbourhood.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20250330T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20251026T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:babysprechstunde-b8cdd30d@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T080000
+DTEND;TZID=Europe/Berlin:20261228T140000
+SUMMARY:Cancelled: Babysprechstunde
+STATUS:CANCELLED
+DESCRIPTION:Für Familien mit Babys und Kleinkindern bis 1\,5 Jahre\n\nMit 
+ Anmeldung\n\nEuer Baby schreit sehr viel oder schläft sehr wenig?\n\n<!..
+ .
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/babysprechstunde/?wcs_t
+ imestamp=1798444815
+END:VEVENT
+BEGIN:VEVENT
+UID:offene-beratung-9e86d6b4@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T093000
+DTEND;TZID=Europe/Berlin:20261228T103000
+SUMMARY:Cancelled: Offene Beratung
+STATUS:CANCELLED
+DESCRIPTION:Für alle\, die vor Herausforderungen stehen und sich Unterstü
+ tzung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage\, ein Pro
+ blem oder ein Anliegen\, …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/offene-beratung-2/?wcs_
+ timestamp=1798450200
+END:VEVENT
+BEGIN:VEVENT
+UID:baby-massage-kurs-b581672b@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261228T140000
+DTEND;TZID=Europe/Berlin:20261228T150000
+SUMMARY:Cancelled: Baby-Massage-Kurs
+STATUS:CANCELLED
+DESCRIPTION:Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten\n
+ \nMit Anmeldung\n\nIm Baby-Massage-Kurs lernen Bezugspersonen mit Kindern 
+ im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/selbstorganisierter-bab
+ ytreff/?wcs_timestamp=1798466400
+END:VEVENT
+BEGIN:VEVENT
+UID:familienfruehstueck-57071e09@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261229T100000
+DTEND;TZID=Europe/Berlin:20261229T120000
+SUMMARY:Familienfrühstück
+DESCRIPTION:Das Familienfrühstück ist ein offenes Frühstücksformat in g
+ emütlicher Atmosphäre.
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Café\, 
+ Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/familienfruehstueck/?wc
+ s_timestamp=1798538400
+END:VEVENT
+BEGIN:VEVENT
+UID:bewegungsbaustelle-4fbee64c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261229T103000
+DTEND;TZID=Europe/Berlin:20261229T120000
+SUMMARY:Cancelled: Bewegungsbaustelle
+STATUS:CANCELLED
+DESCRIPTION:Offenes Bewegungsangebot für Kinder von 1 bis 3 Jahren mit Bez
+ ugspersonen\n\nOhne Anmeldung\n\nJeden Dienstag bauen wir eine kleine Bewe
+ gungsbaustelle auf\, die euch zur freien Nutzung zur …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/gemeinsam-malen/?wcs_ti
+ mestamp=1798540200
+END:VEVENT
+BEGIN:VEVENT
+UID:telefon-beratung-e8b23eb1@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261230T140000
+DTEND;TZID=Europe/Berlin:20261230T150000
+SUMMARY:Cancelled: Telefon-Beratung
+STATUS:CANCELLED
+DESCRIPTION:Für alle die vor Herausforderungen stehen und sich Unterstütz
+ ung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage\, ein Probl
+ em oder ein Anliegen\, …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/sprechstunde-familienre
+ cht-2/?wcs_timestamp=1798639200
+END:VEVENT
+BEGIN:VEVENT
+UID:queer-cafe-7dd7345f@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261230T163000
+DTEND;TZID=Europe/Berlin:20261230T180000
+SUMMARY:Queer Café
+DESCRIPTION:Für queere Menschen in Familien und in Familienplanung\n\nOhne
+  Anmeldung\n\nDas Queer Café ist ein offener Treff und ein safer space f
+ ür queere …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Café\, 
+ Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/queer-cafe/?wcs_timesta
+ mp=1798648210
+END:VEVENT
+BEGIN:VEVENT
+UID:baby-cafe-c0769fc2@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261231T100000
+DTEND;TZID=Europe/Berlin:20261231T113000
+SUMMARY:Baby-Café
+DESCRIPTION:Für Menschen mit Babys in allen Familienkonstellationen\n\nOhn
+ e Anmeldung\n\nDas Babycafé ist ein offenes Austauschformat für frisch g
+ ewordene oder werdende Eltern. Hier …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Café\, 
+ Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/baby-cafe/?wcs_timestam
+ p=1798711200
+END:VEVENT
+BEGIN:VEVENT
+UID:offene-beratung-65c16f44@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261231T160000
+DTEND;TZID=Europe/Berlin:20261231T170000
+SUMMARY:Cancelled: Offene Beratung
+STATUS:CANCELLED
+DESCRIPTION:Für alle\, die vor Herausforderungen stehen und sich Unterstü
+ tzung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage\, ein Pro
+ blem oder ein Anliegen\, …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/offene-beratung/?wcs_ti
+ mestamp=1798732800
+END:VEVENT
+BEGIN:VEVENT
+UID:schwangerengruppe-663c2b0e@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261231T180000
+DTEND;TZID=Europe/Berlin:20261231T190000
+SUMMARY:Schwangerengruppe
+DESCRIPTION:Austausch und Impulse für alle schwangere Menschen\n\nMit Anme
+ ldung\n\nKostenfrei\n\nDie Schwangerengruppe bietet …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Mahlerst
+ raße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/schwangerengruppe/?wcs_
+ timestamp=1798740000
+END:VEVENT
+BEGIN:VEVENT
+UID:kita-sprechstunde-ce3b1608@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270101T110000
+DTEND;TZID=Europe/Berlin:20270101T160000
+SUMMARY:Cancelled: Kita-Sprechstunde
+STATUS:CANCELLED
+DESCRIPTION:Für alle Menschen mit Fragen und Sorgen rund um Kita\, Eingew
+ öhnung und Einschulung\n\nMit Anmeldung\n\nIhr habt Sorgen oder Unsicherh
+ eiten rund um das Thema …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/kita-sprechstunde/?wcs_
+ timestamp=1798801200
+END:VEVENT
+BEGIN:VEVENT
+UID:babysprechstunde-c648988e@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270104T080000
+DTEND;TZID=Europe/Berlin:20270104T140000
+SUMMARY:Cancelled: Babysprechstunde
+STATUS:CANCELLED
+DESCRIPTION:Für Familien mit Babys und Kleinkindern bis 1\,5 Jahre\n\nMit 
+ Anmeldung\n\nEuer Baby schreit sehr viel oder schläft sehr wenig?\n\n<!..
+ .
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/babysprechstunde/?wcs_t
+ imestamp=1799049615
+END:VEVENT
+BEGIN:VEVENT
+UID:offene-beratung-887c6f51@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270104T093000
+DTEND;TZID=Europe/Berlin:20270104T103000
+SUMMARY:Offene Beratung
+DESCRIPTION:Für alle\, die vor Herausforderungen stehen und sich Unterstü
+ tzung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage\, ein Pro
+ blem oder ein Anliegen\, …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/offene-beratung-2/?wcs_
+ timestamp=1799055000
+END:VEVENT
+BEGIN:VEVENT
+UID:unser-dorf-62093237@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270104T103000
+DTEND;TZID=Europe/Berlin:20270104T113000
+SUMMARY:Cancelled: Unser Dorf
+STATUS:CANCELLED
+DESCRIPTION:Austauschgruppe für Eltern und Bezugspersonen von Babys\, die 
+ viel Begleitung brauchen\n\nOhne Anmeldung\n\nDein Baby weint viel\, schl
+ äft schlecht oder lässt sich schwer …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/regulations-gruppe/?wcs
+ _timestamp=1799058600
+END:VEVENT
+BEGIN:VEVENT
+UID:baby-massage-kurs-b9be29b4@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270104T140000
+DTEND;TZID=Europe/Berlin:20270104T150000
+SUMMARY:Baby-Massage-Kurs
+DESCRIPTION:Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten\n
+ \nMit Anmeldung\n\nIm Baby-Massage-Kurs lernen Bezugspersonen mit Kindern 
+ im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/selbstorganisierter-bab
+ ytreff/?wcs_timestamp=1799071200
+END:VEVENT
+BEGIN:VEVENT
+UID:familienfruehstueck-d8c178b3@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270105T100000
+DTEND;TZID=Europe/Berlin:20270105T120000
+SUMMARY:Familienfrühstück
+DESCRIPTION:Das Familienfrühstück ist ein offenes Frühstücksformat in g
+ emütlicher Atmosphäre.
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Café\, 
+ Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/familienfruehstueck/?wc
+ s_timestamp=1799143200
+END:VEVENT
+BEGIN:VEVENT
+UID:bewegungsbaustelle-b5c47b8b@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270105T103000
+DTEND;TZID=Europe/Berlin:20270105T120000
+SUMMARY:Cancelled: Bewegungsbaustelle
+STATUS:CANCELLED
+DESCRIPTION:Offenes Bewegungsangebot für Kinder von 1 bis 3 Jahren mit Bez
+ ugspersonen\n\nOhne Anmeldung\n\nJeden Dienstag bauen wir eine kleine Bewe
+ gungsbaustelle auf\, die euch zur freien Nutzung zur …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/gemeinsam-malen/?wcs_ti
+ mestamp=1799145000
+END:VEVENT
+BEGIN:VEVENT
+UID:telefon-beratung-2290df1d@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270106T140000
+DTEND;TZID=Europe/Berlin:20270106T150000
+SUMMARY:Cancelled: Telefon-Beratung
+STATUS:CANCELLED
+DESCRIPTION:Für alle die vor Herausforderungen stehen und sich Unterstütz
+ ung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage\, ein Probl
+ em oder ein Anliegen\, …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/sprechstunde-familienre
+ cht-2/?wcs_timestamp=1799244000
+END:VEVENT
+BEGIN:VEVENT
+UID:queer-cafe-93e9ae6a@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270106T163000
+DTEND;TZID=Europe/Berlin:20270106T180000
+SUMMARY:Queer Café
+DESCRIPTION:Für queere Menschen in Familien und in Familienplanung\n\nOhne
+  Anmeldung\n\nDas Queer Café ist ein offener Treff und ein safer space f
+ ür queere …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Café\, 
+ Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/queer-cafe/?wcs_timesta
+ mp=1799253010
+END:VEVENT
+BEGIN:VEVENT
+UID:baby-cafe-94fab68d@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270107T100000
+DTEND;TZID=Europe/Berlin:20270107T113000
+SUMMARY:Baby-Café
+DESCRIPTION:Für Menschen mit Babys in allen Familienkonstellationen\n\nOhn
+ e Anmeldung\n\nDas Babycafé ist ein offenes Austauschformat für frisch g
+ ewordene oder werdende Eltern. Hier …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Café\, 
+ Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/baby-cafe/?wcs_timestam
+ p=1799316000
+END:VEVENT
+BEGIN:VEVENT
+UID:initiative-faires-pankow-836ebfb9@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270107T143000
+DTEND;TZID=Europe/Berlin:20270107T163000
+SUMMARY:Initiative Faires.Pankow
+DESCRIPTION:Der Faire.Donnerstag ist ein neues wöchentliches Nachbarschaft
+ sprojekt im Stadtteilzentrum Weißensee\, das ökologische Nachhaltigkeit\
+ , soziale Teilhabe und gemeinschaftliches Handeln verbindet.\nImmer donner
+ stags wird das Haus zum Treffpunkt für alle\, die teilen\, helfen\, tausc
+ hen oder einfach beisammen sein möchten.\n\nDas Herzstück ist das Fair.C
+ afé – immer von 14:30 bis 16:30 Uhr . Hier gibt es kostenlosen Kaffee\,
+  gerettete Lebensmittel\, nette Gespräche und Raum für neue Ideen – ga
+ nz ohne Konsumzwang und Kostendruck\, getragen vom Engagement Nachbarschaf
+ tsinitiative Faires.Pankow. Bringt gerne (Stoff)-Tüten\, Dosen und andere
+  lebensmittelsichere Behälter mit\, um die geretteten Lebensmittel sicher
+  zu transportieren. Achtung: Die geretteten Lebensmittel sind möglicherwe
+ ise schon vor dem Ende der Veranstaltung vergriffen\, je nach Menge und R
+ ückfrage. Beginn der Ausgabe ist um 14:30 Uhr.\n\nIm Anschluss an das Fai
+ r.Café finden wechselnde Workshops\, Aktionen und Veranstaltungen rund um
+  Nachhaltigkeit\, Reparatur\, Upcycling oder Nachbarschaftsprojekte statt.
+  Hier können sich alle einbringen\, mitmachen oder selbst etwas auf die B
+ eine stellen. Wie mitmachen? Komm vorbei – mit deiner Idee! Ob …
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Beratung
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:offene-beratung-adb2b8a1@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270107T160000
+DTEND;TZID=Europe/Berlin:20270107T170000
+SUMMARY:Cancelled: Offene Beratung
+STATUS:CANCELLED
+DESCRIPTION:Für alle\, die vor Herausforderungen stehen und sich Unterstü
+ tzung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage\, ein Pro
+ blem oder ein Anliegen\, …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/offene-beratung/?wcs_ti
+ mestamp=1799337600
+END:VEVENT
+BEGIN:VEVENT
+UID:schwangerengruppe-9f5439a3@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270107T180000
+DTEND;TZID=Europe/Berlin:20270107T190000
+SUMMARY:Schwangerengruppe
+DESCRIPTION:Austausch und Impulse für alle schwangere Menschen\n\nMit Anme
+ ldung\n\nKostenfrei\n\nDie Schwangerengruppe bietet …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Mahlerst
+ raße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/schwangerengruppe/?wcs_
+ timestamp=1799344800
+END:VEVENT
+BEGIN:VEVENT
+UID:kita-sprechstunde-62211434@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270108T110000
+DTEND;TZID=Europe/Berlin:20270108T160000
+SUMMARY:Cancelled: Kita-Sprechstunde
+STATUS:CANCELLED
+DESCRIPTION:Für alle Menschen mit Fragen und Sorgen rund um Kita\, Eingew
+ öhnung und Einschulung\n\nMit Anmeldung\n\nIhr habt Sorgen oder Unsicherh
+ eiten rund um das Thema …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/kita-sprechstunde/?wcs_
+ timestamp=1799406000
+END:VEVENT
+BEGIN:VEVENT
+UID:babysprechstunde-4927bbff@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270111T080000
+DTEND;TZID=Europe/Berlin:20270111T140000
+SUMMARY:Babysprechstunde
+DESCRIPTION:Für Familien mit Babys und Kleinkindern bis 1\,5 Jahre\n\nMit 
+ Anmeldung\n\nEuer Baby schreit sehr viel oder schläft sehr wenig?\n\n<!..
+ .
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/babysprechstunde/?wcs_t
+ imestamp=1799654415
+END:VEVENT
+BEGIN:VEVENT
+UID:offene-beratung-9b20bdbf@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270111T093000
+DTEND;TZID=Europe/Berlin:20270111T103000
+SUMMARY:Offene Beratung
+DESCRIPTION:Für alle\, die vor Herausforderungen stehen und sich Unterstü
+ tzung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage\, ein Pro
+ blem oder ein Anliegen\, …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/offene-beratung-2/?wcs_
+ timestamp=1799659800
+END:VEVENT
+BEGIN:VEVENT
+UID:baby-massage-kurs-4af471f0@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270111T140000
+DTEND;TZID=Europe/Berlin:20270111T150000
+SUMMARY:Baby-Massage-Kurs
+DESCRIPTION:Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten\n
+ \nMit Anmeldung\n\nIm Baby-Massage-Kurs lernen Bezugspersonen mit Kindern 
+ im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/selbstorganisierter-bab
+ ytreff/?wcs_timestamp=1799676000
+END:VEVENT
+BEGIN:VEVENT
+UID:familienfruehstueck-c140cd7b@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270112T100000
+DTEND;TZID=Europe/Berlin:20270112T120000
+SUMMARY:Familienfrühstück
+DESCRIPTION:Das Familienfrühstück ist ein offenes Frühstücksformat in g
+ emütlicher Atmosphäre.
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Café\, 
+ Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/familienfruehstueck/?wc
+ s_timestamp=1799748000
+END:VEVENT
+BEGIN:VEVENT
+UID:bewegungsbaustelle-cc8ad3d2@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270112T103000
+DTEND;TZID=Europe/Berlin:20270112T120000
+SUMMARY:Bewegungsbaustelle
+DESCRIPTION:Offenes Bewegungsangebot für Kinder von 1 bis 3 Jahren mit Bez
+ ugspersonen\n\nOhne Anmeldung\n\nJeden Dienstag bauen wir eine kleine Bewe
+ gungsbaustelle auf\, die euch zur freien Nutzung zur …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/gemeinsam-malen/?wcs_ti
+ mestamp=1799749800
+END:VEVENT
+BEGIN:VEVENT
+UID:telefon-beratung-050e416e@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270113T140000
+DTEND;TZID=Europe/Berlin:20270113T150000
+SUMMARY:Telefon-Beratung
+DESCRIPTION:Für alle die vor Herausforderungen stehen und sich Unterstütz
+ ung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage\, ein Probl
+ em oder ein Anliegen\, …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/sprechstunde-familienre
+ cht-2/?wcs_timestamp=1799848800
+END:VEVENT
+BEGIN:VEVENT
+UID:queer-cafe-34cbcd93@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270113T163000
+DTEND;TZID=Europe/Berlin:20270113T180000
+SUMMARY:Queer Café
+DESCRIPTION:Für queere Menschen in Familien und in Familienplanung\n\nOhne
+  Anmeldung\n\nDas Queer Café ist ein offener Treff und ein safer space f
+ ür queere …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Café\, 
+ Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/queer-cafe/?wcs_timesta
+ mp=1799857810
+END:VEVENT
+BEGIN:VEVENT
+UID:baby-cafe-5f0b3d91@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270114T100000
+DTEND;TZID=Europe/Berlin:20270114T113000
+SUMMARY:Baby-Café
+DESCRIPTION:Für Menschen mit Babys in allen Familienkonstellationen\n\nOhn
+ e Anmeldung\n\nDas Babycafé ist ein offenes Austauschformat für frisch g
+ ewordene oder werdende Eltern. Hier …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Café\, 
+ Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/baby-cafe/?wcs_timestam
+ p=1799920800
+END:VEVENT
+BEGIN:VEVENT
+UID:offene-beratung-000e2b70@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270114T160000
+DTEND;TZID=Europe/Berlin:20270114T170000
+SUMMARY:Offene Beratung
+DESCRIPTION:Für alle\, die vor Herausforderungen stehen und sich Unterstü
+ tzung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage\, ein Pro
+ blem oder ein Anliegen\, …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/offene-beratung/?wcs_ti
+ mestamp=1799942400
+END:VEVENT
+BEGIN:VEVENT
+UID:schwangerengruppe-f7321da5@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270114T180000
+DTEND;TZID=Europe/Berlin:20270114T190000
+SUMMARY:Schwangerengruppe
+DESCRIPTION:Austausch und Impulse für alle schwangere Menschen\n\nMit Anme
+ ldung\n\nKostenfrei\n\nDie Schwangerengruppe bietet …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Mahlerst
+ raße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/schwangerengruppe/?wcs_
+ timestamp=1799949600
+END:VEVENT
+BEGIN:VEVENT
+UID:kita-sprechstunde-711cfc8a@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270115T110000
+DTEND;TZID=Europe/Berlin:20270115T160000
+SUMMARY:Kita-Sprechstunde
+DESCRIPTION:Für alle Menschen mit Fragen und Sorgen rund um Kita\, Eingew
+ öhnung und Einschulung\n\nMit Anmeldung\n\nIhr habt Sorgen oder Unsicherh
+ eiten rund um das Thema …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/kita-sprechstunde/?wcs_
+ timestamp=1800010800
+END:VEVENT
+BEGIN:VEVENT
+UID:babysprechstunde-5f455e17@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270118T080000
+DTEND;TZID=Europe/Berlin:20270118T140000
+SUMMARY:Babysprechstunde
+DESCRIPTION:Für Familien mit Babys und Kleinkindern bis 1\,5 Jahre\n\nMit 
+ Anmeldung\n\nEuer Baby schreit sehr viel oder schläft sehr wenig?\n\n<!..
+ .
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/babysprechstunde/?wcs_t
+ imestamp=1800259215
+END:VEVENT
+BEGIN:VEVENT
+UID:offene-beratung-a9eab2fd@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270118T093000
+DTEND;TZID=Europe/Berlin:20270118T103000
+SUMMARY:Offene Beratung
+DESCRIPTION:Für alle\, die vor Herausforderungen stehen und sich Unterstü
+ tzung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage\, ein Pro
+ blem oder ein Anliegen\, …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/offene-beratung-2/?wcs_
+ timestamp=1800264600
+END:VEVENT
+BEGIN:VEVENT
+UID:unser-dorf-ed67ccd7@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270118T103000
+DTEND;TZID=Europe/Berlin:20270118T113000
+SUMMARY:Unser Dorf
+DESCRIPTION:Austauschgruppe für Eltern und Bezugspersonen von Babys\, die 
+ viel Begleitung brauchen\n\nOhne Anmeldung\n\nDein Baby weint viel\, schl
+ äft schlecht oder lässt sich schwer …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/regulations-gruppe/?wcs
+ _timestamp=1800268200
+END:VEVENT
+BEGIN:VEVENT
+UID:baby-massage-kurs-0485ae16@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270118T140000
+DTEND;TZID=Europe/Berlin:20270118T150000
+SUMMARY:Baby-Massage-Kurs
+DESCRIPTION:Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten\n
+ \nMit Anmeldung\n\nIm Baby-Massage-Kurs lernen Bezugspersonen mit Kindern 
+ im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/selbstorganisierter-bab
+ ytreff/?wcs_timestamp=1800280800
+END:VEVENT
+BEGIN:VEVENT
+UID:familienfruehstueck-5bf2e016@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270119T100000
+DTEND;TZID=Europe/Berlin:20270119T120000
+SUMMARY:Familienfrühstück
+DESCRIPTION:Das Familienfrühstück ist ein offenes Frühstücksformat in g
+ emütlicher Atmosphäre.
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Café\, 
+ Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/familienfruehstueck/?wc
+ s_timestamp=1800352800
+END:VEVENT
+BEGIN:VEVENT
+UID:bewegungsbaustelle-7218ae17@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270119T103000
+DTEND;TZID=Europe/Berlin:20270119T120000
+SUMMARY:Bewegungsbaustelle
+DESCRIPTION:Offenes Bewegungsangebot für Kinder von 1 bis 3 Jahren mit Bez
+ ugspersonen\n\nOhne Anmeldung\n\nJeden Dienstag bauen wir eine kleine Bewe
+ gungsbaustelle auf\, die euch zur freien Nutzung zur …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/gemeinsam-malen/?wcs_ti
+ mestamp=1800354600
+END:VEVENT
+BEGIN:VEVENT
+UID:telefon-beratung-91b58617@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270120T140000
+DTEND;TZID=Europe/Berlin:20270120T150000
+SUMMARY:Telefon-Beratung
+DESCRIPTION:Für alle die vor Herausforderungen stehen und sich Unterstütz
+ ung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage\, ein Probl
+ em oder ein Anliegen\, …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/sprechstunde-familienre
+ cht-2/?wcs_timestamp=1800453600
+END:VEVENT
+BEGIN:VEVENT
+UID:queer-cafe-21b17cf5@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270120T163000
+DTEND;TZID=Europe/Berlin:20270120T180000
+SUMMARY:Queer Café
+DESCRIPTION:Für queere Menschen in Familien und in Familienplanung\n\nOhne
+  Anmeldung\n\nDas Queer Café ist ein offener Treff und ein safer space f
+ ür queere …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Café\, 
+ Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/queer-cafe/?wcs_timesta
+ mp=1800462610
+END:VEVENT
+BEGIN:VEVENT
+UID:baby-cafe-0c525baa@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270121T100000
+DTEND;TZID=Europe/Berlin:20270121T113000
+SUMMARY:Baby-Café
+DESCRIPTION:Für Menschen mit Babys in allen Familienkonstellationen\n\nOhn
+ e Anmeldung\n\nDas Babycafé ist ein offenes Austauschformat für frisch g
+ ewordene oder werdende Eltern. Hier …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Café\, 
+ Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/baby-cafe/?wcs_timestam
+ p=1800525600
+END:VEVENT
+BEGIN:VEVENT
+UID:offene-beratung-d823d06f@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270121T160000
+DTEND;TZID=Europe/Berlin:20270121T170000
+SUMMARY:Offene Beratung
+DESCRIPTION:Für alle\, die vor Herausforderungen stehen und sich Unterstü
+ tzung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage\, ein Pro
+ blem oder ein Anliegen\, …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/offene-beratung/?wcs_ti
+ mestamp=1800547200
+END:VEVENT
+BEGIN:VEVENT
+UID:schwangerengruppe-3e7d98b0@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270121T180000
+DTEND;TZID=Europe/Berlin:20270121T190000
+SUMMARY:Schwangerengruppe
+DESCRIPTION:Austausch und Impulse für alle schwangere Menschen\n\nMit Anme
+ ldung\n\nKostenfrei\n\nDie Schwangerengruppe bietet …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Mahlerst
+ raße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/schwangerengruppe/?wcs_
+ timestamp=1800554400
+END:VEVENT
+BEGIN:VEVENT
+UID:kita-sprechstunde-b42a24b4@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270122T110000
+DTEND;TZID=Europe/Berlin:20270122T160000
+SUMMARY:Kita-Sprechstunde
+DESCRIPTION:Für alle Menschen mit Fragen und Sorgen rund um Kita\, Eingew
+ öhnung und Einschulung\n\nMit Anmeldung\n\nIhr habt Sorgen oder Unsicherh
+ eiten rund um das Thema …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/kita-sprechstunde/?wcs_
+ timestamp=1800615600
+END:VEVENT
+BEGIN:VEVENT
+UID:babysprechstunde-79b35c39@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270125T080000
+DTEND;TZID=Europe/Berlin:20270125T140000
+SUMMARY:Babysprechstunde
+DESCRIPTION:Für Familien mit Babys und Kleinkindern bis 1\,5 Jahre\n\nMit 
+ Anmeldung\n\nEuer Baby schreit sehr viel oder schläft sehr wenig?\n\n<!..
+ .
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/babysprechstunde/?wcs_t
+ imestamp=1800864015
+END:VEVENT
+BEGIN:VEVENT
+UID:offene-beratung-7a96743a@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270125T093000
+DTEND;TZID=Europe/Berlin:20270125T103000
+SUMMARY:Offene Beratung
+DESCRIPTION:Für alle\, die vor Herausforderungen stehen und sich Unterstü
+ tzung wünschen\n\nMit oder ohne Anmeldung\n\nDu hast eine Frage\, ein Pro
+ blem oder ein Anliegen\, …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/offene-beratung-2/?wcs_
+ timestamp=1800869400
+END:VEVENT
+BEGIN:VEVENT
+UID:baby-massage-kurs-c9d8f187@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270125T140000
+DTEND;TZID=Europe/Berlin:20270125T150000
+SUMMARY:Baby-Massage-Kurs
+DESCRIPTION:Für Bezugspersonen mit Babys zwischen 6 Wochen und 5 Monaten\n
+ \nMit Anmeldung\n\nIm Baby-Massage-Kurs lernen Bezugspersonen mit Kindern 
+ im Alter von 6 Wochen bis 5 Monaten bei unserer erfahrenen …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Beratung
+URL:https://www.familienzentrum-weissensee.de/class/selbstorganisierter-bab
+ ytreff/?wcs_timestamp=1800885600
+END:VEVENT
+END:VCALENDAR

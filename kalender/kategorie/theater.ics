@@ -1,0 +1,754 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:weissens.ee – Theater
+X-WR-CALDESC:Der Event-Kalender für Berlin-Weißensee. Finde Märkte\, Kon
+ zerte\, Workshops und mehr in deinem Kiez.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20250330T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20251026T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dinner-for-one-not-the-617fc2ed@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261229T203000
+DTEND;TZID=Europe/Berlin:20261229T223000
+SUMMARY:Dinner for One – not the same procedure as last year
+DESCRIPTION:In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft 
+ der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer gan
+ z eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr a
+ ls 25 Jahren!
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-
+ procedure-as-last-year-2/2026-12-29/
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-for-one-not-the-71c9dd24@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261230T193000
+DTEND;TZID=Europe/Berlin:20261230T213000
+SUMMARY:Dinner for One – not the same procedure as last year
+DESCRIPTION:In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft 
+ der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer gan
+ z eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr a
+ ls 25 Jahren!
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-
+ procedure-as-last-year-2/2026-12-30/1/
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-for-one-not-the-18982ce7@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261230T203000
+DTEND;TZID=Europe/Berlin:20261230T223000
+SUMMARY:Dinner for One – not the same procedure as last year
+DESCRIPTION:In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft 
+ der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer gan
+ z eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr a
+ ls 25 Jahren!
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-
+ procedure-as-last-year-2/2026-12-30/2/
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-for-one-not-the-cdcaac2f@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261231T153000
+DTEND;TZID=Europe/Berlin:20261231T163000
+SUMMARY:Dinner for One – not the same procedure as last year / 31.12.26
+DESCRIPTION:In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft 
+ der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer gan
+ z eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr a
+ ls 25 Jahren!
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-
+ procedure-as-last-year-31-12-26/2026-12-31/1/
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-for-one-not-the-1c8b7357@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261231T163000
+DTEND;TZID=Europe/Berlin:20261231T173000
+SUMMARY:Dinner for One – not the same procedure as last year / 31.12.26
+DESCRIPTION:In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft 
+ der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer gan
+ z eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr a
+ ls 25 Jahren!
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-
+ procedure-as-last-year-31-12-26/2026-12-31/2/
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-for-one-not-the-461a5350@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261231T173000
+DTEND;TZID=Europe/Berlin:20261231T183000
+SUMMARY:Dinner for One – not the same procedure as last year / 31.12.26
+DESCRIPTION:In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft 
+ der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer gan
+ z eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr a
+ ls 25 Jahren!
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-
+ procedure-as-last-year-31-12-26/2026-12-31/3/
+END:VEVENT
+BEGIN:VEVENT
+UID:roadmap-to-my-heartchamber-e52421c2@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261231T190000
+SUMMARY:Roadmap to my Heartchamber
+DESCRIPTION:Roadmap to my Heartchamber ist eine bunte Hitliste\, die sich d
+ em wohl beliebtesten Thema in der Musik widmet: der Liebe. Die lautten com
+ pagney BERLIN spielt Arien\, Chansons und Schlager\, die direkt ins Herz g
+ ehen\, mit Laute und mit der unverwechselbaren Stimme der Sopranistin Jose
+ fine Göhmann!
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=560
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-for-one-not-the-bab796f0@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261231T193000
+DTEND;TZID=Europe/Berlin:20261231T203000
+SUMMARY:Dinner for One – not the same procedure as last year / 31.12.26
+DESCRIPTION:In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft 
+ der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer gan
+ z eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr a
+ ls 25 Jahren!
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-
+ procedure-as-last-year-31-12-26/2026-12-31/4/
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-for-one-not-the-be7f8e83@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261231T203000
+DTEND;TZID=Europe/Berlin:20261231T213000
+SUMMARY:Dinner for One – not the same procedure as last year / 31.12.26
+DESCRIPTION:In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft 
+ der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer gan
+ z eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr a
+ ls 25 Jahren!
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-
+ procedure-as-last-year-31-12-26/2026-12-31/5/
+END:VEVENT
+BEGIN:VEVENT
+UID:dinner-for-one-not-the-bdd30e36@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20261231T213000
+DTEND;TZID=Europe/Berlin:20261231T223000
+SUMMARY:Dinner for One – not the same procedure as last year / 31.12.26
+DESCRIPTION:In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft 
+ der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer gan
+ z eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr a
+ ls 25 Jahren!
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/dinner-for-one-not-the-same-
+ procedure-as-last-year-31-12-26/2026-12-31/6/
+END:VEVENT
+BEGIN:VEVENT
+UID:100-jahre-stan-ollie-fc4ef48b@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270102T193000
+SUMMARY:100 Jahre Stan & Ollie
+DESCRIPTION:Filmkonzert mit dem METROPOLIS ORCHESTER BERLIN und Knut Elster
+ mann. Richard Siedhoff und Manuel Rösler komponierten brandneue und witzi
+ ge Musiken exklusiv für dieses Konzert. Die Moderation liegt wie immer in
+  den kundigen Händen des großartigen Knut Elstermann\, der am 2. Januar 
+ mit Filmpate Stefan Jürgens über die beiden bedeutenden Komiker sprechen
+  wird. Swing-Party mit Let it Swing School am 3. Januar.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=570
+END:VEVENT
+BEGIN:VEVENT
+UID:100-jahre-stan-ollie-6b51c9e2@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270103T160000
+SUMMARY:100 Jahre Stan & Ollie
+DESCRIPTION:Filmkonzert mit dem METROPOLIS ORCHESTER BERLIN und Knut Elster
+ mann. Richard Siedhoff und Manuel Rösler komponierten brandneue und witzi
+ ge Musiken exklusiv für dieses Konzert. Die Moderation liegt wie immer in
+  den kundigen Händen des großartigen Knut Elstermann\, der am 2. Januar 
+ mit Filmpate Stefan Jürgens über die beiden bedeutenden Komiker sprechen
+  wird. Swing-Party mit Let it Swing School am 3. Januar.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=570
+END:VEVENT
+BEGIN:VEVENT
+UID:groundcontrol-to-major-tom-neujahreskonz-0640f9b4@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270107T200000
+DTEND;TZID=Europe/Berlin:20270107T220000
+SUMMARY:Groundcontrol to Major Tom // Neujahreskonzert der Band Komponisten
+ viertel
+DESCRIPTION:Zum ersten Mal spielt die Band\, die tatsächlich dort gegründ
+ et wurde\, wo Gounod\, Bizet und Schönberg in Weißensee zuhause sind\, i
+ n der Brotfabrik an der Weißenseer Spitze
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/groundcontrol-to-major-tom-n
+ eujahreskonzert-der-band-komponistenviertel/
+END:VEVENT
+BEGIN:VEVENT
+UID:anna-margolina-trio-praesentiert-vom-071ca65c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270108T200000
+DTEND;TZID=Europe/Berlin:20270108T220000
+SUMMARY:ANNA MARGOLINA TRIO präsentiert vom Jazz am Helmholzplatz
+DESCRIPTION:Anna Margolina – vocalsArseny Rykov – pianoPaul Kleber – 
+ bassDas Ensemble um Sängerin Anna Margolina bringt die Ästhetik des Grea
+ t American Songbook mit Eigenkompositionen ihres neuen Albums „Song Of A
+  Girl“ zusammen
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/anna-margolina-trio-praesent
+ iert-vom-jazz-am-helmholzplatz/
+END:VEVENT
+BEGIN:VEVENT
+UID:savoy-satellites-all-stars-feat-25da683e@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270109T183000
+SUMMARY:SAVOY SATELLITES – All Stars feat. Emil Wahlgren
+DESCRIPTION:Eskapismus für Feinschmecker: Auf der Bühne stehen die All St
+ ars\, sieben Musiker\, die gemeinsam mit dem Sänger Emil Wahlgren die Mus
+ ik von Count Basie\, Fats Waller und anderen zum Leben erwecken. Mit Tanze
+ inführung von Swing Patrol Berlin und DJ Sets mit DJ VibeKey
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=558
+END:VEVENT
+BEGIN:VEVENT
+UID:trio-san-tropez-praesentiert-von-b74527ab@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270109T200000
+DTEND;TZID=Europe/Berlin:20270109T220000
+SUMMARY:TRIO SAN TROPEZ präsentiert von Jazz am Helmholzplatz
+DESCRIPTION:Julia Czerniawska – violin | Almut Schlichting – bariton sa
+ x | Sven Hinse – bass | Das Trio Saint Tropez taucht tief in die Welt de
+ s französischen Jazz & Swing ein – von Django Reinhardt\nbis Boris Vian
+ .
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/trio-san-tropez-praesentiert
+ -von-jazz-am-helmholzplatz/
+END:VEVENT
+BEGIN:VEVENT
+UID:delphis-orakel-x-hedi-yatouji-4a82ec6d@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270115T180000
+SUMMARY:Delphis Orakel x Hedi Yatouji
+DESCRIPTION:Delphis Orakel bietet Raum für spontane Begegnungen\, leise Ge
+ danken und gute Gespräche mit Nachbarschaft\, freier Szene und Freund:inn
+ en des Hauses. Dieses besondere Orakel gestaltet der Jazzpianist Hedi Yato
+ uji.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=581
+END:VEVENT
+BEGIN:VEVENT
+UID:am-boden-71c3aa4d@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270115T200000
+DTEND;TZID=Europe/Berlin:20270115T220000
+SUMMARY:Am Boden
+DESCRIPTION:Ein Kampfpilot betritt die Bühne. Macho\, Patriot\, Kämpfer. 
+ Es ist eine Frau.
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/am-boden/2027-01-15/
+END:VEVENT
+BEGIN:VEVENT
+UID:candlelight-coldplay-imagine-dragons-roc-a7219c69@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270116T180000
+SUMMARY:Candlelight: Coldplay & Imagine Dragons | Rock-Hymnen
+DESCRIPTION:Zwei Ausgaben der beliebten Candlelight-Konzerte an einem Abend
+ !
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=565
+END:VEVENT
+BEGIN:VEVENT
+UID:am-boden-eaafd557@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270116T200000
+DTEND;TZID=Europe/Berlin:20270116T220000
+SUMMARY:Am Boden
+DESCRIPTION:Ein Kampfpilot betritt die Bühne. Macho\, Patriot\, Kämpfer. 
+ Es ist eine Frau.
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/am-boden/2027-01-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:candlelight-coldplay-imagine-dragons-roc-a74284c4@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270116T203000
+SUMMARY:Candlelight: Coldplay & Imagine Dragons | Rock-Hymnen
+DESCRIPTION:Zwei Ausgaben der beliebten Candlelight-Konzerte an einem Abend
+ !
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=565
+END:VEVENT
+BEGIN:VEVENT
+UID:im-dunkeln-liegt-ein-lied-73a24fc5@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270117T160000
+DTEND;TZID=Europe/Berlin:20270117T180000
+SUMMARY:Im Dunkeln liegt ein Lied
+DESCRIPTION:Von Jennifer Frank und Marie Bonnet | „Träumen will ich – 
+ schlafen aber nicht!“ Gute Nacht! Augen zu! Licht aus! Und dann?
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/im-dunkeln-liegt-ein-lied-2/
+ 2027-01-17/
+END:VEVENT
+BEGIN:VEVENT
+UID:im-dunkeln-liegt-ein-lied-1202f270@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270118T100000
+DTEND;TZID=Europe/Berlin:20270118T120000
+SUMMARY:Im Dunkeln liegt ein Lied
+DESCRIPTION:Von Jennifer Frank und Marie Bonnet | „Träumen will ich – 
+ schlafen aber nicht!“ Gute Nacht! Augen zu! Licht aus! Und dann?
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/im-dunkeln-liegt-ein-lied-2/
+ 2027-01-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:psyciousness-553b6555@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270119T173000
+SUMMARY:Psyciousness
+DESCRIPTION:Psyciousness untersucht die Beziehung zwischen Erinnerung\, Bew
+ usstsein\, Individuum und Kollektiv\, Identität und Transzendenz.\nMedita
+ tion oder sich wiederholende körperliche Aktivitäten\, Hobbys\, kreative
+  Praktiken oder Beziehungen zu bestimmten Gegenständen – jede:r entwick
+ elt Methoden\, um sich mit Erfahrungen auseinanderzusetzen\, sie zu verarb
+ eiten oder zu überwinden.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=584
+END:VEVENT
+BEGIN:VEVENT
+UID:psyciousness-c46bbf72@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270119T203000
+SUMMARY:Psyciousness
+DESCRIPTION:Psyciousness untersucht die Beziehung zwischen Erinnerung\, Bew
+ usstsein\, Individuum und Kollektiv\, Identität und Transzendenz.\nMedita
+ tion oder sich wiederholende körperliche Aktivitäten\, Hobbys\, kreative
+  Praktiken oder Beziehungen zu bestimmten Gegenständen – jede:r entwick
+ elt Methoden\, um sich mit Erfahrungen auseinanderzusetzen\, sie zu verarb
+ eiten oder zu überwinden.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=584
+END:VEVENT
+BEGIN:VEVENT
+UID:lea-streisand-trifft-den-schauspieler-d053fb91@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270121T200000
+DTEND;TZID=Europe/Berlin:20270121T220000
+SUMMARY:Lea Streisand trifft den Schauspieler Florian Stetter
+DESCRIPTION:Ein Gespräch über Schauspiel\, Geschichten und die Kunst\, in
+  andere Leben zu schlüpfen.
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/lea-streisand-trifft-den-sch
+ auspieler-florian-stetter/
+END:VEVENT
+BEGIN:VEVENT
+UID:zeit-der-mauser-ee4ff5e6@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270122T200000
+DTEND;TZID=Europe/Berlin:20270122T220000
+SUMMARY:Zeit der Mauser
+DESCRIPTION:Eine Schauspielerin wird entführt\, ihre Identität gestohlen.
+  Die Polizei kommt nicht weiter. Eine Journalistin nimmt die Ermittlungen 
+ selbst in die Hand und gerät immer tiefer in ein gefährliches Spiel.
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/zeit-der-mauser/2027-01-22/
+END:VEVENT
+BEGIN:VEVENT
+UID:odeum-pro-wrestling-5395e608@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270123T170000
+SUMMARY:Odeum Pro Wrestling
+DESCRIPTION:Odeum Pro Wrestling und WrestlingSports begrüßen das Neue Jah
+ r mit ihrer 15. Show OPW Kick in the Doors! Auf der Card: Kadir Akela vs. 
+ Roux\, Romero (c) vs. Adam Krueger u.v.m.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=562
+END:VEVENT
+BEGIN:VEVENT
+UID:zeit-der-mauser-c9451c94@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270123T200000
+DTEND;TZID=Europe/Berlin:20270123T220000
+SUMMARY:Zeit der Mauser
+DESCRIPTION:Eine Schauspielerin wird entführt\, ihre Identität gestohlen.
+  Die Polizei kommt nicht weiter. Eine Journalistin nimmt die Ermittlungen 
+ selbst in die Hand und gerät immer tiefer in ein gefährliches Spiel.
+LOCATION:BÜHNE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://brotfabrik-berlin.de/veranstaltung/zeit-der-mauser/2027-01-23/
+END:VEVENT
+BEGIN:VEVENT
+UID:ballet-of-lights-cinderella-017b5bcc@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270124T153000
+SUMMARY:Ballet of Lights: Cinderella
+DESCRIPTION:Das klassische Märchen trifft auf modernes Ballett – mit leu
+ chtenden Kostümen\, beeindruckender Lichtinszenierung und einer Show\, di
+ e Magie neu definiert.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=564
+END:VEVENT
+BEGIN:VEVENT
+UID:ballet-of-lights-cinderella-4a54eb1b@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270124T181500
+SUMMARY:Ballet of Lights: Cinderella
+DESCRIPTION:Das klassische Märchen trifft auf modernes Ballett – mit leu
+ chtenden Kostümen\, beeindruckender Lichtinszenierung und einer Show\, di
+ e Magie neu definiert.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=564
+END:VEVENT
+BEGIN:VEVENT
+UID:sheleadsnature-glasdach-im-gruenen-c6ce45ce@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270127T183000
+SUMMARY:SheLeadsNature – Glasdach im Grünen?
+DESCRIPTION:Impulse und Austausch zu Female Leadership im Naturschutz mit S
+ venja Schulze MdB (SPD)\, Susanne Baumann (NABU) und Selvi Naidu (WWF Deut
+ schland).
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=578
+END:VEVENT
+BEGIN:VEVENT
+UID:ballet-of-lights-dornroeschen-baeb4a32@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270131T153000
+SUMMARY:Ballet of Lights: Dornröschen
+DESCRIPTION:„Dornröschen“ als atemberaubende Tanz- und Lichtshow\, bei
+  der klassisches Ballett und moderne Technologie verschmelzen. Lokale Tän
+ zer:innen werden die Bühne mit glanzvollen Darbietungen und im Dunkeln fu
+ nkelnden Kostümen buchstäblich zum Leuchten bringen.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=580
+END:VEVENT
+BEGIN:VEVENT
+UID:ballet-of-lights-dornroeschen-d5031b50@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270131T181500
+SUMMARY:Ballet of Lights: Dornröschen
+DESCRIPTION:„Dornröschen“ als atemberaubende Tanz- und Lichtshow\, bei
+  der klassisches Ballett und moderne Technologie verschmelzen. Lokale Tän
+ zer:innen werden die Bühne mit glanzvollen Darbietungen und im Dunkeln fu
+ nkelnden Kostümen buchstäblich zum Leuchten bringen.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=580
+END:VEVENT
+BEGIN:VEVENT
+UID:delphis-orakel-unverdeckt-71cb86e0@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270206T180000
+SUMMARY:Delphis Orakel – UNVERDECKT
+DESCRIPTION:Delphis Orakel bietet Raum für spontane Begegnungen\, leise Ge
+ danken und gute Gespräche mit Nachbarschaft\, freier Szene und Freund:inn
+ en des Hauses. Unser künstlerischer Beitrag im Februar stellt die Frage\,
+  wie viel von uns selbst wir bereit sind aufzugeben\, um eine Verbindung h
+ erzustellen? Konzept & Performance von Anita Depaoli und Dalila di Gennaro
+ \, Ambient-Drone-Klanglandschaft von ASERET.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=585
+END:VEVENT
+BEGIN:VEVENT
+UID:ballet-of-lights-dornroeschen-ee14e92c@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270207T153000
+SUMMARY:Ballet of Lights: Dornröschen
+DESCRIPTION:„Dornröschen“ als atemberaubende Tanz- und Lichtshow\, bei
+  der klassisches Ballett und moderne Technologie verschmelzen. Lokale Tän
+ zer:innen werden die Bühne mit glanzvollen Darbietungen und im Dunkeln fu
+ nkelnden Kostümen buchstäblich zum Leuchten bringen.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=580
+END:VEVENT
+BEGIN:VEVENT
+UID:ballet-of-lights-dornroeschen-ea6fe753@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270207T181500
+SUMMARY:Ballet of Lights: Dornröschen
+DESCRIPTION:„Dornröschen“ als atemberaubende Tanz- und Lichtshow\, bei
+  der klassisches Ballett und moderne Technologie verschmelzen. Lokale Tän
+ zer:innen werden die Bühne mit glanzvollen Darbietungen und im Dunkeln fu
+ nkelnden Kostümen buchstäblich zum Leuchten bringen.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=580
+END:VEVENT
+BEGIN:VEVENT
+UID:rock-of-ages-1752b625@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270213T150000
+SUMMARY:ROCK OF AGES
+DESCRIPTION:Legendäre 80er-Hits\, eine Live-Band auf der Bühne und Energi
+ e pur. Mitrocken im kompletten 80er-Rock-Look ausdrücklich erlaubt! Das e
+ nglischsprachige Musical Theatre Berlin bringt das ultimative 80er-Rock-Er
+ lebnis auf die Bühne - eine mitreißende Amateurproduktion des Broadway-M
+ usicals Rock of Ages
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=579
+END:VEVENT
+BEGIN:VEVENT
+UID:rock-of-ages-89b4eb07@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270213T190000
+SUMMARY:ROCK OF AGES
+DESCRIPTION:Legendäre 80er-Hits\, eine Live-Band auf der Bühne und Energi
+ e pur. Mitrocken im kompletten 80er-Rock-Look ausdrücklich erlaubt! Das e
+ nglischsprachige Musical Theatre Berlin bringt das ultimative 80er-Rock-Er
+ lebnis auf die Bühne - eine mitreißende Amateurproduktion des Broadway-M
+ usicals Rock of Ages
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=579
+END:VEVENT
+BEGIN:VEVENT
+UID:rock-of-ages-8b7d28d3@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270214T140000
+SUMMARY:ROCK OF AGES
+DESCRIPTION:Legendäre 80er-Hits\, eine Live-Band auf der Bühne und Energi
+ e pur. Mitrocken im kompletten 80er-Rock-Look ausdrücklich erlaubt! Das e
+ nglischsprachige Musical Theatre Berlin bringt das ultimative 80er-Rock-Er
+ lebnis auf die Bühne - eine mitreißende Amateurproduktion des Broadway-M
+ usicals Rock of Ages
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=579
+END:VEVENT
+BEGIN:VEVENT
+UID:rock-of-ages-89fa8a28@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270214T180000
+SUMMARY:ROCK OF AGES
+DESCRIPTION:Legendäre 80er-Hits\, eine Live-Band auf der Bühne und Energi
+ e pur. Mitrocken im kompletten 80er-Rock-Look ausdrücklich erlaubt! Das e
+ nglischsprachige Musical Theatre Berlin bringt das ultimative 80er-Rock-Er
+ lebnis auf die Bühne - eine mitreißende Amateurproduktion des Broadway-M
+ usicals Rock of Ages
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=579
+END:VEVENT
+BEGIN:VEVENT
+UID:donna-the-show-3ef199d8@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270218T183000
+SUMMARY:Donna The Show
+DESCRIPTION:Entstanden aus dem Drang\, etwas Wagemutiges und Experimentelle
+ s auf die Bühne zu bringen\, lässt Donna The Show das Revue-Theater des 
+ 20. Jahrhundert in einer ungefilterten\, sinnlichen und experimentierfreud
+ igen Form neu aufleben.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=557
+END:VEVENT
+BEGIN:VEVENT
+UID:donna-the-show-84288f04@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270218T210000
+SUMMARY:Donna The Show
+DESCRIPTION:Entstanden aus dem Drang\, etwas Wagemutiges und Experimentelle
+ s auf die Bühne zu bringen\, lässt Donna The Show das Revue-Theater des 
+ 20. Jahrhundert in einer ungefilterten\, sinnlichen und experimentierfreud
+ igen Form neu aufleben.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=557
+END:VEVENT
+BEGIN:VEVENT
+UID:donna-the-show-f85cb9f7@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270219T183000
+SUMMARY:Donna The Show
+DESCRIPTION:Entstanden aus dem Drang\, etwas Wagemutiges und Experimentelle
+ s auf die Bühne zu bringen\, lässt Donna The Show das Revue-Theater des 
+ 20. Jahrhundert in einer ungefilterten\, sinnlichen und experimentierfreud
+ igen Form neu aufleben.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=557
+END:VEVENT
+BEGIN:VEVENT
+UID:donna-the-show-c214a5f5@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270219T210000
+SUMMARY:Donna The Show
+DESCRIPTION:Entstanden aus dem Drang\, etwas Wagemutiges und Experimentelle
+ s auf die Bühne zu bringen\, lässt Donna The Show das Revue-Theater des 
+ 20. Jahrhundert in einer ungefilterten\, sinnlichen und experimentierfreud
+ igen Form neu aufleben.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=557
+END:VEVENT
+BEGIN:VEVENT
+UID:ballet-of-lights-cinderella-472d9abc@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270221T153000
+SUMMARY:Ballet of Lights: Cinderella
+DESCRIPTION:Das klassische Märchen trifft auf modernes Ballett – mit leu
+ chtenden Kostümen\, beeindruckender Lichtinszenierung und einer Show\, di
+ e Magie neu definiert.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=564
+END:VEVENT
+BEGIN:VEVENT
+UID:ballet-of-lights-cinderella-bf55c4f9@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270221T181500
+SUMMARY:Ballet of Lights: Cinderella
+DESCRIPTION:Das klassische Märchen trifft auf modernes Ballett – mit leu
+ chtenden Kostümen\, beeindruckender Lichtinszenierung und einer Show\, di
+ e Magie neu definiert.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=564
+END:VEVENT
+BEGIN:VEVENT
+UID:june-kater-berliner-cocktail-iii-09d8e788@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270224T193000
+SUMMARY:June Kater: Berliner Cocktail III
+DESCRIPTION:Ein BERLINER COCKTAIL – kräftig geschüttelt\, nicht gerühr
+ t. Musik\, Varieté\, Swing & Bond-Sound im 20er-Jahre-Flair mit der fanta
+ stischen June Kater.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=577
+END:VEVENT
+BEGIN:VEVENT
+UID:mark-eitzel-our-man-in-e4937194@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270316T200000
+SUMMARY:Mark Eitzel (+ Our Man In The Field)
+DESCRIPTION:Mark Eitzel (American Music Club) kommt für seine erste Tourne
+ e seit zehn Jahren nach Deutschland. Neben älteren Klassikern des America
+ n Music Club\, die auf einem neuen Box-Set erscheinen werden\, wird Mark S
+ ongs aus früheren Soloalben und einer neuen Vinyl-EP spielen.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=566
+END:VEVENT
+BEGIN:VEVENT
+UID:serie-02d6adc360f54f8d@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270319T193000
+RRULE:FREQ=DAILY;COUNT=5
+SUMMARY:Burning Berlin – Das Dyke* Musical
+DESCRIPTION:Fast ein Jahrhundert nach Höhepunkt und Untergang der queeren 
+ Szene der Weimarer Republik bringt Burning Berlin die unerzählte Geschich
+ te der beiden lesbischen Pionier:innen Lotte Hahm und Käthe Fleischmann e
+ rstmals auf die Bühne.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=582
+END:VEVENT
+BEGIN:VEVENT
+UID:frack-spitzenhoeschen-19-f4c1aeb5@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270327T190000
+SUMMARY:Frack & Spitzenhöschen #19
+DESCRIPTION:Frack & Spitzenhöschen – die Grüne Fee und ihre Zauberwesen
+  entführen in ein wildes Abenteuer aus Theater\, Varieté und Burlesque. 
+ Magisch\, unsinnig und … nur für Erwachsene! Willkommen im Feenreich!
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=567
+END:VEVENT
+BEGIN:VEVENT
+UID:jordan-prince-royal-highness-comedy-954a361f@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270401T200000
+SUMMARY:Jordan Prince - Royal Highness Comedy Tour 2027
+DESCRIPTION:Mit seiner einzigartigen Sicht auf das Leben in Deutschland hat
+  Comedian und Content-Creator Jordan Prince zunächst Online ein großes P
+ ublikum begeistert\, das schon bald auch zahlreich in seine Live-Auftritte
+  strömte. Im Frühjahr 2027 bringt er seinen bissigen\, selbstironischen 
+ Humor im Rahmen seiner bisher größten Tour erneut auf die Bühne.
+LOCATION:Theater im Delphi\, Gustav-Adolf-Straße 2\, 13086 Berlin
+CATEGORIES:Theater
+URL:https://theater-im-delphi.de/programm/index.php?prod=568
+END:VEVENT
+END:VCALENDAR

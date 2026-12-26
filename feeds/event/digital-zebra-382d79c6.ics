@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:digital-zebra-382d79c6@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270114T130000
+DTEND;TZID=Europe/Berlin:20270114T160000
+SUMMARY:Digital-Zebra
+DESCRIPTION:*Am 28.12. macht das Angebot Winterpause :)*\n\nProbleme mit de
+ m Smartphone\, dem Internet oder mit digitalen Formularen?\nDann kommen Si
+ e zum Digital-Zebra!\nIch unterstütze Sie ohne Voranmeldung und kostenfre
+ i.\n\nMeine Servicezeiten in der Wolfdietrich-Schnurre-Bibliothek:\n\n*jed
+ en Donnerstag* von 13.00 - 16.00 Uhr\n*jeden 2. und 4. Montag* von 13.00 -
+  16.00 Uhr\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps:
+ //www.berlin.de/land/kalender/index.php?c=22&detail=294835
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://weissens.ee/#digital-zebra-382d79c6
+END:VEVENT
+END:VCALENDAR

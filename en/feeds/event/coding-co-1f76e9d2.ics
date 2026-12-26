@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:coding-co-1f76e9d2@weissens.ee
+DTSTAMP:20261226T212003Z
+DTSTART;TZID=Europe/Berlin:20270208T160000
+SUMMARY:Coding & Co.
+DESCRIPTION:MINT-Workshops in der Bibliothek für Kinder - die Altersempfeh
+ lung richtet sich je nach Thema\n\n*Bitte meldet euch an*unter (030) 90295
+  3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow. berlin.de\n\nDie n
+ ächsten Termine:\n\n*14.12. BlueBots*\nab 6 Jahre\n*21.12. Osmo*\nab 6 Ja
+ hre\n*11.01. Scratch*\nab 8 Jahre\n*25.01. Bluebots*\nab 6 Jahre\n*08.02. 
+ Osmo*\nab 6 Jahre*\n*22.02. Scratch*\nab 8 Jahre\n*08.03. Kein Coding - Fe
+ iertag*\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://w
+ ww.berlin.de/land/kalender/index.php?c=22&detail=270247
+LOCATION:Wolfdietrich-Schnurre-Bibliothek\, Bizetstraße 41\, 13088 Berlin
+CATEGORIES:Kultur
+URL:https://weissens.ee/#coding-co-1f76e9d2
+END:VEVENT
+END:VCALENDAR
