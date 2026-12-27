@@ -50,7 +50,6 @@
       "unknownIfMissing": true
     }
   },
-  "daysAhead": 30,
   "categoryMap": {
     "Ausstellung": "Kunst",
     "Bühne": "Theater",

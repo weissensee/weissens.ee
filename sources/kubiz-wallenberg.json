@@ -45,7 +45,6 @@
       "amountRegex": "(?i)eintritt\\W{0,3}(frei)"
     }
   },
-  "daysAhead": 120,
   "images": true,
   "status": {
     "lastAttempt": "2026-12-27T12:35:20Z",

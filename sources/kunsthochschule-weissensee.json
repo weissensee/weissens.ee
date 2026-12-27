@@ -59,7 +59,6 @@
       "unknownIfMissing": true
     }
   },
-  "daysAhead": 120,
   "include": [
     {
       "field": "location",
