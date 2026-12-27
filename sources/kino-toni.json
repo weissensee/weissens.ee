@@ -50,7 +50,6 @@
       "unknownIfMissing": true
     }
   },
-  "daysAhead": 120,
   "status": {
     "lastAttempt": "2026-12-27T14:57:02Z",
     "lastSuccess": "2026-12-27T14:57:02Z"

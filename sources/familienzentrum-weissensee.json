@@ -3,7 +3,6 @@
   "homepage": "https://www.familienzentrum-weissensee.de",
   "type": "wcs",
   "url": "https://www.familienzentrum-weissensee.de",
-  "daysAhead": 30,
   "wcsTypeIds": [
     27,
     28,
