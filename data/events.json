@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-28T04:30:32.792451694Z",
+  "generatedAt": "2026-12-28T15:28:06.800888306Z",
   "events": [
     {
       "id": "knirpsenfarm-werktags-winter@2026-12-28",
@@ -36,37 +36,6 @@
       "cancelled": false
     },
     {
-      "id": "indoorspielplatz-0-bis-3-jaehrige-b67d61bd",
-      "title": "Indoorspielplatz (0- bis 3-Jährige)",
-      "description": "Kinder wollen sich bewegen, toben und unter Kindern sein – auch bei schlechtem Wetter oder mal in einem kleinen, geschützten Raum. Unser Indoorspielplatz bietet den Kleinsten die Möglichkeit, sich in geschützter Umgebung auszutoben, zu spielen und neue Freund*innen kennenzulernen. Kommt vorbei und genießt gemeinsam mit euren Kindern eine fröhliche Spielzeit drinnen, warm und wetterunabhängig. Kinderwägen können parkseitig am hinteren Eingang abgestellt und abgeschlossen werden.\nMontag, 10 – 13 Uhr im Bewegungsraum (UG)\nAnmeldung: nicht erforderlich\nKosten: 2 € pro Treffen als Spende erwünscht",
-      "category": "Spielen",
-      "categories": [
-        "Spielen"
-      ],
-      "date": "2026-12-28",
-      "startTime": "10:00",
-      "endTime": "13:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 2
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/winterspielplatz-pexels-goumbik.jpg",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "kalimba-rambazimba-31a3a5c9",
       "title": "KALIMBA RAMBAZIMBA!",
       "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
@@ -98,100 +67,9 @@
       "cancelled": false
     },
     {
-      "id": "kochschule-schwarz-28e6f04c",
-      "title": "Kochschule Schwarz",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-28",
-      "startTime": "12:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/kochschule-schwarz",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "mittagstisch-fuer-alle-1e4923cf",
-      "title": "Mittagstisch für alle",
-      "description": "Kommen Sie vorbei und genießen Sie eine warme Suppe. Wir laden alle Nachbar*innen zum Mittagstisch ein.\nMontag von 12 - 13.30 Uhr im Saal (OG)\nKostenbeitrag: 1 €, Ermäßigung möglich\nAnmeldung: nicht erforderlich",
-      "category": "Nachbarschaft",
-      "categories": [
-        "Nachbarschaft"
-      ],
-      "date": "2026-12-28",
-      "startTime": "12:00",
-      "endTime": "13:30",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 1
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/mittagstisch.jpg",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "angry-birds-3-der-film-528c7994",
-      "title": "Angry Birds 3 - Der Film",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-28",
-      "startTime": "13:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "karten-und-brettspiele-fuer-alle-807e3759",
-      "title": "Karten- und Brettspiele für alle",
-      "description": "Wöchentlich findet unser geselliger Spiele-Nachmittag mit Hauscafé im Stadtteilzentrum statt.\nSchauen Sie gerne einfach vorbei, ob allein oder mit anderen Spielern im Gepäck.\nWann: Montag, 13.00 – 18.00 Uhr im Saal\nKosten: 2 € (1,50 €)",
+      "id": "spielenachmittag-ad224ba4",
+      "title": "Spielenachmittag",
+      "description": "Wöchentlich findet unser geselliger Spiele-Nachmittag mit Hauscafé im Stadtteilzentrum statt.\nSchauen Sie gerne einfach vorbei, ob allein oder mit anderen Spielern im Gepäck.\nWann: Montag, 13.00 – 18.00 Uhr im Saal\nKosten: 2 €",
       "category": "Spielen",
       "categories": [
         "Spielen"
@@ -209,70 +87,10 @@
       },
       "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
       "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/senioren._64b0fa38971df1.75369667.png",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/website_bild_spielenachmittag.png",
       "source": "stadtteilzentrum-weissensee",
       "sources": [
         "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-3bf7737e",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-28",
-      "startTime": "14:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "angry-birds-3-der-film-0927f7b3",
-      "title": "Angry Birds 3 - Der Film",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-28",
-      "startTime": "15:15",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -675,37 +493,6 @@
       "cancelled": false
     },
     {
-      "id": "kiezspaziergaenge-in-weissensee-e06468e1",
-      "title": "Kiezspaziergänge in Weißensee",
-      "description": "Gemeinsam statt allein unterwegs sein! Bei unseren Spaziergängen entdecken wir Weißensee, genießen die frische Luft und bleiben gemeinsam in Bewegung. In entspannter Atmosphäre ist Zeit für nette Gespräche, neue Begegnungen und kleine Entdeckungen im Kiez. Wer mag, kann den Nachmittag anschließend ab 16 Uhr bei Kaffee und Kuchen im Kiezcafé ausklingen lassen.\n\nWann: Jeden Dienstag, 14:30–15:30/15:45 Uhr\nTreffpunkt: 14:15 Uhr im Garten des Stadtteilzentrums\nOhne Anmeldung – einfach vorbeikommen!",
-      "category": "Nachbarschaft",
-      "categories": [
-        "Nachbarschaft"
-      ],
-      "date": "2026-12-29",
-      "startTime": "14:30",
-      "endTime": "15:45",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/website_+_nebenan.despazierg%C3%A4nge_durch_wei%C3%9Fensee.png",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "wie-verhext-0ea674fa",
       "title": "Wie verhext",
       "description": "",
@@ -759,37 +546,6 @@
       "source": "kino-toni",
       "sources": [
         "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "kiezcafe-41d9f632",
-      "title": "Kiezcafé",
-      "description": "Unser wöchentliches Café ist ein offener Treffpunkt für alle aus der Nachbarschaft. Hier könnt ihr neue Leute kennenlernen, Freund*innen treffen oder einfach entspannt den Nachmittag genießen.\n\nVor Ort gibt es Kaffee und Kuchen in unserem gemütlichen Saal. Außerdem könnt Ihr Spiele für Groß und Klein ausleihen.\n\nKommt vorbei, wir freuen uns auf Euch!\n\nWann: Jeden Dienstag von 16 - 18 Uhr\n\nWo: Im Saal",
-      "category": "Nachbarschaft",
-      "categories": [
-        "Nachbarschaft"
-      ],
-      "date": "2026-12-29",
-      "startTime": "16:00",
-      "endTime": "18:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/kiezcafe.jpg_67f3f62a434b30.47857496.jpeg",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -1411,37 +1167,6 @@
       "cancelled": false
     },
     {
-      "id": "mandala-zeichnen-kreativitaet-und-entspa-8f1f1f0e",
-      "title": "Mandala zeichnen – Kreativität und Entspannung",
-      "description": "In diesem Workshop entdecken Jugendliche ab 12 Jahren und Erwachsene die faszinierende Welt des Mandalazeichnens. Schritt für Schritt werden die Grundlagen vermittelt, sodass eigene Mandalas und kreative Muster entstehen können. Dabei sind der Fantasie keine Grenzen gesetzt!\n\nDas Zeichnen bietet nicht nur Raum für Kreativität, sondern auch eine kleine Auszeit vom Alltag. Durch das konzentrierte Gestalten kannst du zur Ruhe kommen, den Moment bewusst wahrnehmen und ganz im Hier und Jetzt sein.\n\nWann: Mittwochs, 16:00–17:30 Uhr\nFür wen: Jugendliche ab 12 Jahren und Erwachsene\nKosten: 10 € pro Person und Termin\nBitte mitbringen: Bleistift, Fineliner, Lineal, Geodreieck (oder Dreieck mit Winkelmesser) und Zirkel.\nAnmeldung unter: k_bode@gmx.de\nKursleitung: Katja Bode",
-      "category": "Kultur",
-      "categories": [
-        "Kultur"
-      ],
-      "date": "2026-12-30",
-      "startTime": "16:00",
-      "endTime": "17:30",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 10
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/website_+_nebenan.de_mandala.jpg",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "kinderphilharmonie-klassik-fuer-kleine-3-2415880a",
       "title": "KINDERPHILHARMONIE - Klassik für Kleine (3-7 Jahre)",
       "description": "Mit Glitzerswing ins neue Jahr",
@@ -1875,6 +1600,36 @@
       "cancelled": false
     },
     {
+      "id": "angry-birds-3-der-film-09e2ad6b",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-31",
+      "startTime": "14:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "angry-birds-3-der-film-9eb8617b",
       "title": "Angry Birds 3 - Der Film",
       "description": "",
@@ -1967,6 +1722,36 @@
       "cancelled": false
     },
     {
+      "id": "lieblingsmenschen-79b5fe48",
+      "title": "Lieblingsmenschen",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-31",
+      "startTime": "16:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "dinner-for-one-not-the-461a5350",
       "title": "Dinner for One – not the same procedure as last year / 31.12.26",
       "description": "In Berlin gibt es ganz eigene Traditionen: Zu Silvester läuft der wohl berühmteste und meistgesehene Fernsehsketch bei uns in einer ganz eigenen und anderen Theaterfassung in der Brotfabrik und das seit mehr als 25 Jahren!",
@@ -2018,6 +1803,36 @@
       },
       "organizer": "Kino Toni",
       "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "nur-getraeumt-c1d7d40f",
+      "title": "Nur geträumt",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2026-12-31",
+      "startTime": "19:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/nur-getraeumt",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -2276,6 +2091,36 @@
       "cancelled": false
     },
     {
+      "id": "angry-birds-3-der-film-2d81e633",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-01",
+      "startTime": "13:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "das-neinhorn-294dbd08",
       "title": "Das Neinhorn",
       "description": "",
@@ -2330,6 +2175,36 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "angry-birds-3-der-film-387f9e5b",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-01",
+      "startTime": "15:45",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2398,8 +2273,38 @@
       "cancelled": false
     },
     {
-      "id": "kochschule-schwarz-175625df",
+      "id": "kochschule-schwarz-a2b59c59",
       "title": "Kochschule Schwarz",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-01",
+      "startTime": "18:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "lieblingsmenschen-8a1334bc",
+      "title": "Lieblingsmenschen",
       "description": "",
       "category": "Kino",
       "categories": [
@@ -2417,7 +2322,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -2452,6 +2357,36 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "comedie-fran-aise-71ed46b3",
+      "title": "Comédie Française",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-01",
+      "startTime": "20:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/comedie-francaise",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2523,6 +2458,66 @@
       "cancelled": false
     },
     {
+      "id": "das-neinhorn-b82f3e57",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-02",
+      "startTime": "10:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "angry-birds-3-der-film-f689abe1",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-02",
+      "startTime": "10:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kalimba-rambazimba-9bdeae85",
       "title": "KALIMBA RAMBAZIMBA!",
       "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
@@ -2547,6 +2542,126 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "das-neinhorn-87ab132c",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-02",
+      "startTime": "12:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "angry-birds-3-der-film-f2d752a5",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-02",
+      "startTime": "12:45",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "das-neinhorn-70597302",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-02",
+      "startTime": "14:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "lilly-und-die-kaengurus-8d1574bc",
+      "title": "Lilly und die Kängurus",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-02",
+      "startTime": "15:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/lilly-und-die-kaengurus",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2585,6 +2700,36 @@
       "cancelled": false
     },
     {
+      "id": "das-neinhorn-0bf2fc17",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-02",
+      "startTime": "16:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "helene-weigel-revoltionaerin-im-rampenli-5eacbe4a",
       "title": "Helene Weigel – Revoltionärin im Rampenlicht",
       "description": "D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bis heute bedeutet sie die Welt für jene Bretter, die die Welt bedeuten. Helene Weigel hat ein unglaubliches Vermächtnis hinterlassen",
@@ -2609,6 +2754,66 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-1a014b9f",
+      "title": "Kochschule Schwarz",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-02",
+      "startTime": "17:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "lieblingsmenschen-475e30d1",
+      "title": "Lieblingsmenschen",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-02",
+      "startTime": "18:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2671,6 +2876,66 @@
       "source": "theater-im-delphi",
       "sources": [
         "theater-im-delphi"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "nur-getraeumt-355468dd",
+      "title": "Nur geträumt",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-02",
+      "startTime": "20:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/nur-getraeumt",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "comedie-fran-aise-faa28210",
+      "title": "Comédie Française",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-02",
+      "startTime": "20:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/comedie-francaise",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2772,6 +3037,66 @@
       "cancelled": false
     },
     {
+      "id": "das-neinhorn-42961db7",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-03",
+      "startTime": "10:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wie-verhext-8acbe978",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-03",
+      "startTime": "10:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kalimba-rambazimba-37387281",
       "title": "KALIMBA RAMBAZIMBA!",
       "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
@@ -2796,6 +3121,126 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "das-neinhorn-003f366d",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-03",
+      "startTime": "12:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "angry-birds-3-der-film-cbfbd91f",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-03",
+      "startTime": "12:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "das-neinhorn-f16d1b7f",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-03",
+      "startTime": "14:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "angry-birds-3-der-film-a898746a",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-03",
+      "startTime": "14:45",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2898,6 +3343,36 @@
       "cancelled": false
     },
     {
+      "id": "das-neinhorn-5780c528",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-03",
+      "startTime": "16:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "helene-weigel-revoltionaerin-im-rampenli-b8694cc9",
       "title": "Helene Weigel – Revoltionärin im Rampenlicht",
       "description": "D/A 2026 | 102 min | Dokumentarfilm | R: Maria Wischnewski | Bis heute bedeutet sie die Welt für jene Bretter, die die Welt bedeuten. Helene Weigel hat ein unglaubliches Vermächtnis hinterlassen",
@@ -2929,6 +3404,66 @@
       "cancelled": false
     },
     {
+      "id": "kochschule-schwarz-ebc5595e",
+      "title": "Kochschule Schwarz",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-03",
+      "startTime": "17:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "lieblingsmenschen-219901d7",
+      "title": "Lieblingsmenschen",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-03",
+      "startTime": "18:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "the-fence-bd4aeb8b",
       "title": "The Fence",
       "description": "F 2025 | 107 min | Spielfilm | R: Claire Denis | OmU | Eine große Baustelle an einem nicht näher genannten Ort in Westafrika. Der Bauleiter Horn (Matt Dillon) wohnt mit seinem Kollegen Cal (Tom Blyth), einem jungen Ingenieur, auf dem Gelände.",
@@ -2953,6 +3488,36 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "comedie-fran-aise-84910a1b",
+      "title": "Comédie Française",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-03",
+      "startTime": "19:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/comedie-francaise",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3024,37 +3589,6 @@
       "cancelled": false
     },
     {
-      "id": "indoorspielplatz-0-bis-3-jaehrige-7ef81e59",
-      "title": "Indoorspielplatz (0- bis 3-Jährige)",
-      "description": "Kinder wollen sich bewegen, toben und unter Kindern sein – auch bei schlechtem Wetter oder mal in einem kleinen, geschützten Raum. Unser Indoorspielplatz bietet den Kleinsten die Möglichkeit, sich in geschützter Umgebung auszutoben, zu spielen und neue Freund*innen kennenzulernen. Kommt vorbei und genießt gemeinsam mit euren Kindern eine fröhliche Spielzeit drinnen, warm und wetterunabhängig. Kinderwägen können parkseitig am hinteren Eingang abgestellt und abgeschlossen werden.\nMontag, 10 – 13 Uhr im Bewegungsraum (UG)\nAnmeldung: nicht erforderlich\nKosten: 2 € pro Treffen als Spende erwünscht",
-      "category": "Spielen",
-      "categories": [
-        "Spielen"
-      ],
-      "date": "2027-01-04",
-      "startTime": "10:00",
-      "endTime": "13:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 2
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/winterspielplatz-pexels-goumbik.jpg",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "kalimba-rambazimba-8426fc5e",
       "title": "KALIMBA RAMBAZIMBA!",
       "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
@@ -3086,30 +3620,29 @@
       "cancelled": false
     },
     {
-      "id": "mittagstisch-fuer-alle-df4d19da",
-      "title": "Mittagstisch für alle",
-      "description": "Kommen Sie vorbei und genießen Sie eine warme Suppe. Wir laden alle Nachbar*innen zum Mittagstisch ein.\nMontag von 12 - 13.30 Uhr im Saal (OG)\nKostenbeitrag: 1 €, Ermäßigung möglich\nAnmeldung: nicht erforderlich",
-      "category": "Nachbarschaft",
+      "id": "das-neinhorn-eefff265",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
       "categories": [
-        "Nachbarschaft"
+        "Kino"
       ],
       "date": "2027-01-04",
-      "startTime": "12:00",
-      "endTime": "13:30",
+      "startTime": "13:00",
+      "endTime": "",
       "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
       },
       "price": {
         "free": false,
-        "amount": 1
+        "amount": null
       },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/mittagstisch.jpg",
-      "source": "stadtteilzentrum-weissensee",
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
       "sources": [
-        "stadtteilzentrum-weissensee"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3117,9 +3650,9 @@
       "cancelled": false
     },
     {
-      "id": "karten-und-brettspiele-fuer-alle-5f319442",
-      "title": "Karten- und Brettspiele für alle",
-      "description": "Wöchentlich findet unser geselliger Spiele-Nachmittag mit Hauscafé im Stadtteilzentrum statt.\nSchauen Sie gerne einfach vorbei, ob allein oder mit anderen Spielern im Gepäck.\nWann: Montag, 13.00 – 18.00 Uhr im Saal\nKosten: 2 € (1,50 €)",
+      "id": "spielenachmittag-b97e25bf",
+      "title": "Spielenachmittag",
+      "description": "Wöchentlich findet unser geselliger Spiele-Nachmittag mit Hauscafé im Stadtteilzentrum statt.\nSchauen Sie gerne einfach vorbei, ob allein oder mit anderen Spielern im Gepäck.\nWann: Montag, 13.00 – 18.00 Uhr im Saal\nKosten: 2 €",
       "category": "Spielen",
       "categories": [
         "Spielen"
@@ -3137,10 +3670,100 @@
       },
       "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
       "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/senioren._64b0fa38971df1.75369667.png",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/website_bild_spielenachmittag.png",
       "source": "stadtteilzentrum-weissensee",
       "sources": [
         "stadtteilzentrum-weissensee"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wie-verhext-c336027c",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-04",
+      "startTime": "13:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "das-neinhorn-c49fab8c",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-04",
+      "startTime": "15:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "angry-birds-3-der-film-8e8638e3",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-04",
+      "startTime": "15:45",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3200,6 +3823,36 @@
       "cancelled": false
     },
     {
+      "id": "das-neinhorn-7a7131a5",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-04",
+      "startTime": "17:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "folies-die-lust-mit-der-3108ba65",
       "title": "Folies – Die Lust mit der Liebe",
       "description": "KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Boulianne | OmU | 16 Jahre, zwei Kinder, ein perfektes Team. Und im Bett? Ist die Luft raus.",
@@ -3231,6 +3884,66 @@
       "cancelled": false
     },
     {
+      "id": "kochschule-schwarz-9acdaabe",
+      "title": "Kochschule Schwarz",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-04",
+      "startTime": "18:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "lieblingsmenschen-5506d6ae",
+      "title": "Lieblingsmenschen",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-04",
+      "startTime": "19:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "the-fence-f48db0b1",
       "title": "The Fence",
       "description": "F 2025 | 107 min | Spielfilm | R: Claire Denis | OmU | Eine große Baustelle an einem nicht näher genannten Ort in Westafrika. Der Bauleiter Horn (Matt Dillon) wohnt mit seinem Kollegen Cal (Tom Blyth), einem jungen Ingenieur, auf dem Gelände.",
@@ -3255,6 +3968,36 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "comedie-fran-aise-b51f895b",
+      "title": "Comédie Française",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-04",
+      "startTime": "20:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/comedie-francaise",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3389,30 +4132,89 @@
       "cancelled": false
     },
     {
-      "id": "kiezspaziergaenge-in-weissensee-2425249c",
-      "title": "Kiezspaziergänge in Weißensee",
-      "description": "Gemeinsam statt allein unterwegs sein! Bei unseren Spaziergängen entdecken wir Weißensee, genießen die frische Luft und bleiben gemeinsam in Bewegung. In entspannter Atmosphäre ist Zeit für nette Gespräche, neue Begegnungen und kleine Entdeckungen im Kiez. Wer mag, kann den Nachmittag anschließend ab 16 Uhr bei Kaffee und Kuchen im Kiezcafé ausklingen lassen.\n\nWann: Jeden Dienstag, 14:30–15:30/15:45 Uhr\nTreffpunkt: 14:15 Uhr im Garten des Stadtteilzentrums\nOhne Anmeldung – einfach vorbeikommen!",
-      "category": "Nachbarschaft",
+      "id": "das-neinhorn-27fb7fec",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
       "categories": [
-        "Nachbarschaft"
+        "Kino"
       ],
       "date": "2027-01-05",
-      "startTime": "14:30",
-      "endTime": "15:45",
+      "startTime": "13:00",
+      "endTime": "",
       "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
       },
       "price": {
         "free": false,
         "amount": null
       },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/website_+_nebenan.despazierg%C3%A4nge_durch_wei%C3%9Fensee.png",
-      "source": "stadtteilzentrum-weissensee",
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
       "sources": [
-        "stadtteilzentrum-weissensee"
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wie-verhext-db4bcdd6",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-05",
+      "startTime": "13:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "das-neinhorn-88058d18",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-05",
+      "startTime": "15:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3446,30 +4248,59 @@
       "cancelled": false
     },
     {
-      "id": "kiezcafe-087bb85a",
-      "title": "Kiezcafé",
-      "description": "Unser wöchentliches Café ist ein offener Treffpunkt für alle aus der Nachbarschaft. Hier könnt ihr neue Leute kennenlernen, Freund*innen treffen oder einfach entspannt den Nachmittag genießen.\n\nVor Ort gibt es Kaffee und Kuchen in unserem gemütlichen Saal. Außerdem könnt Ihr Spiele für Groß und Klein ausleihen.\n\nKommt vorbei, wir freuen uns auf Euch!\n\nWann: Jeden Dienstag von 16 - 18 Uhr\n\nWo: Im Saal",
-      "category": "Nachbarschaft",
+      "id": "angry-birds-3-der-film-cb725c7b",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
       "categories": [
-        "Nachbarschaft"
+        "Kino"
       ],
       "date": "2027-01-05",
-      "startTime": "16:00",
-      "endTime": "18:00",
+      "startTime": "15:45",
+      "endTime": "",
       "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
       },
       "price": {
         "free": false,
         "amount": null
       },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/kiezcafe.jpg_67f3f62a434b30.47857496.jpeg",
-      "source": "stadtteilzentrum-weissensee",
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
       "sources": [
-        "stadtteilzentrum-weissensee"
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "das-neinhorn-a580f7f2",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-05",
+      "startTime": "17:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3501,6 +4332,36 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "kochschule-schwarz-c895ba87",
+      "title": "Kochschule Schwarz",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-05",
+      "startTime": "18:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3558,6 +4419,66 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "lieblingsmenschen-dff557dd",
+      "title": "Lieblingsmenschen",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-05",
+      "startTime": "19:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "comedie-fran-aise-1b9f5a00",
+      "title": "Comédie Française",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-05",
+      "startTime": "20:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/comedie-francaise",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3686,6 +4607,126 @@
       "cancelled": false
     },
     {
+      "id": "das-neinhorn-2ecd3267",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-06",
+      "startTime": "13:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "wie-verhext-807b8441",
+      "title": "Wie verhext",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-06",
+      "startTime": "13:15",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/wie-verhext",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "das-neinhorn-8ec8fbef",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-06",
+      "startTime": "15:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "angry-birds-3-der-film-1849be04",
+      "title": "Angry Birds 3 - Der Film",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-06",
+      "startTime": "15:45",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/angry-birds-3",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "gemeinsam-stricken-2f405397",
       "title": "Gemeinsam Stricken",
       "description": "Wir treffen uns in der Bibliothek, um gemeinsam zu Stricken! Das Angebot richtet sich an *alle Altersgruppen*, für Anfänger_innen und Fortgeschrittene.\n\nGerne können eigene Materialien mitgebracht werden, ein Grundstock zum Einstieg ist vorhanden.\n\nWir Stricken in der KreativLounge in der 1. Etage\n\n*Anmeldung erwünscht* unter (030) 90295-3867 oder wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=253708",
@@ -3712,30 +4753,29 @@
       "cancelled": false
     },
     {
-      "id": "mandala-zeichnen-kreativitaet-und-entspa-cfcdb67c",
-      "title": "Mandala zeichnen – Kreativität und Entspannung",
-      "description": "In diesem Workshop entdecken Jugendliche ab 12 Jahren und Erwachsene die faszinierende Welt des Mandalazeichnens. Schritt für Schritt werden die Grundlagen vermittelt, sodass eigene Mandalas und kreative Muster entstehen können. Dabei sind der Fantasie keine Grenzen gesetzt!\n\nDas Zeichnen bietet nicht nur Raum für Kreativität, sondern auch eine kleine Auszeit vom Alltag. Durch das konzentrierte Gestalten kannst du zur Ruhe kommen, den Moment bewusst wahrnehmen und ganz im Hier und Jetzt sein.\n\nWann: Mittwochs, 16:00–17:30 Uhr\nFür wen: Jugendliche ab 12 Jahren und Erwachsene\nKosten: 10 € pro Person und Termin\nBitte mitbringen: Bleistift, Fineliner, Lineal, Geodreieck (oder Dreieck mit Winkelmesser) und Zirkel.\nAnmeldung unter: k_bode@gmx.de\nKursleitung: Katja Bode",
-      "category": "Kultur",
+      "id": "das-neinhorn-c518a7a1",
+      "title": "Das Neinhorn",
+      "description": "",
+      "category": "Kino",
       "categories": [
-        "Kultur"
+        "Kino"
       ],
       "date": "2027-01-06",
-      "startTime": "16:00",
-      "endTime": "17:30",
+      "startTime": "17:00",
+      "endTime": "",
       "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
       },
       "price": {
         "free": false,
-        "amount": 10
+        "amount": null
       },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/website_+_nebenan.de_mandala.jpg",
-      "source": "stadtteilzentrum-weissensee",
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/das-neinhorn",
+      "source": "kino-toni",
       "sources": [
-        "stadtteilzentrum-weissensee"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3774,6 +4814,66 @@
       "cancelled": false
     },
     {
+      "id": "kochschule-schwarz-8e450add",
+      "title": "Kochschule Schwarz",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-06",
+      "startTime": "18:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "lieblingsmenschen-1f1717f0",
+      "title": "Lieblingsmenschen",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-06",
+      "startTime": "19:00",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
       "id": "kochschule-schwarz-ecd4de22",
       "title": "Kochschule Schwarz",
       "description": "AT/D 2026 | 105 min | Spielfilm | R: Dani Levy | Als das legendäre jüdische Restaurant Schwarz 1938 in München zerstört wird, erfindet der charismatische Schwindler Edgar kurzerhand eine Kochschule für Juden",
@@ -3798,6 +4898,36 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "comedie-fran-aise-422cb2f2",
+      "title": "Comédie Française",
+      "description": "",
+      "category": "Kino",
+      "categories": [
+        "Kino"
+      ],
+      "date": "2027-01-06",
+      "startTime": "20:30",
+      "endTime": "",
+      "location": {
+        "name": "Kino Toni",
+        "address": "Antonplatz 1, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null
+      },
+      "organizer": "Kino Toni",
+      "url": "https://kino-toni.de/film/comedie-francaise",
+      "source": "kino-toni",
+      "sources": [
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -16641,6 +17771,38 @@
       "source": "wolfdietrich-schnurre-bibliothek",
       "sources": [
         "wolfdietrich-schnurre-bibliothek"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "luca-leander-wolz-4c51109a",
+      "title": "Luca-Leander Wolz",
+      "description": "Du bist nicht schuld an Deinem Struggle",
+      "category": "Kultur",
+      "categories": [
+        "Kultur"
+      ],
+      "date": "2027-05-04",
+      "startTime": "20:00",
+      "endTime": "",
+      "location": {
+        "name": "Peter Edel",
+        "address": "Berliner Allee 125, 13088 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": null,
+        "advance": 34.7
+      },
+      "organizer": "Landstreicher Konzerte",
+      "url": "https://www.peteredel.de/events/luca-leander-wolz-104669/",
+      "image": "https://www.peteredel.de/assets/images/events/104669.jpg",
+      "source": "peter-edel",
+      "sources": [
+        "peter-edel"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
