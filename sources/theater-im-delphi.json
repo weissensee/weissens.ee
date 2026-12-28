@@ -3,6 +3,7 @@
   "homepage": "https://theater-im-delphi.de",
   "type": "html",
   "url": "https://theater-im-delphi.de/programm/",
+  "defaultDuration": 120,
   "itemSelector": "table.program_table tr",
   "sectionSelector": "h2.month",
   "extract": {

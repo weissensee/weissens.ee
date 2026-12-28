@@ -3,6 +3,7 @@
   "homepage": "https://kino-toni.de",
   "type": "html",
   "url": "https://kino-toni.de/programm/",
+  "defaultDuration": 120,
   "itemSelector": "div.program_entry",
   "sectionSelector": "h3.program_date1",
   "extract": {
