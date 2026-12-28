@@ -3,7 +3,6 @@
   "homepage": "https://www.peteredel.de",
   "type": "html",
   "url": "https://www.peteredel.de/events/",
-  "defaultDuration": 120,
   "itemSelector": "li.card-event",
   "extract": {
     "advance": {

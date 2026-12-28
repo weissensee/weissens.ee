@@ -3,7 +3,6 @@
   "homepage": "https://www.stz-weissensee.de",
   "type": "html",
   "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-  "defaultDuration": 120,
   "itemSelector": "#jevents_body .schatten",
   "extract": {
     "category": "a.ev_link_cat",

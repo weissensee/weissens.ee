@@ -3,7 +3,6 @@
   "homepage": "https://freilichtbuehne-weissensee.de",
   "type": "ical",
   "url": "https://freilichtbuehne-weissensee.de/events.ics",
-  "defaultDuration": 120,
   "daysAhead": 360,
   "organizer": "Freilichtbühne Weißensee",
   "locationDefault": "Freilichtbühne Weißensee, Große Seestraße 10, 13086 Berlin",
