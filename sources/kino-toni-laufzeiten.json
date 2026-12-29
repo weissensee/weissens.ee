@@ -55,6 +55,10 @@
     "duration": {
       "path": "section",
       "regex": "(\\d{2,3})\\s*Min\\."
+    },
+    "price": {
+      "amountPath": "price",
+      "unknownIfMissing": true
     }
   }
 }
