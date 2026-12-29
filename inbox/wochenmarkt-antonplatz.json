@@ -2,6 +2,7 @@
   "title": "Wochenmarkt Antonplatz",
   "description": "Wochenmarkt auf dem Antonplatz, dienstags und freitags. An Feiertagen kein Markt.\n\nÖffnungszeiten laut OpenStreetMap (nicht weiter bestätigt).",
   "category": "Markt",
+  "price": { "free": true },
   "startTime": "09:00",
   "endTime": "18:00",
   "location": {
