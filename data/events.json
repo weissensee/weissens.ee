@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-29T12:03:37.436363661Z",
+  "generatedAt": "2026-12-29T12:06:35.46244134Z",
   "events": [
     {
       "id": "knirpsenfarm-werktags-winter@2026-12-29",
@@ -3185,7 +3185,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -6829,7 +6829,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -9015,7 +9015,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -11353,7 +11353,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -15173,7 +15173,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -16717,7 +16717,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -18346,7 +18346,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -19749,7 +19749,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -20897,7 +20897,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -22127,7 +22127,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -23402,7 +23402,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -24461,7 +24461,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -25441,7 +25441,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -26438,7 +26438,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -27523,7 +27523,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -28425,7 +28425,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -33338,7 +33338,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -34309,7 +34309,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -35342,7 +35342,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -36330,7 +36330,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",
@@ -37270,7 +37270,7 @@
         "address": "Hansastraße 188, 13088 Berlin"
       },
       "price": {
-        "free": false,
+        "free": true,
         "amount": null
       },
       "organizer": "HansaMarkt",

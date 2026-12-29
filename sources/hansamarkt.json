@@ -10,7 +10,6 @@
     }
   },
   "mapping": {
-    "price": { "unknownIfMissing": false },
     "title": {
       "default": "HansaMarkt – Trödelmarkt Weißensee"
     },
@@ -39,10 +38,13 @@
     "end": {
       "format": "02.01.2006 15:04",
       "template": "{datum} 16:00"
+    },
+    "price": {
+      "unknownIfMissing": false
     }
   },
   "status": {
-    "lastAttempt": "2026-12-29T12:03:18Z",
-    "lastSuccess": "2026-12-29T12:03:18Z"
+    "lastAttempt": "2026-12-29T12:06:16Z",
+    "lastSuccess": "2026-12-29T12:06:16Z"
   }
 }
