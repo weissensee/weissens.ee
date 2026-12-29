@@ -70,6 +70,7 @@
     },
     "price": {
       "amountPath": "price",
+      "amountRegex": "(?i)(frei|\\d+(?:,\\d+)?)",
       "unknownIfMissing": true
     }
   },
