@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-29T12:30:16.011576607Z",
+  "generatedAt": "2026-12-29T14:27:59.234454071Z",
   "events": [
     {
       "id": "knirpsenfarm-werktags-winter@2026-12-29",
@@ -182,70 +182,6 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "wie-verhext-0ea674fa",
-      "title": "Wie verhext",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-29",
-      "startTime": "14:30",
-      "endTime": "",
-      "assumedDuration": 105,
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "angry-birds-3-der-film-8799131f",
-      "title": "Angry Birds 3 - Der Film",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-29",
-      "startTime": "15:15",
-      "endTime": "",
-      "assumedDuration": 105,
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
