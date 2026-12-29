@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-29T12:06:35.46244134Z",
+  "generatedAt": "2026-12-29T12:29:15.263365378Z",
   "events": [
     {
       "id": "knirpsenfarm-werktags-winter@2026-12-29",
@@ -26469,7 +26469,7 @@
       },
       "price": {
         "free": false,
-        "amount": 5
+        "amount": null
       },
       "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
       "url": "https://www.stz-weissensee.de/veranstaltungen.html",
@@ -34340,7 +34340,7 @@
       },
       "price": {
         "free": false,
-        "amount": 5
+        "amount": null
       },
       "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
       "url": "https://www.stz-weissensee.de/veranstaltungen.html",
