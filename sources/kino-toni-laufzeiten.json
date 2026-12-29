@@ -2,6 +2,7 @@
   "label": "Kino Toni (Laufzeiten)",
   "homepage": "https://kino-toni.de",
   "type": "html",
+  "url": "{item}",
   "steps": [
     {
       "url": "https://kino-toni.de/programmuebersicht/",
@@ -14,7 +15,6 @@
       }
     }
   ],
-  "url": "{item}",
   "forEach": {
     "var": "films"
   },
@@ -60,5 +60,9 @@
       "amountPath": "price",
       "unknownIfMissing": true
     }
+  },
+  "status": {
+    "lastAttempt": "2026-12-29T12:02:41Z",
+    "lastSuccess": "2026-12-29T12:02:41Z"
   }
 }
