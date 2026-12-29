@@ -25,7 +25,7 @@
     "place": ".headline p:nth-of-type(3) strong",
     "price": {
       "selector": ".headline",
-      "regex": "(?i)(?:kosten|kostenbeitrag|eintritt)[^:]*:\\s*(\\d+(?:,\\d+)?)\\s*€|(?:kosten\\s*:|eintritt\\b)[^.€\\d]{0,60}?\\b(kostenlos|kostenfrei)|eintritt\\W{0,3}(frei)|(frei)e[mnr]\\s+eintritt"
+      "regex": "(?i)(?:kosten|kostenbeitrag|eintritt)[^:]*:[\\s\\p{Zs}]*\\d+(?:,\\d+)?[\\s\\p{Zs}]*€[\\s\\p{Zs}]*zzgl\\.[^:.]{0,30}?aus[\\s\\p{Zs}]+dem[\\s\\p{Zs}]+Verkaufserlös|(?:kosten|kostenbeitrag|eintritt)[^:]*:\\s*(\\d+(?:,\\d+)?)\\s*€|(?:kosten\\s*:|eintritt\\b)[^.€\\d]{0,60}?\\b(kostenlos|kostenfrei)|eintritt\\W{0,3}(frei)|(frei)e[mnr]\\s+eintritt"
     },
     "registration": {
       "selector": ".headline",
