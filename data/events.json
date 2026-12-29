@@ -1,281 +1,7 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-28T17:59:54.984217493Z",
+  "generatedAt": "2026-12-29T01:30:33.910740713Z",
   "events": [
-    {
-      "id": "knirpsenfarm-werktags-winter@2026-12-28",
-      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
-      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWinterzeit (Oktober bis März): Montag bis Freitag 9–16:30 Uhr, Wochenende und Feiertage 9–16 Uhr.",
-      "category": "Natur",
-      "categories": [
-        "Natur"
-      ],
-      "date": "2026-12-28",
-      "startTime": "09:00",
-      "endTime": "16:30",
-      "location": {
-        "name": "Kinderbauernhof Knirpsenfarm",
-        "address": "Malchower Chaussee 2, 13051 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Malchower Grashüpfer e.V.",
-      "url": "https://knirpsenfarm-berlin.de/",
-      "source": "inbox",
-      "sources": [
-        "inbox"
-      ],
-      "aliases": [
-        "kinderbauernhof-knirpsenfarm-geoeffnet-8e6da17b"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": true,
-      "cancelled": false
-    },
-    {
-      "id": "kalimba-rambazimba-31a3a5c9",
-      "title": "KALIMBA RAMBAZIMBA!",
-      "description": "Inklusives Soundprojekt »Begegnung. Töne. Klänge. Malerei« 2024 – 2026 | Hier ist ein WIR entstanden. Wir haben uns gegenseitig inspiriert, miteinander gelacht, voneinander gelernt und einander zugehört.",
-      "category": "Kunst",
-      "categories": [
-        "Kunst"
-      ],
-      "date": "2026-12-28",
-      "startTime": "11:00",
-      "endTime": "20:00",
-      "location": {
-        "name": "GALERIE Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": true,
-        "amount": null
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/kalimba-rambazimba/2026-12-28/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/10/SOFT-OPENING.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "spielenachmittag-ad224ba4",
-      "title": "Spielenachmittag",
-      "description": "Wöchentlich findet unser geselliger Spiele-Nachmittag mit Hauscafé im Stadtteilzentrum statt.\nSchauen Sie gerne einfach vorbei, ob allein oder mit anderen Spielern im Gepäck.\nWann: Montag, 13.00 – 18.00 Uhr im Saal\nKosten: 2 €",
-      "category": "Spielen",
-      "categories": [
-        "Spielen"
-      ],
-      "date": "2026-12-28",
-      "startTime": "13:00",
-      "endTime": "18:00",
-      "location": {
-        "name": "Stadtteilzentrum Weißensee",
-        "address": "Pistoriusstraße 23, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 2
-      },
-      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
-      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
-      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/website_bild_spielenachmittag.png",
-      "source": "stadtteilzentrum-weissensee",
-      "sources": [
-        "stadtteilzentrum-weissensee"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "kamishibai-erzaehltheater-788e3254",
-      "title": "Kamishibai Erzähltheater",
-      "description": "Immer montags (außer in den Sommerferien) um 16:30 in der Kinderbibliothek am Podest\nWir haben viele spannende und lustige Geschichten für neugierige Kinder parat - abwechselnd auf Deutsch (jeden 1. und 3. Montag des Monats) und *auch mehrsprachig* (jeden 2. und 4. Montag des Monats)\n\nEine Anmeldung ist nicht nötig, kommt einfach vorbei - wir freuen uns auf euch!\n\nAlle weiteren Veranstaltungsdetails finden Sie hier:\nhttps://www.berlin.de/land/kalender/index.php?c=22\u0026detail=241924",
-      "category": "Kultur",
-      "date": "2026-12-28",
-      "startTime": "16:30",
-      "endTime": "",
-      "location": {
-        "name": "Wolfdietrich-Schnurre-Bibliothek, Bizetstraße 41, 13088 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Stadtbibliothek Pankow",
-      "url": "https://weissens.ee/#kamishibai-erzaehltheater-788e3254",
-      "source": "wolfdietrich-schnurre-bibliothek",
-      "sources": [
-        "wolfdietrich-schnurre-bibliothek"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "nur-getraeumt-e72fb508",
-      "title": "Nur geträumt",
-      "description": "F 2026 | 119 min | Spielfilm | R: Olivier Nakache | Éric Toledano | DF | 1985, ein Vorort von Paris: Bei Familie Dayan herrscht der ganz normale Wahnsinn.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-28",
-      "startTime": "16:30",
-      "endTime": "18:30",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/nur-getraeumt/2026-12-28/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Nur-getrauumt_copyright.Weltkino-Filmverleih.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "folies-die-lust-mit-der-90129a27",
-      "title": "Folies – Die Lust mit der Liebe",
-      "description": "KA 2025 | 101 min | Spielfilm | R: Alexandre Auger | Eric K. Boulianne | OmU | 16 Jahre, zwei Kinder, ein perfektes Team. Und im Bett? Ist die Luft raus.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-28",
-      "startTime": "18:45",
-      "endTime": "21:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/folies-die-lust-mit-der-liebe/2026-12-28/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/Follies_copyright.Filmperlen.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "kochschule-schwarz-e7adc0b9",
-      "title": "Kochschule Schwarz",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-28",
-      "startTime": "19:30",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/kochschule-schwarz",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "comedie-fran-aise-76a448e7",
-      "title": "Comédie Française",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-28",
-      "startTime": "20:00",
-      "endTime": "",
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/comedie-francaise",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "we-are-all-strangers-6d1eefff",
-      "title": "We Are All Strangers",
-      "description": "SG 2026 | 157 min | Spielfilm | R: Anthony Chen | OmU | Im heutigen Singapur lebt der 21-jährige Junyang in jugendlicher Leichtigkeit, während sein Vater darum kämpft ihr bescheidenes Leben zusammenzuhalten.",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-28",
-      "startTime": "20:45",
-      "endTime": "23:00",
-      "location": {
-        "name": "KINO Brotfabrik",
-        "address": "Caligariplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": 7
-      },
-      "organizer": "Brotfabrik Berlin",
-      "url": "https://brotfabrik-berlin.de/veranstaltung/we-are-all-strangers/2026-12-28/",
-      "image": "https://brotfabrik-berlin.de/wp-content/uploads/2026/11/We-Are-All-Strangers_copyright.Rapid-Eye-Movies.jpg",
-      "source": "brotfabrik",
-      "sources": [
-        "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
     {
       "id": "knirpsenfarm-werktags-winter@2026-12-29",
       "title": "Kinderbauernhof Knirpsenfarm geöffnet",
@@ -13971,6 +13697,36 @@
       "cancelled": false
     },
     {
+      "id": "knirpsenfarm-wochenende@2027-02-27",
+      "title": "Kinderbauernhof Knirpsenfarm geöffnet",
+      "description": "Rund 100 Haus- und Bauernhoftiere und manche Exoten hautnah erleben. Ein Projekt des Malchower Grashüpfer e.V., finanziert über Spenden.\n\nWochenende und Feiertage ganzjährig 9–16 Uhr.",
+      "category": "Natur",
+      "categories": [
+        "Natur"
+      ],
+      "date": "2027-02-27",
+      "startTime": "09:00",
+      "endTime": "16:00",
+      "location": {
+        "name": "Kinderbauernhof Knirpsenfarm",
+        "address": "Malchower Chaussee 2, 13051 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "Malchower Grashüpfer e.V.",
+      "url": "https://knirpsenfarm-berlin.de/",
+      "source": "inbox",
+      "sources": [
+        "inbox"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": true,
+      "cancelled": false
+    },
+    {
       "id": "hansamarkt-troedelmarkt-weissensee-6e2ffb2a",
       "title": "HansaMarkt – Trödelmarkt Weißensee",
       "description": "Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. Für Besucher 9–16 Uhr.",
@@ -19994,6 +19750,67 @@
       "source": "peter-edel",
       "sources": [
         "peter-edel"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "hansamarkt-troedelmarkt-weissensee-cdb46167",
+      "title": "HansaMarkt – Trödelmarkt Weißensee",
+      "description": "Trödel- und Flohmarkt auf dem Parkplatz an der Hansastraße. Für Besucher 9–16 Uhr.",
+      "category": "Markt",
+      "categories": [
+        "Markt"
+      ],
+      "date": "2027-06-27",
+      "startTime": "09:00",
+      "endTime": "16:00",
+      "location": {
+        "name": "HansaMarkt – Trödelmarkt Weißensee",
+        "address": "Hansastraße 188, 13088 Berlin"
+      },
+      "price": {
+        "free": true,
+        "amount": null
+      },
+      "organizer": "HansaMarkt",
+      "url": "https://www.hansamarkt.de/",
+      "source": "hansamarkt",
+      "sources": [
+        "hansamarkt"
+      ],
+      "ticketRequired": false,
+      "registrationRequired": false,
+      "familyFriendly": false,
+      "cancelled": false
+    },
+    {
+      "id": "tanztee-fuer-alle-38995adb",
+      "title": "Tanztee für alle",
+      "description": "Tanz und Unterhaltung bei Kaffee, Kuchen und Live-Musik.\nAnsprechpartnerin: Petra Mollnow\nKostenbeteiligung: 7€ / 6€ zzgl. Kaffee und Kuchen\nAnmeldung: 030.92 79 94 63 (Büro)",
+      "category": "Tanz",
+      "categories": [
+        "Tanz"
+      ],
+      "date": "2027-06-27",
+      "startTime": "16:00",
+      "endTime": "19:00",
+      "location": {
+        "name": "Stadtteilzentrum Weißensee",
+        "address": "Pistoriusstraße 23, 13086 Berlin"
+      },
+      "price": {
+        "free": false,
+        "amount": 7
+      },
+      "organizer": "Stadtteilzentrum Weißensee (FreiZeitHaus e.V.)",
+      "url": "https://www.stz-weissensee.de/veranstaltungen.html",
+      "image": "https://www.stz-weissensee.de/images/jevents/6000x450/tanztee.jpg_657b2a73ac60d3.56919573.jpeg",
+      "source": "stadtteilzentrum-weissensee",
+      "sources": [
+        "stadtteilzentrum-weissensee"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
