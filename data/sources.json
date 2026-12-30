@@ -1,77 +1,71 @@
 {
-  "generatedAt": "2026-12-30T13:35:56.888767454Z",
+  "generatedAt": "2026-12-30T22:49:58.500738458Z",
   "sources": [
     {
       "name": "brotfabrik",
       "label": "Brotfabrik",
       "homepage": "https://brotfabrik-berlin.de",
-      "lastSuccess": "2026-12-30T13:35:44Z"
+      "lastSuccess": "2026-12-30T22:49:45Z"
     },
     {
       "name": "familienzentrum-weissensee",
       "label": "Familienzentrum Weißensee",
       "homepage": "https://www.familienzentrum-weissensee.de",
-      "lastSuccess": "2026-12-30T13:35:48Z"
+      "lastSuccess": "2026-12-30T22:49:50Z"
     },
     {
       "name": "freilichtbuehne-weissensee",
       "label": "Freilichtbühne Weißensee",
       "homepage": "https://freilichtbuehne-weissensee.de",
-      "lastSuccess": "2026-12-30T13:35:40Z"
+      "lastSuccess": "2026-12-30T22:49:42Z"
     },
     {
       "name": "hansamarkt",
       "label": "HansaMarkt",
       "homepage": "https://www.hansamarkt.de/",
-      "lastSuccess": "2026-12-30T13:35:38Z"
-    },
-    {
-      "name": "kino-toni-laufzeiten",
-      "label": "Kino Toni (Laufzeiten)",
-      "homepage": "https://kino-toni.de",
-      "lastSuccess": "2026-12-30T13:35:56Z"
+      "lastSuccess": "2026-12-30T22:49:40Z"
     },
     {
       "name": "kino-toni",
       "label": "Kino Toni",
       "homepage": "https://kino-toni.de",
-      "lastSuccess": "2026-12-30T13:35:43Z"
+      "lastSuccess": "2026-12-30T22:49:58Z"
     },
     {
       "name": "kubiz-wallenberg",
       "label": "KuBiZ Raoul Wallenberg",
       "homepage": "https://www.kubiz-wallenberg.de",
-      "lastSuccess": "2026-12-30T13:35:47Z"
+      "lastSuccess": "2026-12-30T22:49:47Z"
     },
     {
       "name": "kunsthochschule-weissensee",
       "label": "weißensee kunsthochschule berlin",
       "homepage": "https://kh-berlin.de",
-      "lastSuccess": "2026-12-30T13:35:45Z"
+      "lastSuccess": "2026-12-30T22:49:47Z"
     },
     {
       "name": "peter-edel",
       "label": "Peter Edel",
       "homepage": "https://www.peteredel.de",
-      "lastSuccess": "2026-12-30T13:35:46Z"
+      "lastSuccess": "2026-12-30T22:49:48Z"
     },
     {
       "name": "stadtteilzentrum-weissensee",
       "label": "Stadtteilzentrum Weißensee",
       "homepage": "https://www.stz-weissensee.de",
-      "lastSuccess": "2026-12-30T13:35:47Z"
+      "lastSuccess": "2026-12-30T22:49:49Z"
     },
     {
       "name": "theater-im-delphi",
       "label": "Theater im Delphi",
       "homepage": "https://theater-im-delphi.de",
-      "lastSuccess": "2026-12-30T13:35:48Z"
+      "lastSuccess": "2026-12-30T22:49:50Z"
     },
     {
       "name": "wolfdietrich-schnurre-bibliothek",
       "label": "Wolfdietrich-Schnurre-Bibliothek",
       "homepage": "https://www.berlin.de/stadtbibliothek-pankow/bibliotheken/wolfdietrich-schnurre-bibliothek/",
-      "lastSuccess": "2026-12-30T13:35:49Z"
+      "lastSuccess": "2026-12-30T22:49:51Z"
     },
     {
       "name": "inbox",

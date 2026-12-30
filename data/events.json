@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-30T13:35:56.858920307Z",
+  "generatedAt": "2026-12-30T22:49:58.427330269Z",
   "events": [
     {
       "id": "knirpsenfarm-werktags-winter@2026-12-30",
@@ -317,38 +317,6 @@
       "cancelled": false
     },
     {
-      "id": "angry-birds-3-der-film-3d1b3138",
-      "title": "Angry Birds 3 - Der Film",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-30",
-      "startTime": "15:15",
-      "endTime": "",
-      "assumedDuration": 105,
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "mandala-zeichnen-kreativitaet-und-entspa-8f1f1f0e",
       "title": "Mandala zeichnen – Kreativität und Entspannung",
       "description": "In diesem Workshop entdecken Jugendliche ab 12 Jahren und Erwachsene die faszinierende Welt des Mandalazeichnens. Schritt für Schritt werden die Grundlagen vermittelt, sodass eigene Mandalas und kreative Muster entstehen können. Dabei sind der Fantasie keine Grenzen gesetzt!\n\nDas Zeichnen bietet nicht nur Raum für Kreativität, sondern auch eine kleine Auszeit vom Alltag. Durch das konzentrierte Gestalten kannst du zur Ruhe kommen, den Moment bewusst wahrnehmen und ganz im Hier und Jetzt sein.\n\nWann: Mittwochs, 16:00–17:30 Uhr\nFür wen: Jugendliche ab 12 Jahren und Erwachsene\nKosten: 10 € pro Person und Termin\nBitte mitbringen: Bleistift, Fineliner, Lineal, Geodreieck (oder Dreieck mit Winkelmesser) und Zirkel.\nAnmeldung unter: k_bode@gmx.de\nKursleitung: Katja Bode",
@@ -473,38 +441,6 @@
       "cancelled": false
     },
     {
-      "id": "lieblingsmenschen-b74446b8",
-      "title": "Lieblingsmenschen",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-30",
-      "startTime": "17:00",
-      "endTime": "",
-      "assumedDuration": 120,
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/lieblingsmenschen",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
       "id": "kinderphilharmonie-klassik-fuer-kleine-1-e55f1587",
       "title": "KINDERPHILHARMONIE - Klassik für Kleine (1-3 Jahre)",
       "description": "Mit Glitzerswing ins neue Jahr",
@@ -530,38 +466,6 @@
       "source": "peter-edel",
       "sources": [
         "peter-edel"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "nur-getraeumt-fc9a89ed",
-      "title": "Nur geträumt",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-30",
-      "startTime": "17:30",
-      "endTime": "",
-      "assumedDuration": 120,
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/nur-getraeumt",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -624,70 +528,6 @@
       "source": "brotfabrik",
       "sources": [
         "brotfabrik"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "kochschule-schwarz-03eae6b3",
-      "title": "Kochschule Schwarz",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-30",
-      "startTime": "19:30",
-      "endTime": "",
-      "assumedDuration": 105,
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/kochschule-schwarz",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "comedie-fran-aise-f88b9ca0",
-      "title": "Comédie Française",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2026-12-30",
-      "startTime": "20:00",
-      "endTime": "",
-      "assumedDuration": 75,
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/comedie-francaise",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -901,11 +741,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3749990436",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -933,11 +772,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764881971",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -965,11 +803,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3749988673",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -1119,11 +956,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764749943",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -1182,11 +1018,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3742840751",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -1244,11 +1079,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/nur-getraeumt",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764750025",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -1338,11 +1172,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/comedie-francaise",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3742840721",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -1586,11 +1419,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3758173049",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -1618,11 +1450,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3758172880",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -1650,11 +1481,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3758173015",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -1743,11 +1573,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3758172911",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -1775,11 +1604,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3758172978",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -1838,11 +1666,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764748755",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -1870,11 +1697,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3765256955",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -1933,11 +1759,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/comedie-francaise",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764748826",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2029,11 +1854,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764746951",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2061,11 +1885,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764747028",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2124,11 +1947,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764746991",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2156,11 +1978,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764747117",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2188,11 +2009,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764747079",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2220,11 +2040,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/lilly-und-die-kaengurus",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3756336911",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2283,11 +2102,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764747155",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2346,11 +2164,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764748109",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2378,11 +2195,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764747192",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2472,11 +2288,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/nur-getraeumt",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764748223",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2504,11 +2319,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/comedie-francaise",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764748145",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2630,11 +2444,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764744562",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2662,11 +2475,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764744595",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2725,11 +2537,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764745191",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2757,11 +2568,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764744711",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2789,11 +2599,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764744656",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2821,11 +2630,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764745231",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -2948,11 +2756,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764744783",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3011,11 +2818,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764744881",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3043,11 +2849,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764744933",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3106,11 +2911,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/comedie-francaise",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764745039",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3385,11 +3189,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764726926",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3448,11 +3251,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764730096",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3510,11 +3312,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764726753",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3602,11 +3403,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764728119",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3686,11 +3486,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764726856",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3749,11 +3548,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764728085",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3781,11 +3579,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764726596",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -3844,11 +3641,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/comedie-francaise",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764728158",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4093,11 +3889,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764731249",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4125,11 +3920,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764731297",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4188,11 +3982,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764731352",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4246,11 +4039,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764731384",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4309,11 +4101,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764731424",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4372,11 +4163,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764731493",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4491,11 +4281,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764731527",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4523,11 +4312,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/comedie-francaise",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764731566",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4736,11 +4524,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764730647",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4768,11 +4555,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/wie-verhext",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764730709",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4830,11 +4616,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764730778",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4862,11 +4647,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764730810",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -4981,11 +4765,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764730860",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -5044,11 +4827,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/kochschule-schwarz",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764730917",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -5076,11 +4858,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764730985",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -5139,11 +4920,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/comedie-francaise",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3764731050",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -8118,11 +7898,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/lieblingsmenschen",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3693421713",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -10953,11 +10732,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/spatzenkino",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3751373496",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -12098,7 +11876,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3745653946",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -15638,11 +15416,10 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/roland",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3759063815",
       "source": "kino-toni",
       "sources": [
-        "kino-toni",
-        "kino-toni-laufzeiten"
+        "kino-toni"
       ],
       "ticketRequired": false,
       "registrationRequired": false,
@@ -17695,7 +17472,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3694707605",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -17946,7 +17723,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3751376906",
       "source": "kino-toni",
       "sources": [
         "kino-toni"
@@ -20494,7 +20271,7 @@
         "amount": null
       },
       "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/programm/",
+      "url": "https://www.kinoheld.de/kino/berlin/toni-berlin/vorstellung/3751408965",
       "source": "kino-toni",
       "sources": [
         "kino-toni"

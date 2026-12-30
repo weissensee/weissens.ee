@@ -22,12 +22,12 @@
   "itemSelector": ".movie-wrapper div[class*=program_][class*=t]",
   "sectionSelector": ".movie-wrapper",
   "extract": {
+    "date": {
+      "regex": "(\\d{2}\\.\\d{2}\\.\\d{4})"
+    },
     "link": {
       "selector": "a",
       "attr": "href"
-    },
-    "date": {
-      "regex": "(\\d{2}\\.\\d{2}\\.\\d{4})"
     },
     "time": {
       "regex": "(\\d{1,2}:\\d{2})"
@@ -38,8 +38,8 @@
   },
   "mapping": {
     "title": {
-      "template": "{title|section}",
-      "regex": "^(.*?)(?:\\s+Ticket kaufen für.*)?$"
+      "regex": "^(.*?)(?:\\s+Ticket kaufen für.*)?$",
+      "template": "{title|section}"
     },
     "category": {
       "default": "Kino"
@@ -72,7 +72,7 @@
   },
   "defaultDuration": 120,
   "status": {
-    "lastAttempt": "2026-12-30T13:35:43Z",
-    "lastSuccess": "2026-12-30T13:35:43Z"
+    "lastAttempt": "2026-12-30T22:49:58Z",
+    "lastSuccess": "2026-12-30T22:49:58Z"
   }
 }
