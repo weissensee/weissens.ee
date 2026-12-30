@@ -1,0 +1,68 @@
+{
+  "label": "Kino Toni (Laufzeiten)",
+  "homepage": "https://kino-toni.de",
+  "type": "html",
+  "url": "{item}",
+  "steps": [
+    {
+      "url": "https://kino-toni.de/programmuebersicht/",
+      "collect": {
+        "films": {
+          "selector": "div.program_entry a",
+          "attr": "href",
+          "regex": "^(https://kino-toni\\.de/film/[^/]+)"
+        }
+      }
+    }
+  ],
+  "forEach": {
+    "var": "films"
+  },
+  "maxRequests": 40,
+  "itemSelector": "#movie-screenings div.program_entry",
+  "sectionSelector": "#movie-data",
+  "extract": {
+    "date": {
+      "regex": "(\\d{2}\\.\\d{2}\\.\\d{4})"
+    },
+    "time": {
+      "regex": "(\\d{1,2}:\\d{2})"
+    },
+    "title": {
+      "regex": "(?s)\\d{1,2}:\\d{2}\\s*(.+?)\\s*$"
+    }
+  },
+  "mapping": {
+    "title": {
+      "path": "title"
+    },
+    "category": {
+      "default": "Kino"
+    },
+    "organizer": {
+      "default": "Kino Toni"
+    },
+    "locationName": {
+      "default": "Kino Toni"
+    },
+    "locationAddress": {
+      "default": "Antonplatz 1, 13086 Berlin"
+    },
+    "start": {
+      "format": "02.01.2006 15:04",
+      "template": "{date} {time}"
+    },
+    "duration": {
+      "path": "section",
+      "regex": "(\\d{2,3})\\s*Min\\."
+    },
+    "price": {
+      "amountPath": "price",
+      "unknownIfMissing": true
+    }
+  },
+  "status": {
+    "lastAttempt": "2026-12-30T13:35:56Z",
+    "lastSuccess": "2026-12-30T13:35:56Z"
+  }
+}
