@@ -2,27 +2,44 @@
   "label": "Kino Toni",
   "homepage": "https://kino-toni.de",
   "type": "html",
-  "url": "https://kino-toni.de/programm/",
-  "itemSelector": "div.program_entry",
-  "sectionSelector": "h3.program_date1",
+  "url": "{item}",
+  "steps": [
+    {
+      "url": "https://kino-toni.de/programmuebersicht/",
+      "collect": {
+        "pages": {
+          "selector": "div.program_entry a",
+          "attr": "href",
+          "regex": "^(https://kino-toni\\.de/(?:film/[^/]+/|film-ticket/[^/]+))"
+        }
+      }
+    }
+  ],
+  "forEach": {
+    "var": "pages"
+  },
+  "maxRequests": 40,
+  "itemSelector": ".movie-wrapper div[class*=program_][class*=t]",
+  "sectionSelector": ".movie-wrapper",
   "extract": {
     "link": {
       "selector": "a",
-      "attr": "href",
-      "regex": "^(.*?/film/[^/]+)"
+      "attr": "href"
+    },
+    "date": {
+      "regex": "(\\d{2}\\.\\d{2}\\.\\d{4})"
     },
     "time": {
-      "selector": "a",
-      "regex": "^\\s*(\\d{1,2}:\\d{2})"
+      "regex": "(\\d{1,2}:\\d{2})"
     },
     "title": {
-      "selector": "a",
-      "regex": "^\\s*\\d{1,2}:\\d{2}\\s+(.+?)\\s*$"
+      "regex": "(?s)\\d{1,2}:\\d{2}\\s*(.+?)\\s*$"
     }
   },
   "mapping": {
     "title": {
-      "path": "title"
+      "template": "{title|section}",
+      "regex": "^(.*?)(?:\\s+Ticket kaufen für.*)?$"
     },
     "category": {
       "default": "Kino"
@@ -32,7 +49,7 @@
     },
     "url": {
       "path": "link",
-      "default": "https://kino-toni.de/programm/"
+      "default": "https://kino-toni.de/programmuebersicht/"
     },
     "locationName": {
       "default": "Kino Toni"
@@ -41,9 +58,12 @@
       "default": "Antonplatz 1, 13086 Berlin"
     },
     "start": {
-      "regex": "(\\d{2}\\.\\d{2}\\.\\d{4})[^|]*[|]\\s*(\\d{1,2}:\\d{2})?",
-      "format": "02.01.2006 15:04|02.01.2006",
-      "template": "{section} | {time}"
+      "format": "02.01.2006 15:04",
+      "template": "{date} {time}"
+    },
+    "duration": {
+      "path": "section",
+      "regex": "(\\d{2,3})\\s*Min\\."
     },
     "price": {
       "amountPath": "price",
