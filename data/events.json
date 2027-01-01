@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2027-01-01T05:07:36.830110106Z",
+  "generatedAt": "2027-01-01T14:26:30.872848999Z",
   "events": [
     {
       "id": "knirpsenfarm-wochenende@2027-01-01",
@@ -155,99 +155,6 @@
       "registrationRequired": false,
       "familyFriendly": true,
       "cancelled": true
-    },
-    {
-      "id": "das-neinhorn-2c27b4a5",
-      "title": "Das Neinhorn",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-01",
-      "startTime": "13:00",
-      "endTime": "",
-      "assumedDuration": 120,
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "angry-birds-3-der-film-2d81e633",
-      "title": "Angry Birds 3 - Der Film",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-01",
-      "startTime": "13:30",
-      "endTime": "",
-      "assumedDuration": 120,
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/angry-birds-3",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
-    },
-    {
-      "id": "das-neinhorn-294dbd08",
-      "title": "Das Neinhorn",
-      "description": "",
-      "category": "Kino",
-      "categories": [
-        "Kino"
-      ],
-      "date": "2027-01-01",
-      "startTime": "15:00",
-      "endTime": "",
-      "assumedDuration": 120,
-      "location": {
-        "name": "Kino Toni",
-        "address": "Antonplatz 1, 13086 Berlin"
-      },
-      "price": {
-        "free": false,
-        "amount": null
-      },
-      "organizer": "Kino Toni",
-      "url": "https://kino-toni.de/film/das-neinhorn",
-      "source": "kino-toni",
-      "sources": [
-        "kino-toni"
-      ],
-      "ticketRequired": false,
-      "registrationRequired": false,
-      "familyFriendly": false,
-      "cancelled": false
     },
     {
       "id": "folies-die-lust-mit-der-97b9311c",
