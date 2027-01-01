@@ -82,7 +82,7 @@
   "ignoreRobots": true,
   "permission": "ignoreRobots since 16 Dec 2026: after the relaunch, robots.txt (marked \"env: beta\") disallows / for all user agents, while at the time of fetching the HTML pages (/events/ and the event pages) declared <meta name=\"robots\" content=\"index, follow\">. The noindex check stays active, so the source stops as soon as the pages say noindex.",
   "status": {
-    "lastAttempt": "2027-01-01T01:55:00Z",
-    "lastSuccess": "2027-01-01T01:55:00Z"
+    "lastAttempt": "2027-01-01T05:07:29Z",
+    "lastSuccess": "2027-01-01T05:07:29Z"
   }
 }
