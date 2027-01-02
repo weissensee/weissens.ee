@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:lesung-mit-annett-groeschner-schwebende-0bc6ba2a@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270316T190000
+SUMMARY:Lesung mit Annett Gröschner: „Schwebende Lasten“
+DESCRIPTION:Annett Gröschner gehört zu den profilierten Stimmen der Berli
+ ner Gegenwartsliteratur. In ihrem Roman „Schwebende Lasten“ erzählt s
+ ie das Leben der Magdeburger Arbeiterin Hanna Krause und spiegelt ein ganz
+ es Jahrhundert deutscher Geschichte aus weiblicher Perspektive wider. Als 
+ Blumenbinderin und später Kranführerin erlebt Hanna zwei Weltkriege\, Di
+ ktaturen und politische Umbrüche – ein bewegtes Leben zwischen persönl
+ ichen Schicksalsschlägen und gesellschaftlichem Wandel.\n\nDie 1964 in Ma
+ gdeburg geborene Autorin arbeitete als Historikerin am Prenzlauer Berg Mus
+ eum und ist freiberufliche Schriftstellerin und Journalistin. Sie schrieb 
+ unter anderem für die FAZ \, den Freitag und die taz .\n\nWann: 16.3.2027
+ \nZeit: 19:00 Uhr\nWo: Im Saal\nEintritt Frei\nUm Anmeldung wird gebeten u
+ nter conny.weiland@frei-zeit-haus.de
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+END:VCALENDAR

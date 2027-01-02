@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:kraeuterwerkstatt-im-stadtteilzentrum-2212b473@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270412T160000
+DTEND;TZID=Europe/Berlin:20270412T180000
+SUMMARY:Kräuterwerkstatt im Stadtteilzentrum
+DESCRIPTION:Die Kräuterpädagogin Claudia Scholz gibt in kleiner Runde ihr
+  Kräuterwissen weiter\, z. B. beim Kräuterspaziergang oder bei der Herst
+ ellung von Kräuterwasser\, Kräutersalz und Reinigungsmittel.\nDieses Mal
+  geht es um den ersten Bärlauch für „grünes Salz“ und leckere Snack
+ s.\n\nBitte kleines Glas mitbringen!\n\nUhrzeit: 16:00-18:00 Uhr im Garten
+ saal\nKursleiterin: Claudia Scholz\, Kräuterpädagogin\nKosten: 15 € ei
+ nschließlich Material und Snack\nAnmeldung/Kontakt: cla.h.scholz@gmail.co
+ m
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+END:VCALENDAR

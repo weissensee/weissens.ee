@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:einladung-zum-internationalen-frauen-tag-7b13fe81@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270308T140000
+DTEND;TZID=Europe/Berlin:20270308T160000
+SUMMARY:Einladung zum Internationalen Frauen*tag
+DESCRIPTION:Alle Frauen* sind herzlich eingeladen\, gemeinsam mit uns den I
+ nternationalen Frauentag im Stadtteilzentrum zu feiern!\n\nDas Programm h
+ ält einige Überraschungen für euch bereit.\n\nWeitere Infos folgen.\n\n
+ Kosten: 5€ für Kaffee & Snacks\n\nMeldet euch gerne an bei denise.laren
+ tis@frei-zeit-haus.de
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+END:VCALENDAR

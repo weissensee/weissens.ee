@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:machbarschaften-weissensee-fa635809@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270603T160000
+DTEND;TZID=Europe/Berlin:20270603T190000
+SUMMARY:Machbarschaften Weißensee
+DESCRIPTION:Bei den Treffen kommen Menschen zusammen\, die in ihrer Nachbar
+ schaft aktiv werden wollen.\n\nAlle sind willkommen – Nachbar*innen\, In
+ itiativen\, Vereine\, Politiker*innen… Ob zum ersten Kennenlernen\, mitm
+ achen oder um sich für neue\, konkrete Vorhaben zu vernetzen.\n\nIn 3 Stu
+ nden\, bei leckerem Essen und in entspannter Atmosphäre\, entstehen im Au
+ stausch immer andere kleinere und größere Verabredungen untereinander: z
+ u Pflanzaktionen\, Lebensmittelretten oder Müllsammeln. Zur Gründung von
+  Tauschläden oder Initiativen im Kiez. Zur Unterstützung bei Anträgen\,
+  Hausaufgaben oder Haushalt. Zu Spieleabenden\, Spaziergängen\, kreativen
+  Aktionen oder weiteren Gesprächen über das\, was Mut macht\, stärkt un
+ d unser Zusammenleben verschönert.\n\nWo: Im Saal oder Garten\n\nAnsprech
+ partnerin: Julia Scholz\n\nEmail: machbarschaften@gmail.com
+LOCATION:Stadtteilzentrum Weißsensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+END:VCALENDAR

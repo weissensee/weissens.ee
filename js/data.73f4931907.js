@@ -1,0 +1,2 @@
+const r=3e4,n=document.documentElement.dataset.root||"",o=new Set;async function t(a){const s=await fetch(n+a,{signal:AbortSignal.timeout(3e4)});if(!s.ok)throw new Error(`${a}: ${s.status}`,{cause:s.status});return s.headers.has("X-Openlitfass-Copy")&&o.add(a),s.json()}const e=document.documentElement.dataset.translations,d=Promise.allSettled([t("data/events.json"),t("data/categories.json"),t("data/sources.json"),t("data/site.json"),t("data/places.json"),e?t(`data/translations.${e}.json`):null]);export{d as data,o as olderCopies};
+//# sourceMappingURL=data.73f4931907.js.map

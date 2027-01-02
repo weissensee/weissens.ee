@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:entstoerte-sprache-literarische-performa-9a28ed56@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270128T193000
+DTEND;TZID=Europe/Berlin:20270128T213000
+SUMMARY:»Entstörte Sprache« – Literarische Performance über Missbrauc
+ h & das Ende des Patriarchats. Mit Jo Sailer & Hannah Lenz
+DESCRIPTION:Hannah Lenz und Jo Sailer begegneten sich vor einem Jahr bei ei
+ nem Schreibseminar zum politischen Schreiben.
+LOCATION:GALERIE Brotfabrik\, Caligariplatz 1\, 13086 Berlin
+CATEGORIES:Kultur
+URL:https://brotfabrik-berlin.de/veranstaltung/entstoerte-sprache-literaris
+ che-performance-ueber-missbrauch-das-ende-des-patriarchats-mit-jo-sailer-h
+ annah-lenz/
+END:VEVENT
+END:VCALENDAR

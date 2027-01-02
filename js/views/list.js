@@ -1,0 +1,224 @@
+/* openLitfass – list of events, also used for the saved ones
+   The buttons of the message without events are bound in filters.js. */
+import { t } from "../i18n.js";
+import { iso, longRunning } from "../lib/dates.js";
+import { dayHeading, longDate, rangeText } from "../lib/format.js";
+import { html, setHtml } from "../lib/html.js";
+import { daysOf, isWeek, MAX_COLUMNS } from "../lib/week.js";
+import { currentRange, el, instanceNow, isListFiltered, isSavedFiltered, savedEvents, shownEvents, state } from "../state.js";
+import { syncActiveFilters } from "../ui/active-filters.js";
+import { cardHtml, stripHtml, updateCardStatus } from "../ui/cards.js";
+import { foldSidebar, showCount } from "../ui/filter-sheet.js";
+import { focusKey, restoreFocus } from "../ui/focus.js";
+import { coveredHeight, hasColumns, updateColumns } from "../ui/layout.js";
+import { inContent } from "../ui/markup.js";
+import { messageHtml } from "../ui/message.js";
+import { changeStrip, followStrip } from "../ui/strip.js";
+import { emptyListMessage } from "./empty-list.js";
+
+/** @typedef {import("../ui/message.js").Message} Message */
+
+// What the list shows since the last renderList, for refreshList.
+const drawn = { today: "", events: /** @type {CalendarEvent[]} */ ([]), columns: 0, strip: "", saved: false };
+
+const isSavedView = () => state.view === "saved";
+const isSearching = () => Boolean(state.search) && !isSavedView();
+// The date bar says which day it is, so its heading is for screen readers and
+// the outline only.
+const isOneDay = () => state.view === "list" && state.period === "day" && !state.search;
+
+/**
+ * The count of the list, for screen readers only: it is a hidden status, so
+ * that the result of a filter or a search is announced.
+ *
+ * @param {CalendarEvent[]} events
+ * @param {number} noCoords
+ * @param {Message | null} message Shown instead of events.
+ */
+function renderResultCount(events, noCoords, message) {
+  const cancelled = events.filter((ev) => ev.cancelled).length;
+  // Says that not all saved events are shown.
+  const count = isSavedView() && isSavedFiltered()
+    ? t("list.savedFiltered", { count: events.length, total: savedEvents().length })
+    : t("list.eventCount", { count: events.length });
+  // The title of the message stands in for the count: a status that is hidden
+  // with the message would not be announced.
+  const parts = [message?.title ?? count];
+  if (cancelled) parts.push(t("list.cancelledCount", { count: cancelled }));
+  if (isSearching()) parts.push(t("search.allDays"));
+  if (noCoords) parts.push(t("near.hidden", { count: noCoords }));
+  // Screen readers read the count again whenever it is written.
+  const line = parts.join(" · ");
+  if (line !== el.resultCount.textContent) el.resultCount.textContent = line;
+}
+
+// The days that stand next to each other, also those without events; none for
+// a list: in a narrow window, for a long period, for the saved events and in a search.
+/** @returns {string[]} */
+function columnDays() {
+  if (!hasColumns() || state.view !== "list" || state.search) return [];
+  const { start, from, to } = currentRange();
+  if (start === to || daysOf(start, to).length > MAX_COLUMNS) return [];
+  return daysOf(from, to);
+}
+
+// The strip of running events, between the date bar and the list. Sorted by
+// distance the list is not in the order of time and opens at the top, as a week
+// does, with every card in sight: neither has one.
+/** @param {Date} now */
+function drawStrip(now) {
+  const opensAtTop = (state.near.sort && state.near.origin) || isWeek(drawn.columns);
+  const running = opensAtTop ? [] : longRunning(drawn.events, now);
+  const markup = running.length ? String(stripHtml(running)) : "";
+  if (markup !== drawn.strip) {
+    drawn.strip = markup;
+    const key = focusKey(el.longStrip);
+    changeStrip(() => {
+      if (running.length) setHtml(el.longStrip, stripHtml(running));
+      else el.longStrip.textContent = "";
+      el.longStrip.hidden = !running.length;
+    });
+    if (key) restoreFocus(el.longStrip, key);
+  }
+  const cards = el.groups.querySelectorAll("[data-today] .event-card");
+  followStrip(running.map((ev) => cards[drawn.events.indexOf(ev)]));
+}
+
+/**
+ * @param {string} day
+ * @param {CalendarEvent[]} events
+ * @param {Date} now
+ */
+function dayHtml(day, events, now) {
+  const today = iso(now);
+  const list = events.length ? html`<ul class="event-list">${events.map((ev) => cardHtml(ev, now, today))}</ul>`
+    : html`<p class="day-empty">${t("list.emptyDay")}</p>`;
+  return html`<section class="day-group"${day === today ? " data-today" : ""} aria-label="${longDate(day)}">
+    <h2 class="day-heading${isOneDay() ? " sr-only" : ""}" data-day="${day}">${dayHeading(day, now)}</h2>
+    ${list}</section>`;
+}
+
+/** @returns {string} Name of the list for the title of the page, "" for a day: that is the start page. */
+export function periodLabel() {
+  if (state.period === "weekend") return t("period.weekend");
+  return state.period === "period" ? t("period.label") : "";
+}
+
+/** @param {Message | null} message */
+function renderMessage(message) {
+  el.empty.hidden = !message;
+  if (message) setHtml(el.empty, messageHtml(message));
+}
+
+/**
+ * Shows a message before there is a list: while the events are loading, or when
+ * that failed. Above the prerendered events, which may be many.
+ *
+ * @param {Message} message
+ */
+export function showStartMessage(message) {
+  el.groups.before(el.empty);
+  renderMessage(message);
+  renderResultCount([], 0, message);
+}
+
+// What was searched and the number of hits. A picked title or location is
+// text of the instance.
+/** @param {number} count */
+function searchHeading(count) {
+  const { search, searchField } = state;
+  if (!searchField) return html`${t("search.hits", { count, query: search })}`;
+  // Without a value the placeholder stays and shows where the name goes.
+  const text = searchField === "title" ? t("search.hitsTitle", { count }) : t("search.hitsLocation", { count });
+  const [before, after] = text.split("{query}");
+  return html`${before}${inContent(search)}${after}`;
+}
+
+// The saved events and a search show their heading. The list has its period in the
+// date bar: there the heading, which names it, is for screen readers and the
+// outline only.
+/** @param {number} count */
+function renderHeading(count) {
+  if (isSearching()) setHtml(el.listHeading, searchHeading(count));
+  else if (isSavedView()) el.listHeading.textContent = t("list.savedHeading");
+  else el.listHeading.textContent = t("list.headingPeriod", { period: rangeText(state.period, currentRange()) });
+  el.listHeading.classList.toggle("sr-only", !isSavedView() && !isSearching());
+}
+
+/**
+ * @param {CalendarEvent[]} events
+ * @returns {Map<string, CalendarEvent[]>}
+ */
+function groupByDay(events) {
+  const days = new Map();
+  for (const ev of events) {
+    if (!days.has(ev.date)) days.set(ev.date, []);
+    days.get(ev.date).push(ev);
+  }
+  return days;
+}
+
+/** Draws the list for the current filters, grouped by day. */
+export function renderList() {
+  const { events, noCoords } = shownEvents();
+  const byDay = groupByDay(events);
+  const columns = columnDays();
+  // Without any event the message below stands for all days.
+  const days = events.length && columns.length ? columns : [...byDay.keys()];
+  const now = instanceNow();
+  const ofDay = (/** @type {string} */ day) => byDay.get(day) ?? [];
+  drawn.today = iso(now);
+  drawn.events = ofDay(drawn.today);
+  drawn.columns = columns.length;
+  // The saved events have chips of their own.
+  if (drawn.saved !== isSavedView() || isSavedView()) syncActiveFilters();
+  drawn.saved = isSavedView();
+  const message = events.length ? null : emptyListMessage();
+  renderHeading(events.length);
+  renderResultCount(events, noCoords, message);
+  showCount(events.length, isListFiltered());
+  foldSidebar(isWeek(columns.length));
+  setHtml(el.groups, html`${days.map((day) => dayHtml(day, ofDay(day), now))}`);
+  updateColumns(columns.length);
+  drawStrip(now);
+  renderMessage(message);
+}
+
+/**
+ * @returns {HTMLElement} Where to go on in a list drawn for other days or
+ *   filters: the heading of the day at the top of the screen; without events
+ *   the message, otherwise the heading of the view.
+ */
+export function listStart() {
+  if (!el.empty.hidden) return el.empty;
+  const covered = coveredHeight();
+  const groups = /** @type {NodeListOf<HTMLElement>} */ (el.groups.querySelectorAll(".day-group"));
+  const group = [...groups].find((day) => day.getBoundingClientRect().bottom > covered);
+  return group?.querySelector("h2") ?? el.listHeading;
+}
+
+// Runs a change of the list; the focused control keeps the focus and its
+// place on the screen, if it is still there afterwards.
+/** @param {() => void} change */
+function keepFocus(change) {
+  const key = focusKey(el.groups);
+  change();
+  if (key) restoreFocus(el.groups, key);
+}
+
+/**
+ * Brings the time status of the list up to date. Only the cards and the strip
+ * of today change with the time; everything is drawn again only on a new day, or
+ * when the window got room for columns or lost it.
+ */
+export function refreshList() {
+  const now = instanceNow();
+  if (iso(now) !== drawn.today || columnDays().length !== drawn.columns) { keepFocus(renderList); return; }
+  const group = el.groups.querySelector("[data-today]");
+  if (!group) return;
+  /** @type {NodeListOf<HTMLElement>} */ (group.querySelectorAll(".event-card")).forEach((card, i) => { updateCardStatus(card, drawn.events[i], now); });
+  drawStrip(now);
+}
+
+/** Draws the list again after a change from outside; the focused control keeps the focus. */
+export function redrawList() { keepFocus(renderList); }

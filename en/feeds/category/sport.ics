@@ -1,0 +1,1627 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:weissens.ee – Sport
+X-WR-CALDESC:The events calendar for Berlin-Weißensee. Find markets\, conc
+ erts\, workshops and more in your neighbourhood.
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pilates-mit-baby-be904ec3@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270105T090000
+DTEND;TZID=Europe/Berlin:20270105T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1799139635
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-2c664bbe@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270105T183000
+DTEND;TZID=Europe/Berlin:20270105T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1799173800
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-a371f617@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270106T100000
+DTEND;TZID=Europe/Berlin:20270106T104500
+SUMMARY:Cancelled: Krabbelgruppe
+STATUS:CANCELLED
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1799229600
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-58ebe86b@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270106T110000
+DTEND;TZID=Europe/Berlin:20270106T114500
+SUMMARY:Cancelled: Krabbelgruppe
+STATUS:CANCELLED
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1799233200
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-ecfbae12@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270112T090000
+DTEND;TZID=Europe/Berlin:20270112T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1799744435
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-045b6f38@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270112T183000
+DTEND;TZID=Europe/Berlin:20270112T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1799778600
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-02c07125@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270113T100000
+DTEND;TZID=Europe/Berlin:20270113T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1799834400
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-722aa3e4@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270113T110000
+DTEND;TZID=Europe/Berlin:20270113T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1799838000
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-3144042a@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270119T090000
+DTEND;TZID=Europe/Berlin:20270119T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1800349235
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-ebb679da@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270119T183000
+DTEND;TZID=Europe/Berlin:20270119T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1800383400
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-934f747c@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270120T100000
+DTEND;TZID=Europe/Berlin:20270120T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1800439200
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-610b50e2@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270120T110000
+DTEND;TZID=Europe/Berlin:20270120T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1800442800
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-a0b40f5d@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270126T090000
+DTEND;TZID=Europe/Berlin:20270126T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1800954035
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-25dddecf@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270126T183000
+DTEND;TZID=Europe/Berlin:20270126T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1800988200
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-e93a518c@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270127T100000
+DTEND;TZID=Europe/Berlin:20270127T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1801044000
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-23936cc2@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270127T110000
+DTEND;TZID=Europe/Berlin:20270127T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1801047600
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-9fabfc5f@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270202T090000
+DTEND;TZID=Europe/Berlin:20270202T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1801558835
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-2d374d31@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270202T183000
+DTEND;TZID=Europe/Berlin:20270202T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1801593000
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-5fc832a8@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270203T100000
+DTEND;TZID=Europe/Berlin:20270203T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1801648800
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-3e511a7c@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270203T110000
+DTEND;TZID=Europe/Berlin:20270203T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1801652400
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-b70f12e4@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270209T090000
+DTEND;TZID=Europe/Berlin:20270209T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1802163635
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-73874d49@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270209T183000
+DTEND;TZID=Europe/Berlin:20270209T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1802197800
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-d2eafd08@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270210T100000
+DTEND;TZID=Europe/Berlin:20270210T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1802253600
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-a6bb26a7@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270210T110000
+DTEND;TZID=Europe/Berlin:20270210T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1802257200
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-e52cfe58@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270216T090000
+DTEND;TZID=Europe/Berlin:20270216T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1802768435
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-5c78be95@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270216T183000
+DTEND;TZID=Europe/Berlin:20270216T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1802802600
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-6d4b289a@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270217T100000
+DTEND;TZID=Europe/Berlin:20270217T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1802858400
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-c41fb1ce@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270217T110000
+DTEND;TZID=Europe/Berlin:20270217T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1802862000
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-04a84e9a@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270223T090000
+DTEND;TZID=Europe/Berlin:20270223T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1803373235
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-e84dc69d@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270223T183000
+DTEND;TZID=Europe/Berlin:20270223T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1803407400
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-c4326def@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270224T100000
+DTEND;TZID=Europe/Berlin:20270224T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1803463200
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-e8237323@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270224T110000
+DTEND;TZID=Europe/Berlin:20270224T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1803466800
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-a5c93fd6@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270302T090000
+DTEND;TZID=Europe/Berlin:20270302T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1803978035
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-167a7b49@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270302T183000
+DTEND;TZID=Europe/Berlin:20270302T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1804012200
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-4cd99e74@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270303T100000
+DTEND;TZID=Europe/Berlin:20270303T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1804068000
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-fb90953b@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270303T110000
+DTEND;TZID=Europe/Berlin:20270303T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1804071600
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-a5726ea3@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270309T090000
+DTEND;TZID=Europe/Berlin:20270309T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1804582835
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-7090c596@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270309T183000
+DTEND;TZID=Europe/Berlin:20270309T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1804617000
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-bf32529c@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270310T100000
+DTEND;TZID=Europe/Berlin:20270310T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1804672800
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-a0dd50a6@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270310T110000
+DTEND;TZID=Europe/Berlin:20270310T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1804676400
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-cef26677@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270316T090000
+DTEND;TZID=Europe/Berlin:20270316T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1805187635
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-3a11dccf@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270316T183000
+DTEND;TZID=Europe/Berlin:20270316T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1805221800
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-56739763@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270317T100000
+DTEND;TZID=Europe/Berlin:20270317T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1805277600
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-434f066f@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270317T110000
+DTEND;TZID=Europe/Berlin:20270317T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1805281200
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-10b8f3bf@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270323T090000
+DTEND;TZID=Europe/Berlin:20270323T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1805792435
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-4a938002@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270323T183000
+DTEND;TZID=Europe/Berlin:20270323T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1805826600
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-e0f092d3@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270324T100000
+DTEND;TZID=Europe/Berlin:20270324T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1805882400
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-2d4c7df0@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270324T110000
+DTEND;TZID=Europe/Berlin:20270324T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1805886000
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-106274ab@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270330T090000
+DTEND;TZID=Europe/Berlin:20270330T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1806397235
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-b8878182@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270330T183000
+DTEND;TZID=Europe/Berlin:20270330T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1806431400
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-59309856@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270331T100000
+DTEND;TZID=Europe/Berlin:20270331T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1806487200
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-681dc439@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270331T110000
+DTEND;TZID=Europe/Berlin:20270331T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1806490800
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-b4053bfb@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270406T090000
+DTEND;TZID=Europe/Berlin:20270406T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1807002035
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-3e2e0ff8@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270406T183000
+DTEND;TZID=Europe/Berlin:20270406T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1807036200
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-200122da@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270407T100000
+DTEND;TZID=Europe/Berlin:20270407T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1807092000
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-76388228@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270407T110000
+DTEND;TZID=Europe/Berlin:20270407T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1807095600
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-905a0369@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270413T090000
+DTEND;TZID=Europe/Berlin:20270413T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1807606835
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-df6ed92e@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270413T183000
+DTEND;TZID=Europe/Berlin:20270413T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1807641000
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-1478ed2b@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270414T100000
+DTEND;TZID=Europe/Berlin:20270414T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1807696800
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-074b459c@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270414T110000
+DTEND;TZID=Europe/Berlin:20270414T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1807700400
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-38742ca0@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270420T090000
+DTEND;TZID=Europe/Berlin:20270420T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1808211635
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-c8ef37e0@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270420T183000
+DTEND;TZID=Europe/Berlin:20270420T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1808245800
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-bf1562b4@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270421T100000
+DTEND;TZID=Europe/Berlin:20270421T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1808301600
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-64009625@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270421T110000
+DTEND;TZID=Europe/Berlin:20270421T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1808305200
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-4b5f90e5@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270427T090000
+DTEND;TZID=Europe/Berlin:20270427T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1808816435
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-b798751c@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270427T183000
+DTEND;TZID=Europe/Berlin:20270427T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1808850600
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-4158888f@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270428T100000
+DTEND;TZID=Europe/Berlin:20270428T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1808906400
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-d51a1fe9@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270428T110000
+DTEND;TZID=Europe/Berlin:20270428T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1808910000
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-fa6ca071@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270504T090000
+DTEND;TZID=Europe/Berlin:20270504T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1809421235
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-8af52573@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270504T183000
+DTEND;TZID=Europe/Berlin:20270504T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1809455400
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-491de6b6@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270505T100000
+DTEND;TZID=Europe/Berlin:20270505T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1809511200
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-b4d2467a@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270505T110000
+DTEND;TZID=Europe/Berlin:20270505T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1809514800
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-b09eaeff@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270511T090000
+DTEND;TZID=Europe/Berlin:20270511T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1810026035
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-7353bfdb@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270511T183000
+DTEND;TZID=Europe/Berlin:20270511T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1810060200
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-4181cd7b@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270512T100000
+DTEND;TZID=Europe/Berlin:20270512T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1810116000
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-cde23918@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270512T110000
+DTEND;TZID=Europe/Berlin:20270512T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1810119600
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-d8c3f81d@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270518T090000
+DTEND;TZID=Europe/Berlin:20270518T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1810630835
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-ee805b2f@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270518T183000
+DTEND;TZID=Europe/Berlin:20270518T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1810665000
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-54d962ed@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270519T100000
+DTEND;TZID=Europe/Berlin:20270519T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1810720800
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-ad77fbe9@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270519T110000
+DTEND;TZID=Europe/Berlin:20270519T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1810724400
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-da368800@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270525T090000
+DTEND;TZID=Europe/Berlin:20270525T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1811235635
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-be085ced@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270525T183000
+DTEND;TZID=Europe/Berlin:20270525T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1811269800
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-c193d002@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270526T100000
+DTEND;TZID=Europe/Berlin:20270526T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1811325600
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-5812206b@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270526T110000
+DTEND;TZID=Europe/Berlin:20270526T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1811329200
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-b20517c6@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270601T090000
+DTEND;TZID=Europe/Berlin:20270601T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1811840435
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-98ba0dfd@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270601T183000
+DTEND;TZID=Europe/Berlin:20270601T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1811874600
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-8bdfbdfa@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270602T100000
+DTEND;TZID=Europe/Berlin:20270602T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1811930400
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-cc7c2997@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270602T110000
+DTEND;TZID=Europe/Berlin:20270602T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1811934000
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-46c8744a@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270608T090000
+DTEND;TZID=Europe/Berlin:20270608T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1812445235
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-9f529262@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270608T183000
+DTEND;TZID=Europe/Berlin:20270608T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1812479400
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-faa25ca1@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270609T100000
+DTEND;TZID=Europe/Berlin:20270609T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1812535200
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-b93f80c5@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270609T110000
+DTEND;TZID=Europe/Berlin:20270609T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1812538800
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-7e58b0ab@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270615T090000
+DTEND;TZID=Europe/Berlin:20270615T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1813050035
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-fdc3c28b@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270615T183000
+DTEND;TZID=Europe/Berlin:20270615T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1813084200
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-aa45ea06@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270616T100000
+DTEND;TZID=Europe/Berlin:20270616T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1813140000
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-74f61a1b@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270616T110000
+DTEND;TZID=Europe/Berlin:20270616T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1813143600
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-7feac33b@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270622T090000
+DTEND;TZID=Europe/Berlin:20270622T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1813654835
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-025b2340@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270622T183000
+DTEND;TZID=Europe/Berlin:20270622T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1813689000
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-a6b92334@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270623T100000
+DTEND;TZID=Europe/Berlin:20270623T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1813744800
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-3e44a6ef@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270623T110000
+DTEND;TZID=Europe/Berlin:20270623T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1813748400
+END:VEVENT
+BEGIN:VEVENT
+UID:pilates-mit-baby-46950dbb@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270629T090000
+DTEND;TZID=Europe/Berlin:20270629T100000
+SUMMARY:Pilates mit Baby
+DESCRIPTION:Mit Anmeldung \, es gibt noch freie Plätze!\n\nBringe Deinen K
+ örper in Bewegung und kräftige Deine Muskulatur\, besonders die von Beck
+ enboden\, Bauch und Rücken.\n\n<...
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/pilates-mit-baby/?wcs_t
+ imestamp=1814259635
+END:VEVENT
+BEGIN:VEVENT
+UID:hatha-yoga-73f9b2aa@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270629T183000
+DTEND;TZID=Europe/Berlin:20270629T193000
+SUMMARY:Hatha Yoga
+DESCRIPTION:Mit Anmeldung\n\nSchön\, dass du da bist und Lust hast Yoga zu
+  praktizieren. Meine Stunden legen den Fokus auf Ausrichtung\, Körperbewu
+ sstsein und innere Balance. Ich integriere Elemente wie Pranayama (Atemarb
+ eit)\, Meditation und Mantras\, um die Reise …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/hatha-yoga/?wcs_timesta
+ mp=1814293800
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-27e32075@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270630T100000
+DTEND;TZID=Europe/Berlin:20270630T104500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2/?wcs_timestamp=1814349600
+END:VEVENT
+BEGIN:VEVENT
+UID:krabbelgruppe-001779b4@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270630T110000
+DTEND;TZID=Europe/Berlin:20270630T114500
+SUMMARY:Krabbelgruppe
+DESCRIPTION:Für Familien mit Kindern zwischen 3 Monaten und 1\,5 Jahren\n\
+ nOhne Anmeldung\n\nIn der Krabbelgruppe könnt ihr euch zum Spielen\, Entd
+ ecken und Musizieren treffen und gemeinsam …
+LOCATION:Familienzentrum Weißensee\, Familienzentrum Weißensee\, Bewegung
+ sraum\, Mahlerstraße 4\, 13088 Berlin
+CATEGORIES:Sport
+URL:https://www.familienzentrum-weissensee.de/class/krabbelgruppe-fuer-kind
+ er-mit-besonderen-beduerfnissen-2-2-2-2/?wcs_timestamp=1814353200
+END:VEVENT
+END:VCALENDAR

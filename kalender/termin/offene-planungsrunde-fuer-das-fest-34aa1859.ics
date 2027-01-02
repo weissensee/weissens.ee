@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//openLitfass//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:20260329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271031T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:offene-planungsrunde-fuer-das-fest-34aa1859@weissens.ee
+DTSTAMP:20270102T125650Z
+DTSTART;TZID=Europe/Berlin:20270429T173000
+DTEND;TZID=Europe/Berlin:20270429T193000
+SUMMARY:Offene Planungsrunde für das Fest der Nachbarn
+DESCRIPTION:Wir planen gemeinsam das Fest der Nachbarn. Wir treffen uns im 
+ Stadtteilzentrum\, um Ideen zu sammeln und das Fest gemeinsam auf die Bein
+ e zu stellen. Alle sind herzlich willkommen – Nachbar*innen\, Ehrenamtli
+ che und alle\, die Lust haben\, sich einzubringen und mitzugestalten.\n\nM
+ eldet euch gerne an unter info@frei-zeit-haus.de oder kommt einfach vorbei
+ .
+LOCATION:Stadtteilzentrum Weißensee\, Pistoriusstraße 23\, 13086 Berlin
+CATEGORIES:Nachbarschaft
+URL:https://www.stz-weissensee.de/veranstaltungen.html
+END:VEVENT
+END:VCALENDAR
